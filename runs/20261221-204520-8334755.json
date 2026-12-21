@@ -1,0 +1,999 @@
+{
+ "run_id": "20261221-204520-8334755",
+ "at": "2026-12-21T20:45:20",
+ "url": "https://www.mubawab.ma/fr/a/8334755/vend-appartement-à-agdal-kays-avn-de-france-3-pièces-confortables-belle-terrasse",
+ "source": "auto",
+ "sheet": "P05 Rabat Agdal",
+ "home_currency": "GBP",
+ "fx_home": 13.154,
+ "terms": {
+  "ltv": 0.7,
+  "rate": 0.0453,
+  "rate_eff": 0.049830000000000006,
+  "term_years": 25,
+  "video_occ": 0.7,
+  "video_mgmt_pct": 0.1,
+  "mgmt_pct": 0.22,
+  "platform_pct": 0.155,
+  "utilities_month": 650,
+  "internet_month": 400,
+  "subs_month": 200,
+  "home_tax_rate": 0.4,
+  "defaults_as_of": "2026-11-20"
+ },
+ "record": {
+  "id": "mubawab-8334755",
+  "origin": "auto",
+  "short_name": "Rabat Agdal",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:45:20",
+  "title": "2-bed, 99 m² — Agdal, Rabat",
+  "advert_title": "Vend appartement à Agdal kays avn de France. 3 pièces confortables. Belle terrasse",
+  "source_url": "https://www.mubawab.ma/fr/a/8334755/vend-appartement-à-agdal-kays-avn-de-france-3-pièces-confortables-belle-terrasse",
+  "listing_date": "2026-04-18",
+  "contact": "BLOOM PROPERTIES ref SA150",
+  "city": "Rabat",
+  "neighbourhood": "Agdal",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "floor": "4ème",
+  "lift": null,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": true,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": "agent",
+  "asking_price_mad": 1480000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 99.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+   {
+    "desc": "2-bed 103 m², Agdal, Rabat",
+    "price_mad": 2250000.0,
+    "surface_m2": 103.0,
+    "url": "https://www.mubawab.ma/fr/a/8459327/appartement-bureau-de-103-m%C2%B2-%C3%A0-vendre-%E2%80%93-avenue-fal-ould-oumeir-agdal",
+    "note": ""
+   },
+   {
+    "desc": "3-bed 103 m², Agdal, Rabat",
+    "price_mad": 2500000.0,
+    "surface_m2": 103.0,
+    "url": "https://www.mubawab.ma/fr/a/8427057/appartement-%C3%A0-vendre-%C3%A0-l-agdal",
+    "note": ""
+   },
+   {
+    "desc": "3-bed 104 m², Agdal, Rabat",
+    "price_mad": 2700000.0,
+    "surface_m2": 104.0,
+    "url": "https://www.mubawab.ma/fr/a/7713455/appartement-%C3%A0-vendre-rabat-agdal",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 105 m², Agdal, Rabat",
+    "price_mad": 3600000.0,
+    "surface_m2": 105.0,
+    "url": "https://www.mubawab.ma/fr/a/8470784/appartement-neuf-avec-meuble-%C3%A0-vendre-%C3%A0-agdal-les-perles-de-l%E2%80%99agdal",
+    "note": "new build / off-plan advert"
+   },
+   {
+    "desc": "2-bed 89 m², Agdal, Rabat",
+    "price_mad": 2400000.0,
+    "surface_m2": 89.0,
+    "url": "https://www.mubawab.ma/fr/a/8424804/appartement-%C3%A0-vendre-%C3%A0-agdal",
+    "note": ""
+   },
+   {
+    "desc": "3-bed 110 m², Agdal, Rabat",
+    "price_mad": 2600000.0,
+    "surface_m2": 110.0,
+    "url": "https://www.mubawab.ma/fr/a/8432690/appartement-%C3%A0-vendre-%C3%A0-agdal-4-pi%C3%A8ces-salon-europ%C3%A9en",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 115 m², Agdal, Rabat",
+    "price_mad": 2850000.0,
+    "surface_m2": 115.0,
+    "url": "https://www.mubawab.ma/fr/a/8428544/appartement-entierement-renove-haut-agdal",
+    "note": ""
+   },
+   {
+    "desc": "3-bed 132 m², Agdal, Rabat",
+    "price_mad": 2000000.0,
+    "surface_m2": 132.0,
+    "url": "https://www.mubawab.ma/fr/a/8201202/vente-appartement-bas-agdal-rabat",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 65 m², Agdal, Rabat",
+    "price_mad": 1700000.0,
+    "surface_m2": 65.0,
+    "url": "https://www.mubawab.ma/fr/a/8472462/appartement-a-vendre-rabat-agdal",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 135 m², Agdal, Rabat",
+    "price_mad": 2600000.0,
+    "surface_m2": 135.0,
+    "url": "https://www.mubawab.ma/fr/a/8472351/a-vendre-appartement-traversant-avec-2-terrasses",
+    "note": ""
+   }
+  ],
+  "furnishing_mad": 0,
+  "comps_sale_seen": [],
+  "furnishing_note": "",
+  "renovation_mad": 0,
+  "str": {
+   "comps": [
+    {
+     "desc": "Charming apartment, in the heart of Agdal, 2 rooms (4.74★, 0.65 km away)",
+     "nightly_mad": 997,
+     "bedrooms": 2,
+     "reviews": 139,
+     "url": "https://www.airbnb.co.uk/rooms/1080496230336775530",
+     "occ": 0.73,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Agdal | Modern 2-Bedroom Apartment | 4 min to the Station |  (4.86★, 0.78 km away)",
+     "nightly_mad": 1138,
+     "bedrooms": 2,
+     "reviews": 125,
+     "url": "https://www.airbnb.co.uk/rooms/1124561656469983143",
+     "occ": 0.72,
+     "note": "one-night price on 2026-11-21"
+    },
+    {
+     "desc": "Modern 2 BD Aprtmnt wth Parking & Patio|❤️  Agdal (4.86★, 0.79 km away)",
+     "nightly_mad": 1114,
+     "bedrooms": 2,
+     "reviews": 120,
+     "url": "https://www.airbnb.co.uk/rooms/54087684",
+     "occ": 0.54,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Friendly apartment in Agdal (4.9★, 0.66 km away)",
+     "nightly_mad": 971,
+     "bedrooms": 2,
+     "reviews": 103,
+     "url": "https://www.airbnb.co.uk/rooms/1490538410694810972",
+     "occ": 0.88,
+     "note": "one-night price on 2026-11-24"
+    },
+    {
+     "desc": "Sunny terrace, 2 BR, fiber, AC - Agdal (4.75★, 0.84 km away)",
+     "nightly_mad": 1217,
+     "bedrooms": 2,
+     "reviews": 102,
+     "url": "https://www.airbnb.co.uk/rooms/1078945298379112619",
+     "occ": 0.64,
+     "note": "one-night price on 2026-11-25"
+    },
+    {
+     "desc": "Apartment in the heart of Rabat (4.75★, 0.51 km away)",
+     "nightly_mad": 570,
+     "bedrooms": 2,
+     "reviews": 101,
+     "url": "https://www.airbnb.co.uk/rooms/1581537913936278041",
+     "occ": 0.93,
+     "note": "one-night price on 2027-03-14"
+    },
+    {
+     "desc": "Top 1% Luxury 2BR Agdal | Clim, Wifi, Parking, PS5 (4.88★, 0.66 km away)",
+     "nightly_mad": 1103,
+     "bedrooms": 2,
+     "reviews": 90,
+     "url": "https://www.airbnb.co.uk/rooms/1423225007053262214",
+     "occ": 0.78,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Modern 2BR Apt w/balcony - Downtown Rabat, Agdal (4.76★, 0.55 km away)",
+     "nightly_mad": 1128,
+     "bedrooms": 2,
+     "reviews": 82,
+     "url": "https://www.airbnb.co.uk/rooms/1124762572666648278",
+     "occ": 0.59,
+     "note": "one-night price on 2026-12-22"
+    },
+    {
+     "desc": "Unique apartment in the heart of Agdal (4.74★, 0.75 km away)",
+     "nightly_mad": 1115,
+     "bedrooms": 2,
+     "reviews": 77,
+     "url": "https://www.airbnb.co.uk/rooms/1566823455980048998",
+     "occ": 0.87,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Apartment in the heart of Rabat (4.76★, 0.32 km away)",
+     "nightly_mad": 1027,
+     "bedrooms": 2,
+     "reviews": 67,
+     "url": "https://www.airbnb.co.uk/rooms/1394310569483813423",
+     "occ": 0.68,
+     "note": "one-night price on 2027-01-01"
+    },
+    {
+     "desc": "The 47 (4.84★, 0.65 km away)",
+     "nightly_mad": 807,
+     "bedrooms": 2,
+     "reviews": 62,
+     "url": "https://www.airbnb.co.uk/rooms/1350744616471356867",
+     "occ": 0.63,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Haut Agdal • 100 m² Comfort & Quiet, WiFi, Parking (4.93★, 0.73 km away)",
+     "nightly_mad": 836,
+     "bedrooms": 2,
+     "reviews": 60,
+     "url": "https://www.airbnb.co.uk/rooms/568165897081168552",
+     "occ": 0.42,
+     "note": "one-night price on 2027-09-01"
+    }
+   ],
+   "adr_mad": {
+    "bear": 1070,
+    "base": 1070,
+    "bull": 1070
+   },
+   "adr_note": "From your atlas: 52 2-bed Airbnb homes within 1 km of central Agdal, each with a review history (collected 2026-11-20). They list at 934 MAD (£71) / 1,068 MAD (£81) / 1,178 MAD (£90) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+   "occupancy": {
+    "bear": 0.2584,
+    "base": 0.3583,
+    "bull": 0.4406
+   },
+   "occupancy_note": "From your atlas: the same 52 listings are booked 41% / 54% / 69% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 8,408 MAD (£639) / 11,660 MAD (£886) / 14,341 MAD (£1,090) a month. A second check from review counts agrees: the middle listing collects about 25 reviews a year, which points to roughly 110 to 150 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 25% taken already (bookings plus nights the host has blocked; 38 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+   "nearby_revenue_month_mad": [
+    3159,
+    5057,
+    5224,
+    5882,
+    6280,
+    6296,
+    6339,
+    6948,
+    7115,
+    7225,
+    7716,
+    8231,
+    8404,
+    8410,
+    8423,
+    8561,
+    8723,
+    8747,
+    9015,
+    9381,
+    9992,
+    10233,
+    10479,
+    10711,
+    10729,
+    11653,
+    11667,
+    12272,
+    12366,
+    12565,
+    12666,
+    13079,
+    13440,
+    13466,
+    13527,
+    13676,
+    13681,
+    13913,
+    14190,
+    14795,
+    14823,
+    15469,
+    15688,
+    15846,
+    16544,
+    16622,
+    16836,
+    17096,
+    17327,
+    17416,
+    19629,
+    21773
+   ],
+   "potential_month_mad": 20157.560104333337
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+   "low": 15889,
+   "mid": 18981.752005065428,
+   "high": 22074.504010130855,
+   "basis": "Automatic: midpoint of Agenz's reference for Agdal (15,889 MAD per m² (£1,208), updated 29/01/2026) and the median of 10 comparable adverts in Agdal less 10% (22,075 MAD per m² (£1,678)). A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+   "rent_mad_month": {
+    "bear": 10700,
+    "base": 11800,
+    "bull": 12800
+   },
+   "rent_note": "Automatic: 6 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+   "comps": [
+    {
+     "desc": "2-bed 100 m², Agdal, Rabat",
+     "rent_mad_month": 11000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8474006/agdal-appartement-meubl%C3%A9-%C3%A0-louer"
+    },
+    {
+     "desc": "2-bed 100 m², Agdal, Rabat",
+     "rent_mad_month": 15000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8449594/appartement-meubl%C3%A9-%C3%A0-louer-%E2%80%93-bas-agdal-r%C3%A9sidence-les-perles-de-l%E2%80%99agdal"
+    },
+    {
+     "desc": "2-bed 90 m², Agdal, Rabat",
+     "rent_mad_month": 12500.0,
+     "surface_m2": 90.0,
+     "url": "https://www.mubawab.ma/fr/a/8439454/appartement-%C3%A0-louer-%C3%A0-agdal-superficie-90-m%C2%B2-bien-meubl%C3%A9"
+    },
+    {
+     "desc": "2-bed 120 m², Agdal, Rabat",
+     "rent_mad_month": 14800.0,
+     "surface_m2": 120.0,
+     "url": "https://www.mubawab.ma/fr/a/8427140/location-d-un-appartement-%C3%A0-agdal-2-chambres-meubl%C3%A9"
+    },
+    {
+     "desc": "2-bed 77 m², Agdal, Rabat",
+     "rent_mad_month": 8500.0,
+     "surface_m2": 77.0,
+     "url": "https://www.mubawab.ma/fr/a/8380182/appartement-%C3%A0-louer-%C3%A0-agdal"
+    },
+    {
+     "desc": "2-bed 140 m², Agdal, Rabat",
+     "rent_mad_month": 18000.0,
+     "surface_m2": 140.0,
+     "url": "https://www.mubawab.ma/fr/a/8376738/appartement-meubl%C3%A9-en-location-au-haut-agdal"
+    }
+   ]
+  },
+  "flags": [
+   {
+    "severity": "red",
+    "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+   },
+   {
+    "severity": "amber",
+    "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+   },
+   {
+    "severity": "amber",
+    "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+   }
+  ],
+  "unknowns": [
+   "Is it titled (titre foncier)? Title number?",
+   "Exact address / map pin",
+   "Year the building was built",
+   "Monthly syndic charge and what it covers",
+   "Surface on the title",
+   "Do the building rules allow short-term letting?",
+   "Agent's buyer-side commission",
+   "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£1,003 a month. You would put in about £289 a month (your guide is £400); a weak year would need £394. 41 of the 52 nearby Airbnbs take enough to keep you at £400 or less, 49 of them at £480 or less. After 25 years the flat is yours and should then pay you about £161 a month."
+ },
+ "metrics": {
+  "asking": 1480000.0,
+  "surface": 99.0,
+  "furniture_value": 0.0,
+  "syndic_month": 990.0,
+  "ask_m2": 14949.0,
+  "ask_m2_exfurn": 14949.0,
+  "comp_count": 10,
+  "comp_median_m2": 24527.0,
+  "comp_min_m2": 15152.0,
+  "comp_max_m2": 34286.0,
+  "area_low": 15889.0,
+  "area_mid": 18982.0,
+  "area_high": 22075.0,
+  "fair_low": 1573011.0,
+  "fair_mid": 1879193.0,
+  "fair_high": 2185376.0,
+  "ask_vs_mid": -0.2124,
+  "asking_over_fair": -0.2124,
+  "offer_target": 1480000.0,
+  "offer_open": 1376400.0,
+  "offer_walk": 1480000.0,
+  "price": 1480000.0,
+  "reg": 59200.0,
+  "cf": 22300.0,
+  "notary": 17760.0,
+  "misc": 1900,
+  "agent_pct": 0.025,
+  "agent": 37000.0,
+  "closing_total": 138160.0,
+  "closing_pct": 0.0934,
+  "furnishing": 0.0,
+  "renovation": 0.0,
+  "total_cost": 1618160.0,
+  "cash_needed_c": 1634342.0,
+  "cash_needed_c_home": 124247.0,
+  "loan": 1036000.0,
+  "deposit": 444000.0,
+  "mort_costs": 14676.0,
+  "cash_needed_m": 602804.0,
+  "cash_needed_m_home": 45827.0,
+  "pmt_month": 6046.0,
+  "ins_month": 345.0,
+  "debt_service": 76697.0,
+  "interest_y": 31113.0,
+  "ds_pct": 0.0518,
+  "adr": {
+   "bear": 1070.0,
+   "base": 1070.0,
+   "bull": 1070.0
+  },
+  "occ": {
+   "bear": 0.2584,
+   "base": 0.3583,
+   "bull": 0.4406
+  },
+  "syndic_y": 11880.0,
+  "utilities_y": 7800,
+  "internet_y": 7200,
+  "insurance_y": 1500,
+  "owner_tax_y": 0.0,
+  "fixed_y": 28380.0,
+  "var_ex_tax": 0.495,
+  "var_share": 0.575,
+  "nights": {
+   "bear": 94.0,
+   "base": 131.0,
+   "bull": 161.0
+  },
+  "gross": {
+   "bear": 100918.0,
+   "base": 139934.0,
+   "bull": 172076.0
+  },
+  "platform": {
+   "bear": 15642.0,
+   "base": 21690.0,
+   "bull": 26672.0
+  },
+  "mgmt": {
+   "bear": 22202.0,
+   "base": 30785.0,
+   "bull": 37857.0
+  },
+  "maint": {
+   "bear": 5046.0,
+   "base": 6997.0,
+   "bull": 8604.0
+  },
+  "local_tax": {
+   "bear": 7064.0,
+   "base": 9795.0,
+   "bull": 12045.0
+  },
+  "opex": {
+   "bear": 78334.0,
+   "base": 97647.0,
+   "bull": 113558.0
+  },
+  "noi": {
+   "bear": 22584.0,
+   "base": 42287.0,
+   "bull": 58519.0
+  },
+  "tax": {
+   "bear": 8073.0,
+   "base": 11195.0,
+   "bull": 13766.0
+  },
+  "home_tax": {
+   "bear": 960.0,
+   "base": 5720.0,
+   "bull": 9641.0
+  },
+  "relief": {
+   "bear": 960.0,
+   "base": 5720.0,
+   "bull": 6223.0
+  },
+  "net": {
+   "bear": 13550.0,
+   "base": 25372.0,
+   "bull": 35111.0
+  },
+  "gross_yield": {
+   "bear": 0.0682,
+   "base": 0.0946,
+   "bull": 0.1163
+  },
+  "net_yield_c": {
+   "bear": 0.0084,
+   "base": 0.0157,
+   "bull": 0.0217
+  },
+  "net_month_c": {
+   "bear": 1129.0,
+   "base": 2114.0,
+   "bull": 2926.0
+  },
+  "cf_m": {
+   "bear": -62187.0,
+   "base": -45605.0,
+   "bull": -35363.0
+  },
+  "cf_m_month": {
+   "bear": -5182.0,
+   "base": -3800.0,
+   "bull": -2947.0
+  },
+  "coc_m": {
+   "bear": -0.1032,
+   "base": -0.0757,
+   "bull": -0.0587
+  },
+  "dscr": {
+   "bear": 0.2945,
+   "base": 0.5513,
+   "bull": 0.763
+  },
+  "be_occ_c": {
+   "bear": 0.171,
+   "base": 0.171,
+   "bull": 0.171
+  },
+  "be_occ_m": {
+   "bear": 0.6331,
+   "base": 0.6331,
+   "bull": 0.6331
+  },
+  "v_adr": 1070.0,
+  "v_nights": 21.0,
+  "v_rev": 22470.0,
+  "v_mort": 5776.0,
+  "v_mgmt": 2247.0,
+  "v_profit": 13197.0,
+  "v_profit_home": 1003.0,
+  "v_profit_cont": 10950.0,
+  "c_adr": 1070.0,
+  "c_nights": 11.0,
+  "c_rev": 11661.0,
+  "c_mort": 6391.0,
+  "c_mgmt": 2565.0,
+  "c_platform": 1807.0,
+  "c_syndic": 990.0,
+  "c_upkeep": 708.0,
+  "c_ma_tax": 1749.0,
+  "c_home_tax": 0.0,
+  "c_profit": -3800.0,
+  "c_profit_home": -289.0,
+  "rent": {
+   "bear": 10700.0,
+   "base": 11800.0,
+   "bull": 12800.0
+  },
+  "ltr_gross": {
+   "bear": 117743.0,
+   "base": 129847.0,
+   "bull": 140851.0
+  },
+  "ltr_mgmt": {
+   "bear": 9419.0,
+   "base": 10388.0,
+   "bull": 11268.0
+  },
+  "ltr_maint": {
+   "bear": 5887.0,
+   "base": 6492.0,
+   "bull": 7043.0
+  },
+  "ltr_tsc": {
+   "bear": 12363.0,
+   "base": 13634.0,
+   "bull": 14789.0
+  },
+  "ltr_opex": {
+   "bear": 41050.0,
+   "base": 43894.0,
+   "bull": 46480.0
+  },
+  "ltr_noi": {
+   "bear": 76693.0,
+   "base": 85953.0,
+   "bull": 94371.0
+  },
+  "ltr_tax": {
+   "bear": 4129.0,
+   "base": 5582.0,
+   "bull": 7353.0
+  },
+  "ltr_home_tax": {
+   "bear": 26548.0,
+   "base": 28800.0,
+   "bull": 30395.0
+  },
+  "ltr_net": {
+   "bear": 46016.0,
+   "base": 51572.0,
+   "bull": 56623.0
+  },
+  "ltr_net_yield": {
+   "bear": 0.0284,
+   "base": 0.0319,
+   "bull": 0.035
+  },
+  "ltr_relief": {
+   "bear": 6223.0,
+   "base": 6223.0,
+   "bull": 6223.0
+  },
+  "ltr_cf_m": {
+   "bear": -24459.0,
+   "base": -18903.0,
+   "bull": -13852.0
+  },
+  "ltr_syndic": 11880.0,
+  "ds_stress": 84114.0,
+  "st_base_gross": 139934.0,
+  "st_base_net": 25372.0,
+  "st_base_cf": -45605.0,
+  "st_occ_gross": 100879.0,
+  "st_occ_net": 13538.0,
+  "st_occ_cf": -62204.0,
+  "st_adr_gross": 118944.0,
+  "st_adr_net": 19012.0,
+  "st_adr_cf": -54526.0,
+  "st_both_gross": 85747.0,
+  "st_both_net": 8063.0,
+  "st_both_cf": -68635.0,
+  "st_rate_gross": 139934.0,
+  "st_rate_net": 25372.0,
+  "st_rate_cf": -53022.0,
+  "st_all_gross": 85747.0,
+  "st_all_net": 8063.0,
+  "st_all_cf": -76052.0,
+  "growth": {
+   "bear": 0.0,
+   "base": 0.015,
+   "bull": 0.035
+  },
+  "sale": {
+   "bear": 1480000.0,
+   "base": 1717600.0,
+   "bull": 2087686.0
+  },
+  "sale_costs": {
+   "bear": 37000.0,
+   "base": 42940.0,
+   "bull": 52192.0
+  },
+  "tpi": {
+   "bear": 44400.0,
+   "base": 51528.0,
+   "bull": 66699.0
+  },
+  "home_cgt": {
+   "bear": 0.0,
+   "base": 0.0,
+   "bull": 33461.0
+  },
+  "proceeds_c": {
+   "bear": 1398600.0,
+   "base": 1623132.0,
+   "bull": 1935334.0
+  },
+  "proceeds_m": {
+   "bear": 633183.0,
+   "base": 857715.0,
+   "bull": 1169916.0
+  },
+  "profit_c": {
+   "bear": 17979.0,
+   "base": 242511.0,
+   "bull": 554712.0
+  },
+  "profit_m": {
+   "bear": -425674.0,
+   "base": -201141.0,
+   "bull": 111060.0
+  },
+  "irr_c": {
+   "bear": 0.0012,
+   "base": 0.0149,
+   "bull": 0.0315
+  },
+  "irr_m": {
+   "bear": -0.0689,
+   "base": -0.0278,
+   "bull": 0.013
+  },
+  "cost_base": 1702000.0,
+  "loan_bal_10": 765417.0
+ },
+ "extras": {
+  "real_costs_at_video_occ": -388.9055920484634,
+  "be_adr_at_base_occ": 2208.199310024015,
+  "be_price": 532825.0690778196,
+  "gap": [
+   [
+    "Fewer nights booked than the video assumes",
+    9727.945125
+   ],
+   [
+    "Airbnb's fee",
+    1807.4816729166666
+   ],
+   [
+    "Moroccan taxes",
+    1749.1758125000003
+   ],
+   [
+    "Management at 22% instead of 10%",
+    1399.3406500000003
+   ],
+   [
+    "Building service charge",
+    990.0
+   ],
+   [
+    "Upkeep, linen, insurance",
+    708.0586041666667
+   ],
+   [
+    "VAT and insurance on the mortgage",
+    615.3496116417318
+   ],
+   [
+    "Home-country tax",
+    0.0
+   ]
+  ],
+  "budget_mad": 5261.6,
+  "stretch_mad": 6313.92,
+  "budget_flex": 0.2,
+  "topup": {
+   "bear": 5182.245969227244,
+   "base": 3800.4312504772447,
+   "bull": 2946.949509548462
+  },
+  "occ_for_budget": 0.2526630024368466,
+  "rev_for_budget": 8223.127966809203,
+  "nearby_n": 52,
+  "nearby_ok": 41,
+  "rev_for_stretch": 5747.080907985674,
+  "nearby_ok_stretch": 49,
+  "topup_at_asking": 3800.4312504772447,
+  "potential": {
+   "rev": 20157.560104333337,
+   "topup": 1184.1361304354612,
+   "left": 0.0
+  },
+  "stress": {
+   "occ_down": 5183.629167143912,
+   "price_down": 4543.830970789745,
+   "both": 5719.549199956412,
+   "occ_pts": 0.1,
+   "price_pct": 0.15
+  },
+  "empty_month": 8756.429385893913,
+  "plan_b": {
+   "rent": 11800.0,
+   "topup": 1575.2214420484624,
+   "left": 0.0
+  },
+  "notary": {
+   "price": 1480000.0,
+   "lines": [
+    [
+     "Registration duty (4% of the price), passed to the tax office",
+     59200.0
+    ],
+    [
+     "Land registry (1.5% of the price) to put the flat in your name",
+     22200.0
+    ],
+    [
+     "Ownership certificate",
+     100
+    ],
+    [
+     "Notary's own fee (1% of the price, at least 2,500 MAD (£190))",
+     14800.0
+    ],
+    [
+     "VAT on the notary's fee (20%)",
+     2960.0
+    ],
+    [
+     "Stamps, copies and file costs",
+     1900
+    ]
+   ],
+   "total": 101160.0,
+   "mortgage_lines": [
+    [
+     "Registering the bank's mortgage at the land registry (0.5% on the first 250,000 MAD (£19,006), 1.5% above)",
+     13039.999999999998
+    ],
+    [
+     "Bank's file fee (0.1% of the loan)",
+     1036.0
+    ],
+    [
+     "Mortgage deed and certificates",
+     600
+    ]
+   ],
+   "mortgage_total": 14675.999999999998,
+   "share": 0.06835135135135136,
+   "example": {
+    "price": 1500000.0,
+    "guide_share": 0.068,
+    "share": 0.06833333333333333
+   }
+  },
+  "term_years": 25,
+  "topup_total": 1140129.3751431734,
+  "cash_in_total": 1742933.7351431735,
+  "income_after_payoff_month": 2114.33514125,
+  "timeline": [
+   {
+    "year": 5,
+    "loan_left": 917441.6129049348,
+    "paid_in": 830830.2350286348,
+    "owned_share": 0.3801070183074765
+   },
+   {
+    "year": 10,
+    "loan_left": 765417.4176859283,
+    "paid_in": 1058856.1100572695,
+    "owned_share": 0.4828260691311296
+   },
+   {
+    "year": 15,
+    "loan_left": 570480.9269132004,
+    "paid_in": 1286881.9850859041,
+    "owned_share": 0.6145399142478376
+   },
+   {
+    "year": 20,
+    "loan_left": 320519.1666812692,
+    "paid_in": 1514907.8601145388,
+    "owned_share": 0.783432995485629
+   },
+   {
+    "year": 25,
+    "loan_left": 0.0,
+    "paid_in": 1742933.7351431735,
+    "owned_share": 1.0
+   }
+  ],
+  "terms": [
+   {
+    "years": 15,
+    "topup": 5937.785646940744,
+    "repayment": 8528.78378235741
+   },
+   {
+    "years": 20,
+    "topup": 4581.751158066502,
+    "repayment": 7172.749293483169
+   },
+   {
+    "years": 25,
+    "topup": 3800.4312504772447,
+    "repayment": 6391.429385893912
+   }
+  ]
+ },
+ "evidence": {
+  "agenz": {
+   "mad_per_m2": 15889,
+   "area": "Agdal",
+   "updated": "29/01/2026",
+   "url": "https://agenz.ma/fr/prix-immobilier-maroc/rabat"
+  },
+  "sale": {
+   "count": 10,
+   "in_the_neighbourhood": 10,
+   "next_door": [],
+   "stats_mad_per_m2": {
+    "n": 10,
+    "p25": 22292.586054721978,
+    "median": 24527.226677923172,
+    "p75": 26105.769230769227
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/agdal/appartements-a-vendre"
+  },
+  "rent": {
+   "count": 6,
+   "stats_mad_per_m2_month": {
+    "n": 6,
+    "p25": 113.62554112554112,
+    "median": 125.95238095238096,
+    "p75": 136.3095238095238
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/agdal/appartements-a-louer"
+  },
+  "str": {
+   "method": "nearby_listings",
+   "matches": 52,
+   "radius_km": 1.0,
+   "whole_city": false,
+   "where": "within 1 km of central Agdal",
+   "price_mad": {
+    "n": 52,
+    "p25": 934.5,
+    "median": 1068.5,
+    "p75": 1178.0
+   },
+   "occupancy_open_nights": {
+    "n": 52,
+    "p25": 0.4075,
+    "median": 0.54,
+    "p75": 0.6924999999999999
+   },
+   "open_nights": 243,
+   "revenue_month_mad": {
+    "n": 52,
+    "p25": 8408.5,
+    "median": 11660.0,
+    "p75": 14341.25
+   },
+   "potential_month_mad": 20157.560104333337,
+   "top_quarter_occupancy": 0.62,
+   "review_check": {
+    "per_year": 24.505917256505363,
+    "nights_low": 105.02535967073726,
+    "nights_high": 147.03550353903216,
+    "verdict": "agrees"
+   },
+   "nights_year": {
+    "bear": 94.30093457943926,
+    "base": 130.7663551401869,
+    "bull": 160.83644859813083
+   },
+   "calendar": {
+    "n": 38,
+    "median_taken": 0.25,
+    "from": "2026-11-20",
+    "to": "2026-12-31"
+   },
+   "collected_on": "2026-11-20",
+   "centre": {
+    "lat": 33.9983,
+    "lng": -6.8543,
+    "name": "Agdal, Rabat (centre set in scout.json)"
+   },
+   "source": "your atlas",
+   "atlas_url": "https://iwaheedo.github.io/morocco-str-atlas/"
+  },
+  "market": {
+   "occ": 0.38,
+   "adr_mad": 1052,
+   "city": "rabat",
+   "bedroom_specific": true
+  }
+ },
+ "check": {
+  "verified": true,
+  "cells_checked": 3720,
+  "mismatches": [],
+  "formula_errors": [],
+  "note": null
+ },
+ "message_fr": "Bonjour, je suis intéressé par votre annonce « Vend appartement à Agdal kays avn de France. 3 pièces confortables. Belle terrasse », réf. SA150, à 1 480 000 DH.\nAvant d'organiser une visite, pourriez-vous me confirmer :\n1. Le bien est-il titré (titre foncier) ? Si oui, quel est le numéro du titre ?\n2. S'agit-il d'un bien achevé avec permis d'habiter, ou d'une vente sur plan ?\n3. L'adresse ou la localisation exacte (point Google Maps) ?\n4. La superficie exacte inscrite sur le titre (hors terrasse) et l'année de construction ?\n5. Le montant mensuel des charges de syndic ?\n6. La location de courte durée (type Airbnb) est-elle autorisée par le règlement de copropriété ?\n7. Le prix comprend-il des meubles ou de l'équipement ?\n8. Votre commission d'agence côté acheteur, TVA comprise ?\nMerci d'avance.",
+ "message_en": "Hello, I'm interested in your listing “Vend appartement à Agdal kays avn de France. 3 pièces confortables. Belle terrasse”, ref. SA150, at 1 480 000 DH. Before arranging a viewing, could you confirm: 1. Is it titled, and what is the title number? 2. Is it finished with a certificate of occupancy, or an off-plan sale? 3. The exact address or a map pin? 4. The exact surface on the title (excluding terrace) and the year built? 5. The monthly service charge? 6. Do the building rules allow short-term letting? 7. Does the price include any furniture or equipment? 8. Your buyer-side commission including VAT? Thank you.",
+ "found_by": "scout"
+}

@@ -1,0 +1,921 @@
+{
+ "run_id": "20261221-204550-8419492",
+ "at": "2026-12-21T20:45:50",
+ "url": "https://www.mubawab.ma/fr/a/8419492/charmant-appartement-très-bien-ensoleillé",
+ "source": "auto",
+ "sheet": "P07 Rabat Akkari",
+ "home_currency": "GBP",
+ "fx_home": 13.154,
+ "terms": {
+  "ltv": 0.7,
+  "rate": 0.0453,
+  "rate_eff": 0.049830000000000006,
+  "term_years": 25,
+  "video_occ": 0.7,
+  "video_mgmt_pct": 0.1,
+  "mgmt_pct": 0.22,
+  "platform_pct": 0.155,
+  "utilities_month": 650,
+  "internet_month": 400,
+  "subs_month": 200,
+  "home_tax_rate": 0.4,
+  "defaults_as_of": "2026-11-20"
+ },
+ "record": {
+  "id": "mubawab-8419492",
+  "origin": "auto",
+  "short_name": "Rabat Akkari",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:45:50",
+  "title": "2-bed, 107 m² — Akkari, Rabat",
+  "advert_title": "Charmant Appartement très bien ensoleillé",
+  "source_url": "https://www.mubawab.ma/fr/a/8419492/charmant-appartement-très-bien-ensoleillé",
+  "listing_date": "2026-09-20",
+  "contact": null,
+  "city": "Rabat",
+  "neighbourhood": "Akkari",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "floor": "2ème",
+  "lift": true,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": null,
+  "asking_price_mad": 1790000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 107.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [],
+  "furnishing_mad": 128000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+   "comps": [
+    {
+     "desc": "Casa Lucia(lux family apartment)(Fibre Optique) (4.87★, 0.86 km away)",
+     "nightly_mad": 744,
+     "bedrooms": 2,
+     "reviews": 259,
+     "url": "https://www.airbnb.co.uk/rooms/37229637",
+     "occ": 0.63,
+     "note": "one-night price on 2026-11-23"
+    },
+    {
+     "desc": "Agdal | Modern 2-Bedroom Apartment | 4 min to the Station |  (4.86★, 0.53 km away)",
+     "nightly_mad": 1138,
+     "bedrooms": 2,
+     "reviews": 125,
+     "url": "https://www.airbnb.co.uk/rooms/1124561656469983143",
+     "occ": 0.72,
+     "note": "one-night price on 2026-11-21"
+    },
+    {
+     "desc": "give to the sea (4.78★, 0.46 km away)",
+     "nightly_mad": 665,
+     "bedrooms": 2,
+     "reviews": 78,
+     "url": "https://www.airbnb.co.uk/rooms/1371188569789821218",
+     "occ": 0.71,
+     "note": "one-night price on 2026-11-23"
+    },
+    {
+     "desc": "Elegant apartment in Rabat near TGV-Agdal station (4.89★, 0.58 km away)",
+     "nightly_mad": 1312,
+     "bedrooms": 2,
+     "reviews": 70,
+     "url": "https://www.airbnb.co.uk/rooms/1418731276608485880",
+     "occ": 0.71,
+     "note": "one-night price on 2027-01-07"
+    },
+    {
+     "desc": "The 47 (4.84★, 0.65 km away)",
+     "nightly_mad": 807,
+     "bedrooms": 2,
+     "reviews": 62,
+     "url": "https://www.airbnb.co.uk/rooms/1350744616471356867",
+     "occ": 0.63,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Stylish, Modern Premium Apartment, 3 Bedrooms, Agdal, Rabat (4.98★, 0.60 km away)",
+     "nightly_mad": 1150,
+     "bedrooms": 2,
+     "reviews": 57,
+     "url": "https://www.airbnb.co.uk/rooms/1667478019656831672",
+     "occ": 0.92,
+     "note": "one-night price on 2026-11-20"
+    },
+    {
+     "desc": "Stylish Apartment Opposite Agdal Train Station (4.82★, 0.62 km away)",
+     "nightly_mad": 937,
+     "bedrooms": 2,
+     "reviews": 57,
+     "url": "https://www.airbnb.co.uk/rooms/1641219757537679739",
+     "occ": 0.89,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Luxury 2-Bed Apartment – Opposite the TGV Station – Panorami (4.96★, 0.64 km away)",
+     "nightly_mad": 1418,
+     "bedrooms": 2,
+     "reviews": 51,
+     "url": "https://www.airbnb.co.uk/rooms/1578515066405618038",
+     "occ": 0.76,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Station Apartment -Agdal | Chic & Comfort (4.84★, 0.75 km away)",
+     "nightly_mad": 913,
+     "bedrooms": 2,
+     "reviews": 38,
+     "url": "https://www.airbnb.co.uk/rooms/1408785221577383568",
+     "occ": 0.54,
+     "note": "one-night price on 2026-11-28"
+    },
+    {
+     "desc": "Apartment in the centre 2 bedrooms garage (4.35★, 0.47 km away)",
+     "nightly_mad": 575,
+     "bedrooms": 2,
+     "reviews": 37,
+     "url": "https://www.airbnb.co.uk/rooms/1114611395787755719",
+     "occ": 0.43,
+     "note": "one-night price on 2026-11-24"
+    },
+    {
+     "desc": "Well located apartment. (4.56★, 0.82 km away)",
+     "nightly_mad": 716,
+     "bedrooms": 2,
+     "reviews": 36,
+     "url": "https://www.airbnb.co.uk/rooms/1687237438320253778",
+     "occ": 0.83,
+     "note": "one-night price on 2026-11-21"
+    },
+    {
+     "desc": "-bedroom apart ocean views near Four Seasons Hotl2 (4.42★, 0.78 km away)",
+     "nightly_mad": 918,
+     "bedrooms": 2,
+     "reviews": 26,
+     "url": "https://www.airbnb.co.uk/rooms/1737711581506402966",
+     "occ": 0.87,
+     "note": "one-night price on 2026-11-21"
+    }
+   ],
+   "adr_mad": {
+    "bear": 960,
+    "base": 960,
+    "bull": 960
+   },
+   "adr_note": "From your atlas: 22 2-bed Airbnb homes within 1 km of central Akkari, each with a review history (collected 2026-11-20). They list at 738 MAD (£56) / 957 MAD (£73) / 1,163 MAD (£88) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+   "occupancy": {
+    "bear": 0.319,
+    "base": 0.3586,
+    "bull": 0.5638
+   },
+   "occupancy_note": "From your atlas: the same 22 listings are booked 43% / 59% / 72% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 9,316 MAD (£708) / 10,472 MAD (£796) / 16,464 MAD (£1,252) a month. A second check from review counts agrees: the middle listing collects about 30 reviews a year, which points to roughly 130 to 180 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 22% taken already (bookings plus nights the host has blocked; 14 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+   "nearby_revenue_month_mad": [
+    2606,
+    2785,
+    5057,
+    6339,
+    7580,
+    9252,
+    9509,
+    9566,
+    9878,
+    9992,
+    10233,
+    10711,
+    12105,
+    12366,
+    13079,
+    16225,
+    16544,
+    16836,
+    17096,
+    18794,
+    21451,
+    21773
+   ],
+   "potential_month_mad": 18046.5480875
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+   "low": 14571.0,
+   "mid": 16190,
+   "high": 17809.0,
+   "basis": "Agenz's reference for Akkari (16,190 MAD per m² (£1,231), updated 29/01/2026), ± 10%. No comparable adverts were found in Akkari, too few to add anything to it."
+  },
+  "ltr": {
+   "rent_mad_month": {
+    "bear": 8700,
+    "base": 10200,
+    "bull": 10900
+   },
+   "rent_note": "Automatic: 17 asking rents for similar flats in Akkari and next-door Diour Jamaa, L'Ocean, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+   "comps": [
+    {
+     "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 12000.0,
+     "surface_m2": 110.0,
+     "url": "https://www.mubawab.ma/fr/a/8387210/tr%C3%A8s-bel-appartement-%C3%A0-louer-diour-jamaa"
+    },
+    {
+     "desc": "2-bed 113 m², L'Ocean, Rabat",
+     "rent_mad_month": 11500.0,
+     "surface_m2": 113.0,
+     "url": "https://www.mubawab.ma/fr/a/8456657/duplex-meubl%C3%A9-%C3%A0-louer-113-m%C2%B2-%C3%A0-rabat"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 12000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8450231/tr%C3%A8s-bel-appartement-en-location-%C3%A0-diour-jamaa-3-pi%C3%A8ces-confortables"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 10000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8382562/appartement-meubl%C3%A9-neuf-%C3%A0-louer-%E2%80%93-rabat-centre"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 10000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8389662/appartement-meubl%C3%A9-%E2%80%93-diour-jama%C3%A2-rabat"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 12000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8358607/appartement-neuf-meuble-a-louer"
+    },
+    {
+     "desc": "2-bed 117 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 7800.0,
+     "surface_m2": 117.0,
+     "url": "https://www.mubawab.ma/fr/a/8342159/location-d-un-appartement-%C3%A0-diour-jamaa-2-chambres-agr%C3%A9ables-avec-ascenseur"
+    },
+    {
+     "desc": "2-bed 95 m², L'Ocean, Rabat",
+     "rent_mad_month": 9500.0,
+     "surface_m2": 95.0,
+     "url": "https://www.mubawab.ma/fr/a/8285745/un-appartement-meubl%C3%A9-sur-l%E2%80%99oc%C3%A9an"
+    }
+   ]
+  },
+  "flags": [
+   {
+    "severity": "red",
+    "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+   },
+   {
+    "severity": "amber",
+    "text": "Needs about £416 a month in a typical year: above your £400 guide, but inside the 20% margin you allow (up to £480)."
+   },
+   {
+    "severity": "amber",
+    "text": "No comparable flats for sale found in Akkari, so the price check rests on Agenz's published reference alone."
+   },
+   {
+    "severity": "amber",
+    "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+   },
+   {
+    "severity": "amber",
+    "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+   },
+   {
+    "severity": "amber",
+    "text": "Furnishing budget is an assumption: 128,000 MAD (£9,731)."
+   }
+  ],
+  "unknowns": [
+   "Is it titled (titre foncier)? Title number?",
+   "Exact address / map pin",
+   "Year the building was built",
+   "Monthly syndic charge and what it covers",
+   "Surface on the title",
+   "Do the building rules allow short-term letting?",
+   "Agent's buyer-side commission",
+   "Is any furniture or equipment included?"
+  ],
+  "verdict": "conditional",
+  "verdict_label": "INSIDE YOUR 20% MARGIN",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£770 a month. A typical year needs about £416 a month from you: above your £400 guide, but inside the 20% margin you allow (up to £480). A weak year would need £454. 10 of the 22 nearby Airbnbs take enough to keep you at £400 or less, 17 of them at £480 or less. To bring it down to £400 it would take a deposit of about £42,150 (32% of the price) or a price of about 1,682,707 MAD (£127,924). After 25 years the flat is yours and should then pay you about £130 a month."
+ },
+ "metrics": {
+  "asking": 1790000.0,
+  "surface": 107.0,
+  "furniture_value": 0.0,
+  "syndic_month": 1070.0,
+  "ask_m2": 16729.0,
+  "ask_m2_exfurn": 16729.0,
+  "comp_count": 0,
+  "comp_median_m2": null,
+  "comp_min_m2": null,
+  "comp_max_m2": null,
+  "area_low": 14571.0,
+  "area_mid": 16190.0,
+  "area_high": 17809.0,
+  "fair_low": 1559097.0,
+  "fair_mid": 1732330.0,
+  "fair_high": 1905563.0,
+  "ask_vs_mid": 0.0333,
+  "asking_over_fair": 0.0333,
+  "offer_target": 1732330.0,
+  "offer_open": 1611067.0,
+  "offer_walk": 1790000.0,
+  "price": 1732330.0,
+  "reg": 69293.0,
+  "cf": 26085.0,
+  "notary": 20788.0,
+  "misc": 1900,
+  "agent_pct": 0.025,
+  "agent": 43308.0,
+  "closing_total": 161374.0,
+  "closing_pct": 0.0932,
+  "furnishing": 128000.0,
+  "renovation": 0.0,
+  "total_cost": 2021704.0,
+  "cash_needed_c": 2041921.0,
+  "cash_needed_c_home": 155232.0,
+  "loan": 1212631.0,
+  "deposit": 519699.0,
+  "mort_costs": 17502.0,
+  "cash_needed_m": 834841.0,
+  "cash_needed_m_home": 63467.0,
+  "pmt_month": 7077.0,
+  "ins_month": 404.0,
+  "debt_service": 89773.0,
+  "interest_y": 36418.0,
+  "ds_pct": 0.0518,
+  "adr": {
+   "bear": 960.0,
+   "base": 960.0,
+   "bull": 960.0
+  },
+  "occ": {
+   "bear": 0.319,
+   "base": 0.3586,
+   "bull": 0.5638
+  },
+  "syndic_y": 12840.0,
+  "utilities_y": 7800,
+  "internet_y": 7200,
+  "insurance_y": 1500,
+  "owner_tax_y": 0.0,
+  "fixed_y": 29340.0,
+  "var_ex_tax": 0.495,
+  "var_share": 0.575,
+  "nights": {
+   "bear": 116.0,
+   "base": 131.0,
+   "bull": 206.0
+  },
+  "gross": {
+   "bear": 111778.0,
+   "base": 125653.0,
+   "bull": 197556.0
+  },
+  "platform": {
+   "bear": 17326.0,
+   "base": 19476.0,
+   "bull": 30621.0
+  },
+  "mgmt": {
+   "bear": 24591.0,
+   "base": 27644.0,
+   "bull": 43462.0
+  },
+  "maint": {
+   "bear": 5589.0,
+   "base": 6283.0,
+   "bull": 9878.0
+  },
+  "local_tax": {
+   "bear": 7824.0,
+   "base": 8796.0,
+   "bull": 13829.0
+  },
+  "opex": {
+   "bear": 84670.0,
+   "base": 91538.0,
+   "bull": 127130.0
+  },
+  "noi": {
+   "bear": 27108.0,
+   "base": 34115.0,
+   "bull": 70426.0
+  },
+  "tax": {
+   "bear": 8942.0,
+   "base": 10052.0,
+   "bull": 15804.0
+  },
+  "home_tax": {
+   "bear": 1901.0,
+   "base": 3594.0,
+   "bull": 12366.0
+  },
+  "relief": {
+   "bear": 1901.0,
+   "base": 3594.0,
+   "bull": 7284.0
+  },
+  "net": {
+   "bear": 16265.0,
+   "base": 20469.0,
+   "bull": 42255.0
+  },
+  "gross_yield": {
+   "bear": 0.0645,
+   "base": 0.0725,
+   "bull": 0.114
+  },
+  "net_yield_c": {
+   "bear": 0.008,
+   "base": 0.0101,
+   "bull": 0.0209
+  },
+  "net_month_c": {
+   "bear": 1355.0,
+   "base": 1706.0,
+   "bull": 3521.0
+  },
+  "cf_m": {
+   "bear": -71608.0,
+   "base": -65711.0,
+   "bull": -40235.0
+  },
+  "cf_m_month": {
+   "bear": -5967.0,
+   "base": -5476.0,
+   "bull": -3353.0
+  },
+  "coc_m": {
+   "bear": -0.0858,
+   "base": -0.0787,
+   "bull": -0.0482
+  },
+  "dscr": {
+   "bear": 0.302,
+   "base": 0.38,
+   "bull": 0.7845
+  },
+  "be_occ_c": {
+   "bear": 0.197,
+   "base": 0.197,
+   "bull": 0.197
+  },
+  "be_occ_m": {
+   "bear": 0.7998,
+   "base": 0.7998,
+   "bull": 0.7998
+  },
+  "v_adr": 960.0,
+  "v_nights": 21.0,
+  "v_rev": 20160.0,
+  "v_mort": 6761.0,
+  "v_mgmt": 2016.0,
+  "v_profit": 10133.0,
+  "v_profit_home": 770.0,
+  "v_profit_cont": 8117.0,
+  "c_adr": 960.0,
+  "c_nights": 11.0,
+  "c_rev": 10471.0,
+  "c_mort": 7481.0,
+  "c_mgmt": 2304.0,
+  "c_platform": 1623.0,
+  "c_syndic": 1070.0,
+  "c_upkeep": 649.0,
+  "c_ma_tax": 1571.0,
+  "c_home_tax": 0.0,
+  "c_profit": -5476.0,
+  "c_profit_home": -416.0,
+  "rent": {
+   "bear": 8700.0,
+   "base": 10200.0,
+   "bull": 10900.0
+  },
+  "ltr_gross": {
+   "bear": 95735.0,
+   "base": 112241.0,
+   "bull": 119944.0
+  },
+  "ltr_mgmt": {
+   "bear": 7659.0,
+   "base": 8979.0,
+   "bull": 9595.0
+  },
+  "ltr_maint": {
+   "bear": 4787.0,
+   "base": 5612.0,
+   "bull": 5997.0
+  },
+  "ltr_tsc": {
+   "bear": 10052.0,
+   "base": 11785.0,
+   "bull": 12594.0
+  },
+  "ltr_opex": {
+   "bear": 36838.0,
+   "base": 40717.0,
+   "bull": 42527.0
+  },
+  "ltr_noi": {
+   "bear": 58897.0,
+   "base": 71524.0,
+   "bull": 77417.0
+  },
+  "ltr_tax": {
+   "bear": 1744.0,
+   "base": 3469.0,
+   "bull": 4393.0
+  },
+  "ltr_home_tax": {
+   "bear": 21815.0,
+   "base": 25141.0,
+   "bull": 26574.0
+  },
+  "ltr_net": {
+   "bear": 35338.0,
+   "base": 42915.0,
+   "bull": 46450.0
+  },
+  "ltr_net_yield": {
+   "bear": 0.0175,
+   "base": 0.0212,
+   "bull": 0.023
+  },
+  "ltr_relief": {
+   "bear": 7284.0,
+   "base": 7284.0,
+   "bull": 7284.0
+  },
+  "ltr_cf_m": {
+   "bear": -47152.0,
+   "base": -39575.0,
+   "bull": -36040.0
+  },
+  "ltr_syndic": 12840.0,
+  "ds_stress": 98455.0,
+  "st_base_gross": 125653.0,
+  "st_base_net": 20469.0,
+  "st_base_cf": -65711.0,
+  "st_occ_gross": 90613.0,
+  "st_occ_net": 9171.0,
+  "st_occ_cf": -80603.0,
+  "st_adr_gross": 106805.0,
+  "st_adr_net": 14758.0,
+  "st_adr_cf": -73721.0,
+  "st_both_gross": 77021.0,
+  "st_both_net": 3394.0,
+  "st_both_cf": -86379.0,
+  "st_rate_gross": 125653.0,
+  "st_rate_net": 20469.0,
+  "st_rate_cf": -74393.0,
+  "st_all_gross": 77021.0,
+  "st_all_net": 3394.0,
+  "st_all_cf": -95061.0,
+  "growth": {
+   "bear": 0.0,
+   "base": 0.015,
+   "bull": 0.035
+  },
+  "sale": {
+   "bear": 1732330.0,
+   "base": 2010440.0,
+   "bull": 2443623.0
+  },
+  "sale_costs": {
+   "bear": 43308.0,
+   "base": 50261.0,
+   "bull": 61091.0
+  },
+  "tpi": {
+   "bear": 51970.0,
+   "base": 60313.0,
+   "bull": 78070.0
+  },
+  "home_cgt": {
+   "bear": 0.0,
+   "base": 0.0,
+   "bull": 39248.0
+  },
+  "proceeds_c": {
+   "bear": 1637052.0,
+   "base": 1899866.0,
+   "bull": 2265213.0
+  },
+  "proceeds_m": {
+   "bear": 741136.0,
+   "base": 1003950.0,
+   "bull": 1369297.0
+  },
+  "profit_c": {
+   "bear": -200180.0,
+   "base": 62634.0,
+   "bull": 427982.0
+  },
+  "profit_m": {
+   "bear": -750813.0,
+   "base": -487999.0,
+   "bull": -122652.0
+  },
+  "irr_c": {
+   "bear": -0.0108,
+   "base": 0.0032,
+   "bull": 0.02
+  },
+  "irr_m": {
+   "bear": -0.0956,
+   "base": -0.0531,
+   "bull": -0.0114
+  },
+  "cost_base": 1992179.0,
+  "loan_bal_10": 895916.0
+ },
+ "extras": {
+  "real_costs_at_video_occ": -2147.842662017443,
+  "be_adr_at_base_occ": 2523.8413902120355,
+  "be_price": 429859.0147038483,
+  "gap": [
+   [
+    "Fewer nights booked than the video assumes",
+    8719.992000000002
+   ],
+   [
+    "Airbnb's fee",
+    1623.0235999999998
+   ],
+   [
+    "Moroccan taxes",
+    1570.668
+   ],
+   [
+    "Management at 22% instead of 10%",
+    1256.5344000000002
+   ],
+   [
+    "Building service charge",
+    1070.0
+   ],
+   [
+    "VAT and insurance on the mortgage",
+    720.2625626590025
+   ],
+   [
+    "Upkeep, linen, insurance",
+    648.5559999999999
+   ],
+   [
+    "Home-country tax",
+    0.0
+   ]
+  ],
+  "budget_mad": 5261.6,
+  "stretch_mad": 6313.92,
+  "budget_flex": 0.2,
+  "topup": {
+   "bear": 5967.3349108551365,
+   "base": 5475.898910855139,
+   "bull": 3352.885782017443
+  },
+  "occ_for_budget": 0.3758682442268443,
+  "rev_for_budget": 10975.352731423853,
+  "nearby_n": 22,
+  "nearby_ok": 10,
+  "rev_for_stretch": 8499.305672600323,
+  "nearby_ok_stretch": 17,
+  "topup_at_asking": 5724.948730236559,
+  "potential": {
+   "rev": 18046.5480875,
+   "topup": 2873.058591504943,
+   "left": 0.0
+  },
+  "stress": {
+   "occ_down": 6716.898910855139,
+   "price_down": 6143.432810855138,
+   "both": 7198.2828108551375,
+   "occ_pts": 0.1,
+   "price_pct": 0.15
+  },
+  "empty_month": 9926.124910855138,
+  "plan_b": {
+   "rent": 10200.0,
+   "topup": 3297.9520620174426,
+   "left": 0.0
+  },
+  "notary": {
+   "price": 1732330.0,
+   "lines": [
+    [
+     "Registration duty (4% of the price), passed to the tax office",
+     69293.2
+    ],
+    [
+     "Land registry (1.5% of the price) to put the flat in your name",
+     25984.95
+    ],
+    [
+     "Ownership certificate",
+     100
+    ],
+    [
+     "Notary's own fee (1% of the price, at least 2,500 MAD (£190))",
+     17323.3
+    ],
+    [
+     "VAT on the notary's fee (20%)",
+     3464.66
+    ],
+    [
+     "Stamps, copies and file costs",
+     1900
+    ]
+   ],
+   "total": 118066.10999999999,
+   "mortgage_lines": [
+    [
+     "Registering the bank's mortgage at the land registry (0.5% on the first 250,000 MAD (£19,006), 1.5% above)",
+     15689.465
+    ],
+    [
+     "Bank's file fee (0.1% of the loan)",
+     1212.631
+    ],
+    [
+     "Mortgage deed and certificates",
+     600
+    ]
+   ],
+   "mortgage_total": 17502.096,
+   "share": 0.06815451444008935,
+   "example": {
+    "price": 1500000.0,
+    "guide_share": 0.068,
+    "share": 0.06833333333333333
+   }
+  },
+  "fit_target_mad": 5261.6,
+  "deposit_share_for_budget": 0.32005169535144784,
+  "deposit_for_budget": 554435.1534081736,
+  "price_for_budget": 1682706.9237026093,
+  "term_years": 25,
+  "topup_total": 1642769.6732565416,
+  "cash_in_total": 2477610.8838165416,
+  "income_after_payoff_month": 1705.7493599999998,
+  "timeline": [
+   {
+    "year": 5,
+    "loan_left": 1073859.2089754092,
+    "paid_in": 1163395.1452113083,
+    "owned_share": 0.3801070183074765
+   },
+   {
+    "year": 10,
+    "loan_left": 895915.9156620703,
+    "paid_in": 1491949.0798626165,
+    "owned_share": 0.4828260691311296
+   },
+   {
+    "year": 15,
+    "loan_left": 667744.0703510442,
+    "paid_in": 1820503.014513925,
+    "owned_share": 0.6145399142478372
+   },
+   {
+    "year": 20,
+    "loan_left": 375165.51893038023,
+    "paid_in": 2149056.9491652334,
+    "owned_share": 0.7834329954856291
+   },
+   {
+    "year": 25,
+    "loan_left": 0.0,
+    "paid_in": 2477610.8838165416,
+    "owned_share": 1.0
+   }
+  ],
+  "terms": [
+   {
+    "years": 15,
+    "topup": 7977.657790331901,
+    "repayment": 9982.8837903319
+   },
+   {
+    "years": 20,
+    "topup": 6390.428583499797,
+    "repayment": 8395.654583499796
+   },
+   {
+    "years": 25,
+    "topup": 5475.898910855139,
+    "repayment": 7481.124910855137
+   }
+  ]
+ },
+ "evidence": {
+  "agenz": {
+   "mad_per_m2": 16190,
+   "area": "Akkari",
+   "updated": "29/01/2026",
+   "url": "https://agenz.ma/fr/prix-immobilier-maroc/rabat"
+  },
+  "sale": {
+   "count": 0,
+   "in_the_neighbourhood": 0,
+   "next_door": [],
+   "stats_mad_per_m2": null,
+   "search": "https://www.mubawab.ma/fr/sd/rabat/akkari/appartements-a-vendre"
+  },
+  "rent": {
+   "count": 8,
+   "stats_mad_per_m2_month": {
+    "n": 17,
+    "p25": 85.71428571428571,
+    "median": 100.0,
+    "p75": 107.6923076923077
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/akkari/appartements-a-louer"
+  },
+  "str": {
+   "method": "nearby_listings",
+   "matches": 22,
+   "radius_km": 1.0,
+   "whole_city": false,
+   "where": "within 1 km of central Akkari",
+   "price_mad": {
+    "n": 22,
+    "p25": 738.0,
+    "median": 957.0,
+    "p75": 1162.75
+   },
+   "occupancy_open_nights": {
+    "n": 22,
+    "p25": 0.43,
+    "median": 0.5900000000000001,
+    "p75": 0.7175
+   },
+   "open_nights": 243,
+   "revenue_month_mad": {
+    "n": 22,
+    "p25": 9316.25,
+    "median": 10472.0,
+    "p75": 16464.25
+   },
+   "potential_month_mad": 18046.5480875,
+   "top_quarter_occupancy": 0.62,
+   "review_check": {
+    "per_year": 30.189903601661584,
+    "nights_low": 129.38530114997823,
+    "nights_high": 181.1394216099695,
+    "verdict": "agrees"
+   },
+   "nights_year": {
+    "bear": 116.453125,
+    "base": 130.9,
+    "bull": 205.803125
+   },
+   "calendar": {
+    "n": 14,
+    "median_taken": 0.225,
+    "from": "2026-11-20",
+    "to": "2026-12-31"
+   },
+   "collected_on": "2026-11-20",
+   "centre": {
+    "lat": 34.0092,
+    "lng": -6.859,
+    "name": "Akkari, Rabat (centre set in scout.json)"
+   },
+   "source": "your atlas",
+   "atlas_url": "https://iwaheedo.github.io/morocco-str-atlas/"
+  },
+  "market": {
+   "occ": 0.38,
+   "adr_mad": 1052,
+   "city": "rabat",
+   "bedroom_specific": true
+  }
+ },
+ "check": {
+  "verified": true,
+  "cells_checked": 3720,
+  "mismatches": [],
+  "formula_errors": [],
+  "note": null
+ },
+ "message_fr": "Bonjour, je suis intéressé par votre annonce « Charmant Appartement très bien ensoleillé », à 1 790 000 DH.\nAvant d'organiser une visite, pourriez-vous me confirmer :\n1. Le bien est-il titré (titre foncier) ? Si oui, quel est le numéro du titre ?\n2. S'agit-il d'un bien achevé avec permis d'habiter, ou d'une vente sur plan ?\n3. L'adresse ou la localisation exacte (point Google Maps) ?\n4. La superficie exacte inscrite sur le titre (hors terrasse) et l'année de construction ?\n5. Le montant mensuel des charges de syndic ?\n6. La location de courte durée (type Airbnb) est-elle autorisée par le règlement de copropriété ?\n7. Le prix comprend-il des meubles ou de l'équipement ?\n8. Votre commission d'agence côté acheteur, TVA comprise ?\nMerci d'avance.",
+ "message_en": "Hello, I'm interested in your listing “Charmant Appartement très bien ensoleillé”, at 1 790 000 DH. Before arranging a viewing, could you confirm: 1. Is it titled, and what is the title number? 2. Is it finished with a certificate of occupancy, or an off-plan sale? 3. The exact address or a map pin? 4. The exact surface on the title (excluding terrace) and the year built? 5. The monthly service charge? 6. Do the building rules allow short-term letting? 7. Does the price include any furniture or equipment? 8. Your buyer-side commission including VAT? Thank you.",
+ "found_by": "scout"
+}

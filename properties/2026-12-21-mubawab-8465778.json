@@ -1,0 +1,390 @@
+{
+  "id": "mubawab-8465778",
+  "origin": "auto",
+  "short_name": "Rabat Les Orangers",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:46:53",
+  "title": "2-bed, 117 m² — Les Orangers, Rabat",
+  "advert_title": "A vendre appartement",
+  "source_url": "https://www.mubawab.ma/fr/a/8465778/a-vendre-appartement",
+  "listing_date": "2026-12-05",
+  "contact": null,
+  "city": "Rabat",
+  "neighbourhood": "Les Orangers",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "floor": null,
+  "lift": true,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": null,
+  "asking_price_mad": 1500000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 117.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+    {
+      "desc": "2-bed 112 m², Les Orangers, Rabat",
+      "price_mad": 1512000.0,
+      "surface_m2": 112.0,
+      "url": "https://www.mubawab.ma/fr/a/8471380/%C3%A0-vendre-belle-opportunit%C3%A9-les-orangers-rabat",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 118 m², Diour Jamaa, Rabat",
+      "price_mad": 2050000.0,
+      "surface_m2": 118.0,
+      "url": "https://www.mubawab.ma/fr/a/8383112/appartement-118m2-%C3%A0-vendre-%C3%A0-diour-jamaa",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 120 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 2700000.0,
+      "surface_m2": 120.0,
+      "url": "https://www.mubawab.ma/fr/a/8358310/%C3%A0-vendre-%E2%80%93-appartement-%C3%A0-fort-potentiel-au-haut-hassan-rabat",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 113 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 2000000.0,
+      "surface_m2": 113.0,
+      "url": "https://www.mubawab.ma/fr/a/8377035/appartement-%C3%A0-vendre-en-hassan-centre-ville-surface-totale-113-m%C2%B2-places-de-stationnement-et-terrasse",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 111 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 1998000.0,
+      "surface_m2": 111.0,
+      "url": "https://www.mubawab.ma/fr/a/8428763/appartement-%C3%A0-vendre-de-111-0-m%C2%B2-%C3%A0-rabat-hassan",
+      "note": ""
+    },
+    {
+      "desc": "4-bed 123 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 2500000.0,
+      "surface_m2": 123.0,
+      "url": "https://www.mubawab.ma/fr/a/8428001/superbe-appartement-%C3%A0-vendre-en-hassan",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+      "price_mad": 1430000.0,
+      "surface_m2": 110.0,
+      "url": "https://www.mubawab.ma/fr/a/8425408/%C3%A0-vendre-appartement",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 124 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 2800000.0,
+      "surface_m2": 124.0,
+      "url": "https://www.mubawab.ma/fr/a/8421419/%C3%A0-vendre-%E2%80%93-local-professionnel-%C3%A0-hassan",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 110 m², Diour Jamaa, Rabat",
+      "price_mad": 1950000.0,
+      "surface_m2": 110.0,
+      "url": "https://www.mubawab.ma/fr/a/8327448/appartement-%C3%A0-l-achat-%C3%A0-diour-jamaa-4-pi%C3%A8ces-cuisine-bien-%C3%A9quip%C3%A9e",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 107 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 2300000.0,
+      "surface_m2": 107.0,
+      "url": "https://www.mubawab.ma/fr/a/8465807/appartement-%C3%A0-l-achat-en-hassan-centre-ville-superficie-107-m%C2%B2-ascenseur-et-terrasse",
+      "note": ""
+    }
+  ],
+  "furnishing_mad": 140000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+    "comps": [
+      {
+        "desc": "Beautiful apartment center rabat 1/411 (4.81★, 0.90 km away)",
+        "nightly_mad": 915,
+        "bedrooms": 2,
+        "reviews": 355,
+        "url": "https://www.airbnb.co.uk/rooms/18328965",
+        "occ": 0.65,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 2/310 (4.82★, 0.75 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 281,
+        "url": "https://www.airbnb.co.uk/rooms/19161607",
+        "occ": 0.58,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Casa Lucia(lux family apartment)(Fibre Optique) (4.87★, 0.81 km away)",
+        "nightly_mad": 744,
+        "bedrooms": 2,
+        "reviews": 259,
+        "url": "https://www.airbnb.co.uk/rooms/37229637",
+        "occ": 0.63,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "Rabat view from the sky No. 2, panoramic, city center (5★, 0.97 km away)",
+        "nightly_mad": 799,
+        "bedrooms": 2,
+        "reviews": 170,
+        "url": "https://www.airbnb.co.uk/rooms/1075903231100688387",
+        "occ": 0.78,
+        "note": "one-night price on 2026-11-29"
+      },
+      {
+        "desc": "Hassan Centre Rabat – Elegance and Comfort (4.91★, 0.92 km away)",
+        "nightly_mad": 1018,
+        "bedrooms": 2,
+        "reviews": 164,
+        "url": "https://www.airbnb.co.uk/rooms/1354954806884167282",
+        "occ": 0.91,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 4/417 (4.82★, 0.87 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 156,
+        "url": "https://www.airbnb.co.uk/rooms/46938929",
+        "occ": 0.56,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Senior Suite Balima Harcourt 22 (4.87★, 0.75 km away)",
+        "nightly_mad": 1488,
+        "bedrooms": 2,
+        "reviews": 141,
+        "url": "https://www.airbnb.co.uk/rooms/38505382",
+        "occ": 0.5,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Spacious City-Center Stay (4.88★, 0.82 km away)",
+        "nightly_mad": 1099,
+        "bedrooms": 2,
+        "reviews": 125,
+        "url": "https://www.airbnb.co.uk/rooms/1458837800554165793",
+        "occ": 0.91,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Elegant 2BR in the heart of Hassan by MERAT HOME (4.63★, 0.81 km away)",
+        "nightly_mad": 717,
+        "bedrooms": 2,
+        "reviews": 112,
+        "url": "https://www.airbnb.co.uk/rooms/1502015797116483143",
+        "occ": 0.91,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Suite with a view of Balima Sce33 (4.81★, 0.74 km away)",
+        "nightly_mad": 807,
+        "bedrooms": 2,
+        "reviews": 101,
+        "url": "https://www.airbnb.co.uk/rooms/50045860",
+        "occ": 0.49,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 6/419 (4.8★, 0.86 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 95,
+        "url": "https://www.airbnb.co.uk/rooms/51575990",
+        "occ": 0.48,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Immersion in the heart of Rabat (4.93★, 0.81 km away)",
+        "nightly_mad": 1174,
+        "bedrooms": 2,
+        "reviews": 87,
+        "url": "https://www.airbnb.co.uk/rooms/1188164131390437393",
+        "occ": 0.64,
+        "note": "one-night price on 2026-12-01"
+      }
+    ],
+    "adr_mad": {
+      "bear": 870,
+      "base": 870,
+      "bull": 870
+    },
+    "adr_note": "From your atlas: 54 2-bed Airbnb homes within 1 km of central Les Orangers, each with a review history (collected 2026-11-20). They list at 758 MAD (£58) / 870 MAD (£66) / 1,012 MAD (£77) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+    "occupancy": {
+      "bear": 0.2473,
+      "base": 0.3428,
+      "bull": 0.4424
+    },
+    "occupancy_note": "From your atlas: the same 54 listings are booked 39% / 49% / 66% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 6,544 MAD (£497) / 9,071 MAD (£690) / 11,708 MAD (£890) a month. A second check from review counts agrees: the middle listing collects about 19 reviews a year, which points to roughly 80 to 110 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 26% taken already (bookings plus nights the host has blocked; 39 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+    "nearby_revenue_month_mad": [
+      2606,
+      2631,
+      2760,
+      2785,
+      4118,
+      4233,
+      4400,
+      5527,
+      5544,
+      5886,
+      6113,
+      6166,
+      6300,
+      6384,
+      7024,
+      7125,
+      7252,
+      7686,
+      7759,
+      7984,
+      8086,
+      8255,
+      8265,
+      8464,
+      8766,
+      8839,
+      8975,
+      9167,
+      9173,
+      9544,
+      9566,
+      9761,
+      10266,
+      10670,
+      10717,
+      10911,
+      10973,
+      11379,
+      11477,
+      11502,
+      11777,
+      11946,
+      11995,
+      12654,
+      13233,
+      14601,
+      14802,
+      15134,
+      15169,
+      15310,
+      18046,
+      18800,
+      19216,
+      20171
+    ],
+    "potential_month_mad": 16391.971101333336
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+    "low": 11700.0,
+    "mid": 16077.272727272728,
+    "high": 20322.58064516129,
+    "basis": "Automatic: the median of 10 comparable adverts less 10% (16,077 MAD per m² (£1,222)). Only 1 of them is in Les Orangers itself; the rest are in next-door Hassan - Centre Ville, Diour Jamaa, which is weaker evidence than prices from the same neighbourhood. There is no published reference for Les Orangers. A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+    "rent_mad_month": {
+      "bear": 9700,
+      "base": 11100,
+      "bull": 12400
+    },
+    "rent_note": "Automatic: 24 asking rents for similar flats in Les Orangers and next-door Hassan - Centre Ville, Diour Jamaa, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+    "comps": [
+      {
+        "desc": "2-bed 117 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 7800.0,
+        "surface_m2": 117.0,
+        "url": "https://www.mubawab.ma/fr/a/8342159/location-d-un-appartement-%C3%A0-diour-jamaa-2-chambres-agr%C3%A9ables-avec-ascenseur"
+      },
+      {
+        "desc": "2-bed 120 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 9500.0,
+        "surface_m2": 120.0,
+        "url": "https://www.mubawab.ma/fr/a/8168520/1er-d%C3%A9cembre-hassan-appart-meubl%C3%A9-style-europ%C3%A9en"
+      },
+      {
+        "desc": "2-bed 120 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 120.0,
+        "url": "https://www.mubawab.ma/fr/a/8421383/location-appartement-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 120 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 9000.0,
+        "surface_m2": 120.0,
+        "url": "https://www.mubawab.ma/fr/a/8455684/superbe-appartement-%C3%A0-louer-en-hassan-centre-ville-superficie-120-m%C2%B2-grande-terrasse"
+      },
+      {
+        "desc": "2-bed 110 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 11500.0,
+        "surface_m2": 110.0,
+        "url": "https://www.mubawab.ma/fr/a/8469662/location-d-un-appartement-en-hassan-centre-ville-2-belles-chambres"
+      },
+      {
+        "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 110.0,
+        "url": "https://www.mubawab.ma/fr/a/8387210/tr%C3%A8s-bel-appartement-%C3%A0-louer-diour-jamaa"
+      },
+      {
+        "desc": "2-bed 130 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 15000.0,
+        "surface_m2": 130.0,
+        "url": "https://www.mubawab.ma/fr/a/8281318/location-appartement-meubl%C3%A9-%C3%A0-hassan-rabat"
+      },
+      {
+        "desc": "2-bed 130 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 14000.0,
+        "surface_m2": 130.0,
+        "url": "https://www.mubawab.ma/fr/a/8438420/location-appartement-meubl%C3%A9-%C3%A0-diour-jama%C3%A2"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "red",
+      "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+    },
+    {
+      "severity": "amber",
+      "text": "Only 1 comparable flat for sale in Les Orangers itself, so the price check also uses adverts in next-door Hassan - Centre Ville, Diour Jamaa. Weaker evidence than prices from the same neighbourhood."
+    },
+    {
+      "severity": "amber",
+      "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+    },
+    {
+      "severity": "amber",
+      "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+    },
+    {
+      "severity": "amber",
+      "text": "Furnishing budget is an assumption: 140,000 MAD (£10,643)."
+    }
+  ],
+  "unknowns": [
+    "Is it titled (titre foncier)? Title number?",
+    "Exact address / map pin",
+    "Year the building was built",
+    "Monthly syndic charge and what it covers",
+    "Surface on the title",
+    "Do the building rules allow short-term letting?",
+    "Agent's buyer-side commission",
+    "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£710 a month. You would put in about £393 a month (your guide is £400); a weak year would need £474 (inside your 20% margin). 28 of the 54 nearby Airbnbs take enough to keep you at £400 or less, 41 of them at £480 or less. After 25 years the flat is yours and should then pay you about £93 a month."
+}

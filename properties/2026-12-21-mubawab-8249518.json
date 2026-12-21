@@ -1,0 +1,380 @@
+{
+  "id": "mubawab-8249518",
+  "origin": "auto",
+  "short_name": "Rabat L'Ocean",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:45:08",
+  "title": "2-bed, 82 m² — L'Ocean, Rabat",
+  "advert_title": "Appartement haut standing à Rabat",
+  "source_url": "https://www.mubawab.ma/fr/a/8249518/appartement-haut-standing-à-rabat",
+  "listing_date": "2025-11-09",
+  "contact": null,
+  "city": "Rabat",
+  "neighbourhood": "L'Ocean",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "floor": "4ème",
+  "lift": true,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": null,
+  "asking_price_mad": 1750000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 82.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+    {
+      "desc": "2-bed 80 m², L'Ocean, Rabat",
+      "price_mad": 1000000.0,
+      "surface_m2": 80.0,
+      "url": "https://www.mubawab.ma/fr/a/8432965/appartement-r%C3%A9nov%C3%A9-de-80-m%C2%B2-%C3%A0-vendre-%C3%A0-l%E2%80%99oc%C3%A9an",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 84 m², L'Ocean, Rabat",
+      "price_mad": 145000000.0,
+      "surface_m2": 84.0,
+      "url": "https://www.mubawab.ma/fr/a/8356016/vente-d-un-appartement-dans-le-quartier-de-l-oc%C3%A9an-2-belles-chambres-meubl%C3%A9",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 95 m², L'Ocean, Rabat",
+      "price_mad": 1300000.0,
+      "surface_m2": 95.0,
+      "url": "https://www.mubawab.ma/fr/a/8473529/vente-un-appartement-%C3%A0-le-haut-oc%C3%A9an",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 100 m², Médina, Rabat",
+      "price_mad": 2000000.0,
+      "surface_m2": 100.0,
+      "url": "https://www.mubawab.ma/fr/a/8467952/bel-appartement-%C3%A0-vendre-%C3%A0-m%C3%A9dina-surface-totale-100-m%C2%B2-terrasse",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 107 m², Akkari, Rabat",
+      "price_mad": 1790000.0,
+      "surface_m2": 107.0,
+      "url": "https://www.mubawab.ma/fr/a/8419492/charmant-appartement-tr%C3%A8s-bien-ensoleill%C3%A9",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+      "price_mad": 1430000.0,
+      "surface_m2": 110.0,
+      "url": "https://www.mubawab.ma/fr/a/8425408/%C3%A0-vendre-appartement",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 110 m², Diour Jamaa, Rabat",
+      "price_mad": 1950000.0,
+      "surface_m2": 110.0,
+      "url": "https://www.mubawab.ma/fr/a/8327448/appartement-%C3%A0-l-achat-%C3%A0-diour-jamaa-4-pi%C3%A8ces-cuisine-bien-%C3%A9quip%C3%A9e",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 118 m², Diour Jamaa, Rabat",
+      "price_mad": 2050000.0,
+      "surface_m2": 118.0,
+      "url": "https://www.mubawab.ma/fr/a/8383112/appartement-118m2-%C3%A0-vendre-%C3%A0-diour-jamaa",
+      "note": ""
+    }
+  ],
+  "furnishing_mad": 98000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+    "comps": [
+      {
+        "desc": "Beautiful apartment center rabat 1/411 (4.81★, 0.92 km away)",
+        "nightly_mad": 915,
+        "bedrooms": 2,
+        "reviews": 355,
+        "url": "https://www.airbnb.co.uk/rooms/18328965",
+        "occ": 0.65,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 2/310 (4.82★, 0.87 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 281,
+        "url": "https://www.airbnb.co.uk/rooms/19161607",
+        "occ": 0.58,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "ocean view! Fiber optic and secure parking (4.75★, 0.75 km away)",
+        "nightly_mad": 1171,
+        "bedrooms": 2,
+        "reviews": 227,
+        "url": "https://www.airbnb.co.uk/rooms/671861322929391304",
+        "occ": 0.74,
+        "note": "one-night price on 2026-12-09"
+      },
+      {
+        "desc": "Apartment with sea view RABAT (4.53★, 0.50 km away)",
+        "nightly_mad": 554,
+        "bedrooms": 2,
+        "reviews": 208,
+        "url": "https://www.airbnb.co.uk/rooms/1221981825593060294",
+        "occ": 0.91,
+        "note": "one-night price on 2026-11-21"
+      },
+      {
+        "desc": "RABAT sea view apartment (4.48★, 0.42 km away)",
+        "nightly_mad": 656,
+        "bedrooms": 2,
+        "reviews": 182,
+        "url": "https://www.airbnb.co.uk/rooms/1210358220165521152",
+        "occ": 0.87,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Rabat view from the sky No. 2, panoramic, city center (5★, 0.82 km away)",
+        "nightly_mad": 799,
+        "bedrooms": 2,
+        "reviews": 170,
+        "url": "https://www.airbnb.co.uk/rooms/1075903231100688387",
+        "occ": 0.78,
+        "note": "one-night price on 2026-11-29"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 4/417 (4.82★, 0.79 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 156,
+        "url": "https://www.airbnb.co.uk/rooms/46938929",
+        "occ": 0.56,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Comfortable and bright apartment in Rabat (4.88★, 0.27 km away)",
+        "nightly_mad": 836,
+        "bedrooms": 2,
+        "reviews": 145,
+        "url": "https://www.airbnb.co.uk/rooms/1261095028406397451",
+        "occ": 0.82,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Stylish APPT 2 BDR Downtown of Rabat by MERAT HOME (4.64★, 0.51 km away)",
+        "nightly_mad": 585,
+        "bedrooms": 2,
+        "reviews": 144,
+        "url": "https://www.airbnb.co.uk/rooms/1303803099266689966",
+        "occ": 0.85,
+        "note": "one-night price on 2026-12-20"
+      },
+      {
+        "desc": "Senior Suite Balima Harcourt 22 (4.87★, 1.00 km away)",
+        "nightly_mad": 1488,
+        "bedrooms": 2,
+        "reviews": 141,
+        "url": "https://www.airbnb.co.uk/rooms/38505382",
+        "occ": 0.5,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "The Palm apartment (4.93★, 0.36 km away)",
+        "nightly_mad": 825,
+        "bedrooms": 2,
+        "reviews": 130,
+        "url": "https://www.airbnb.co.uk/rooms/1282681225695702623",
+        "occ": 0.8,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 6/419 (4.8★, 0.80 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 95,
+        "url": "https://www.airbnb.co.uk/rooms/51575990",
+        "occ": 0.48,
+        "note": "one-night price on 2026-11-22"
+      }
+    ],
+    "adr_mad": {
+      "bear": 800,
+      "base": 800,
+      "bull": 800
+    },
+    "adr_note": "From your atlas: 54 2-bed Airbnb homes within 1 km of central L'Ocean, each with a review history (collected 2026-11-20). They list at 657 MAD (£50) / 803 MAD (£61) / 916 MAD (£70) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+    "occupancy": {
+      "bear": 0.298,
+      "base": 0.3899,
+      "bull": 0.4835
+    },
+    "occupancy_note": "From your atlas: the same 54 listings are booked 44% / 60% / 79% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 7,250 MAD (£551) / 9,488 MAD (£721) / 11,765 MAD (£894) a month. A second check from review counts agrees: the middle listing collects about 32 reviews a year, which points to roughly 140 to 190 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 26% taken already (bookings plus nights the host has blocked; 41 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+    "nearby_revenue_month_mad": [
+      2760,
+      3420,
+      4181,
+      4400,
+      5886,
+      6113,
+      6300,
+      6346,
+      6384,
+      7024,
+      7080,
+      7092,
+      7125,
+      7250,
+      7252,
+      7686,
+      7794,
+      7875,
+      7974,
+      8086,
+      8164,
+      8227,
+      8265,
+      8688,
+      8839,
+      9173,
+      9215,
+      9761,
+      9981,
+      10030,
+      10138,
+      10167,
+      10194,
+      10670,
+      10717,
+      10973,
+      11477,
+      11502,
+      11517,
+      11729,
+      11777,
+      11863,
+      11995,
+      12102,
+      12654,
+      13309,
+      13345,
+      13949,
+      14802,
+      15134,
+      15169,
+      17630,
+      18046,
+      18208
+    ],
+    "potential_month_mad": 15144.2166425
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+    "low": 11250.0,
+    "mid": 15345.833993347062,
+    "high": 1553571.4285714286,
+    "basis": "Automatic: the median of 8 comparable adverts less 10% (15,346 MAD per m² (£1,167)). Only 3 of them are in L'Ocean itself; the rest are in next-door Diour Jamaa, Médina, Akkari, which is weaker evidence than prices from the same neighbourhood. There is no published reference for L'Ocean. A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+    "rent_mad_month": {
+      "bear": 7700,
+      "base": 7800,
+      "bull": 8000
+    },
+    "rent_note": "Automatic: 8 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+    "comps": [
+      {
+        "desc": "2-bed 80 m², L'Ocean, Rabat",
+        "rent_mad_month": 13000.0,
+        "surface_m2": 80.0,
+        "url": "https://www.mubawab.ma/fr/a/8296505/tr%C3%A8s-bel-appartement-en-location-%C3%A0-l-oc%C3%A9an-2-belles-chambres-grand-balcon"
+      },
+      {
+        "desc": "2-bed 75 m², L'Ocean, Rabat",
+        "rent_mad_month": 7500.0,
+        "surface_m2": 75.0,
+        "url": "https://www.mubawab.ma/fr/a/8459428/bel-appartement-en-location-%C3%A0-l-ocean-superficie-75-m%C2%B2-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 90 m², L'Ocean, Rabat",
+        "rent_mad_month": 8500.0,
+        "surface_m2": 90.0,
+        "url": "https://www.mubawab.ma/fr/a/8289542/appartement-en-location-%C3%A0-l-ocean-2-belles-chambres-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 70 m², L'Ocean, Rabat",
+        "rent_mad_month": 7500.0,
+        "surface_m2": 70.0,
+        "url": "https://www.mubawab.ma/fr/a/8464894/appartement-meubl%C3%A9-%C3%A0-louer-oc%C3%A9an"
+      },
+      {
+        "desc": "2-bed 95 m², L'Ocean, Rabat",
+        "rent_mad_month": 9500.0,
+        "surface_m2": 95.0,
+        "url": "https://www.mubawab.ma/fr/a/8285745/un-appartement-meubl%C3%A9-sur-l%E2%80%99oc%C3%A9an"
+      },
+      {
+        "desc": "2-bed 113 m², L'Ocean, Rabat",
+        "rent_mad_month": 11500.0,
+        "surface_m2": 113.0,
+        "url": "https://www.mubawab.ma/fr/a/8456657/duplex-meubl%C3%A9-%C3%A0-louer-113-m%C2%B2-%C3%A0-rabat"
+      },
+      {
+        "desc": "2-bed 120 m², L'Ocean, Rabat",
+        "rent_mad_month": 10000.0,
+        "surface_m2": 120.0,
+        "url": "https://www.mubawab.ma/fr/a/8461122/superbe-appartement-%C3%A0-louer-%C3%A0-l-ocean-2-chambres-agr%C3%A9ables"
+      },
+      {
+        "desc": "2-bed 120 m², L'Ocean, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 120.0,
+        "url": "https://www.mubawab.ma/fr/a/8351655/appartement-luxueuse-%C3%A0-louer-r%C3%A9sidence-les-rosiers"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "red",
+      "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+    },
+    {
+      "severity": "amber",
+      "text": "The sums assume you negotiate the price down to the fair value, 28% below asking. If the seller will not move that far, every number here gets worse."
+    },
+    {
+      "severity": "amber",
+      "text": "Only 3 comparable flats for sale in L'Ocean itself, so the price check also uses adverts in next-door Diour Jamaa, Médina, Akkari. Weaker evidence than prices from the same neighbourhood."
+    },
+    {
+      "severity": "amber",
+      "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+    },
+    {
+      "severity": "amber",
+      "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+    },
+    {
+      "severity": "amber",
+      "text": "Furnishing budget is an assumption: 98,000 MAD (£7,450)."
+    }
+  ],
+  "unknowns": [
+    "Is it titled (titre foncier)? Title number?",
+    "Exact address / map pin",
+    "Year the building was built",
+    "Monthly syndic charge and what it covers",
+    "Surface on the title",
+    "Do the building rules allow short-term letting?",
+    "Agent's buyer-side commission",
+    "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£681 a month. You would put in about £273 a month (your guide is £400); a weak year would need £346. That is at a price of 1,258,358 MAD (£95,664), 28% under asking; at the full asking price it would be £435 a month (inside your 20% margin). 50 of the 54 nearby Airbnbs take enough to keep you at £400 or less, 53 of them at £480 or less. After 25 years the flat is yours and should then pay you about £118 a month."
+}

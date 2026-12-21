@@ -1,0 +1,1011 @@
+{
+ "run_id": "20261221-204536-8404491",
+ "at": "2026-12-21T20:45:36",
+ "url": "https://www.mubawab.ma/fr/a/8404491/appartement-en-vente-situé-à-diour-jamae",
+ "source": "auto",
+ "sheet": "P06 Rabat Diour Jamaa",
+ "home_currency": "GBP",
+ "fx_home": 13.154,
+ "terms": {
+  "ltv": 0.7,
+  "rate": 0.0453,
+  "rate_eff": 0.049830000000000006,
+  "term_years": 25,
+  "video_occ": 0.7,
+  "video_mgmt_pct": 0.1,
+  "mgmt_pct": 0.22,
+  "platform_pct": 0.155,
+  "utilities_month": 650,
+  "internet_month": 400,
+  "subs_month": 200,
+  "home_tax_rate": 0.4,
+  "defaults_as_of": "2026-11-20"
+ },
+ "record": {
+  "id": "mubawab-8404491",
+  "origin": "auto",
+  "short_name": "Rabat Diour Jamaa",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:45:35",
+  "title": "2-bed, 78 m² — Diour Jamaa, Rabat",
+  "advert_title": "Appartement en vente situé à Diour Jamae",
+  "source_url": "https://www.mubawab.ma/fr/a/8404491/appartement-en-vente-situé-à-diour-jamae",
+  "listing_date": "2026-08-26",
+  "contact": "Dar Immo ref 3380",
+  "city": "Rabat",
+  "neighbourhood": "Diour Jamaa",
+  "address_note": "Mubawab files this advert under the city only; its title names Diour Jamaa, so it is compared with the flats and Airbnbs there.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "floor": null,
+  "lift": null,
+  "year_built": null,
+  "condition": null,
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": "agent",
+  "asking_price_mad": 1500000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 78.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+   {
+    "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+    "price_mad": 1430000.0,
+    "surface_m2": 110.0,
+    "url": "https://www.mubawab.ma/fr/a/8425408/%C3%A0-vendre-appartement",
+    "note": ""
+   },
+   {
+    "desc": "3-bed 110 m², Diour Jamaa, Rabat",
+    "price_mad": 1950000.0,
+    "surface_m2": 110.0,
+    "url": "https://www.mubawab.ma/fr/a/8327448/appartement-%C3%A0-l-achat-%C3%A0-diour-jamaa-4-pi%C3%A8ces-cuisine-bien-%C3%A9quip%C3%A9e",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 80 m², L'Ocean, Rabat",
+    "price_mad": 1000000.0,
+    "surface_m2": 80.0,
+    "url": "https://www.mubawab.ma/fr/a/8432965/appartement-r%C3%A9nov%C3%A9-de-80-m%C2%B2-%C3%A0-vendre-%C3%A0-l%E2%80%99oc%C3%A9an",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 82 m², L'Ocean, Rabat",
+    "price_mad": 1750000.0,
+    "surface_m2": 82.0,
+    "url": "https://www.mubawab.ma/fr/a/8249518/appartement-haut-standing-%C3%A0-rabat",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 95 m², L'Ocean, Rabat",
+    "price_mad": 1300000.0,
+    "surface_m2": 95.0,
+    "url": "https://www.mubawab.ma/fr/a/8473529/vente-un-appartement-%C3%A0-le-haut-oc%C3%A9an",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 107 m², Akkari, Rabat",
+    "price_mad": 1790000.0,
+    "surface_m2": 107.0,
+    "url": "https://www.mubawab.ma/fr/a/8419492/charmant-appartement-tr%C3%A8s-bien-ensoleill%C3%A9",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 112 m², Les Orangers, Rabat",
+    "price_mad": 1512000.0,
+    "surface_m2": 112.0,
+    "url": "https://www.mubawab.ma/fr/a/8471380/%C3%A0-vendre-belle-opportunit%C3%A9-les-orangers-rabat",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 117 m², Les Orangers, Rabat",
+    "price_mad": 1500000.0,
+    "surface_m2": 117.0,
+    "url": "https://www.mubawab.ma/fr/a/8465778/a-vendre-appartement",
+    "note": ""
+   }
+  ],
+  "furnishing_mad": 94000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+   "comps": [
+    {
+     "desc": "Beautiful apartment center rabat 2/310 (4.82★, 0.92 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 281,
+     "url": "https://www.airbnb.co.uk/rooms/19161607",
+     "occ": 0.58,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Casa Lucia(lux family apartment)(Fibre Optique) (4.87★, 0.50 km away)",
+     "nightly_mad": 744,
+     "bedrooms": 2,
+     "reviews": 259,
+     "url": "https://www.airbnb.co.uk/rooms/37229637",
+     "occ": 0.63,
+     "note": "one-night price on 2026-11-23"
+    },
+    {
+     "desc": "ocean view! Fiber optic and secure parking (4.75★, 0.84 km away)",
+     "nightly_mad": 1171,
+     "bedrooms": 2,
+     "reviews": 227,
+     "url": "https://www.airbnb.co.uk/rooms/671861322929391304",
+     "occ": 0.74,
+     "note": "one-night price on 2026-12-09"
+    },
+    {
+     "desc": "Apartment with sea view RABAT (4.53★, 0.76 km away)",
+     "nightly_mad": 554,
+     "bedrooms": 2,
+     "reviews": 208,
+     "url": "https://www.airbnb.co.uk/rooms/1221981825593060294",
+     "occ": 0.91,
+     "note": "one-night price on 2026-11-21"
+    },
+    {
+     "desc": "RABAT sea view apartment (4.48★, 0.73 km away)",
+     "nightly_mad": 656,
+     "bedrooms": 2,
+     "reviews": 182,
+     "url": "https://www.airbnb.co.uk/rooms/1210358220165521152",
+     "occ": 0.87,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Beautiful apartment center rabat 4/417 (4.82★, 0.95 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 156,
+     "url": "https://www.airbnb.co.uk/rooms/46938929",
+     "occ": 0.56,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Comfortable and bright apartment in Rabat (4.88★, 0.86 km away)",
+     "nightly_mad": 836,
+     "bedrooms": 2,
+     "reviews": 145,
+     "url": "https://www.airbnb.co.uk/rooms/1261095028406397451",
+     "occ": 0.82,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Stylish APPT 2 BDR Downtown of Rabat by MERAT HOME (4.64★, 0.76 km away)",
+     "nightly_mad": 585,
+     "bedrooms": 2,
+     "reviews": 144,
+     "url": "https://www.airbnb.co.uk/rooms/1303803099266689966",
+     "occ": 0.85,
+     "note": "one-night price on 2026-12-20"
+    },
+    {
+     "desc": "Senior Suite Balima Harcourt 22 (4.87★, 0.99 km away)",
+     "nightly_mad": 1488,
+     "bedrooms": 2,
+     "reviews": 141,
+     "url": "https://www.airbnb.co.uk/rooms/38505382",
+     "occ": 0.5,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "The Palm apartment (4.93★, 0.88 km away)",
+     "nightly_mad": 825,
+     "bedrooms": 2,
+     "reviews": 130,
+     "url": "https://www.airbnb.co.uk/rooms/1282681225695702623",
+     "occ": 0.8,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Suite with a view of Balima Sce33 (4.81★, 0.98 km away)",
+     "nightly_mad": 807,
+     "bedrooms": 2,
+     "reviews": 101,
+     "url": "https://www.airbnb.co.uk/rooms/50045860",
+     "occ": 0.49,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Beautiful apartment center rabat 6/419 (4.8★, 0.95 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 95,
+     "url": "https://www.airbnb.co.uk/rooms/51575990",
+     "occ": 0.48,
+     "note": "one-night price on 2026-11-22"
+    }
+   ],
+   "adr_mad": {
+    "bear": 780,
+    "base": 780,
+    "bull": 780
+   },
+   "adr_note": "From your atlas: 51 2-bed Airbnb homes within 1 km of central Diour Jamaa, each with a review history (collected 2026-11-20). They list at 612 MAD (£47) / 783 MAD (£60) / 912 MAD (£69) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+   "occupancy": {
+    "bear": 0.2987,
+    "base": 0.3866,
+    "bull": 0.4851
+   },
+   "occupancy_note": "From your atlas: the same 51 listings are booked 42% / 59% / 80% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 7,086 MAD (£539) / 9,173 MAD (£697) / 11,510 MAD (£875) a month. A second check from review counts agrees: the middle listing collects about 30 reviews a year, which points to roughly 130 to 180 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 24% taken already (bookings plus nights the host has blocked; 36 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+   "nearby_revenue_month_mad": [
+    2606,
+    2760,
+    2785,
+    3420,
+    4400,
+    5886,
+    6113,
+    6166,
+    6300,
+    6346,
+    6384,
+    7024,
+    7080,
+    7092,
+    7125,
+    7250,
+    7252,
+    7686,
+    7794,
+    7875,
+    7974,
+    7984,
+    8086,
+    8688,
+    8839,
+    9173,
+    9215,
+    9566,
+    9761,
+    9981,
+    10030,
+    10138,
+    10194,
+    10670,
+    10717,
+    10973,
+    11477,
+    11502,
+    11517,
+    11729,
+    11777,
+    13309,
+    13345,
+    13949,
+    14802,
+    15134,
+    15169,
+    16225,
+    17630,
+    18046,
+    18208
+   ],
+   "potential_month_mad": 14762.200366833333
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+   "low": 11250.0,
+   "mid": 12232.894736842105,
+   "high": 19207.317073170732,
+   "basis": "Automatic: the median of 8 comparable adverts less 10% (12,233 MAD per m² (£930)). Only 2 of them are in Diour Jamaa itself; the rest are in next-door L'Ocean, Les Orangers, Akkari, which is weaker evidence than prices from the same neighbourhood. There is no published reference for Diour Jamaa. A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+   "rent_mad_month": {
+    "bear": 7400,
+    "base": 8000,
+    "bull": 8900
+   },
+   "rent_note": "Automatic: 9 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+   "comps": [
+    {
+     "desc": "2-bed 80 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 6000.0,
+     "surface_m2": 80.0,
+     "url": "https://www.mubawab.ma/fr/a/8468491/location-d-un-appartement-%C3%A0-diour-jamaa-2-belles-chambres-terrasse-et-ascenseur"
+    },
+    {
+     "desc": "2-bed 74 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 8000.0,
+     "surface_m2": 74.0,
+     "url": "https://www.mubawab.ma/fr/a/8459891/louez-cet-appartement-%C3%A0-diour-jamaa-1-espace-de-vie-bien-meubl%C3%A9"
+    },
+    {
+     "desc": "2-bed 64 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 10500.0,
+     "surface_m2": 64.0,
+     "url": "https://www.mubawab.ma/fr/a/8422188/location-appartement-meubl%C3%A9-%C3%A0-diour-jamaa"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 12000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8450231/tr%C3%A8s-bel-appartement-en-location-%C3%A0-diour-jamaa-3-pi%C3%A8ces-confortables"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 10000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8382562/appartement-meubl%C3%A9-neuf-%C3%A0-louer-%E2%80%93-rabat-centre"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 10000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8389662/appartement-meubl%C3%A9-%E2%80%93-diour-jama%C3%A2-rabat"
+    },
+    {
+     "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 12000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8358607/appartement-neuf-meuble-a-louer"
+    },
+    {
+     "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+     "rent_mad_month": 12000.0,
+     "surface_m2": 110.0,
+     "url": "https://www.mubawab.ma/fr/a/8387210/tr%C3%A8s-bel-appartement-%C3%A0-louer-diour-jamaa"
+    }
+   ]
+  },
+  "flags": [
+   {
+    "severity": "red",
+    "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+   },
+   {
+    "severity": "amber",
+    "text": "Mubawab files this advert under Rabat as a whole; the neighbourhood (Diour Jamaa) is read from the advert's title. Confirm the address before relying on the comparison."
+   },
+   {
+    "severity": "amber",
+    "text": "The sums assume you negotiate the price down to the fair value, 36% below asking. If the seller will not move that far, every number here gets worse."
+   },
+   {
+    "severity": "amber",
+    "text": "Only 2 comparable flats for sale in Diour Jamaa itself, so the price check also uses adverts in next-door L'Ocean, Les Orangers, Akkari. Weaker evidence than prices from the same neighbourhood."
+   },
+   {
+    "severity": "amber",
+    "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+   },
+   {
+    "severity": "amber",
+    "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+   },
+   {
+    "severity": "amber",
+    "text": "Furnishing budget is an assumption: 94,000 MAD (£7,146)."
+   }
+  ],
+  "unknowns": [
+   "Is it titled (titre foncier)? Title number?",
+   "Exact address / map pin",
+   "Year the building was built",
+   "Monthly syndic charge and what it covers",
+   "Surface on the title",
+   "Do the building rules allow short-term letting?",
+   "Agent's buyer-side commission",
+   "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£743 a month. You would put in about £181 a month (your guide is £400); a weak year would need £248. That is at a price of 954,166 MAD (£72,538), 36% under asking; at the full asking price it would be £360 a month. 51 of the 51 nearby Airbnbs take enough to keep you at £400 or less, 51 of them at £480 or less. After 25 years the flat is yours and should then pay you about £113 a month."
+ },
+ "metrics": {
+  "asking": 1500000.0,
+  "surface": 78.0,
+  "furniture_value": 0.0,
+  "syndic_month": 780.0,
+  "ask_m2": 19231.0,
+  "ask_m2_exfurn": 19231.0,
+  "comp_count": 8,
+  "comp_median_m2": 13592.0,
+  "comp_min_m2": 12500.0,
+  "comp_max_m2": 21341.0,
+  "area_low": 11250.0,
+  "area_mid": 12233.0,
+  "area_high": 19207.0,
+  "fair_low": 877500.0,
+  "fair_mid": 954166.0,
+  "fair_high": 1498171.0,
+  "ask_vs_mid": 0.5721,
+  "asking_over_fair": 0.5721,
+  "offer_target": 954166.0,
+  "offer_open": 887374.0,
+  "offer_walk": 1498171.0,
+  "price": 954166.0,
+  "reg": 38167.0,
+  "cf": 14412.0,
+  "notary": 11450.0,
+  "misc": 1900,
+  "agent_pct": 0.025,
+  "agent": 23854.0,
+  "closing_total": 89783.0,
+  "closing_pct": 0.0941,
+  "furnishing": 94000.0,
+  "renovation": 0.0,
+  "total_cost": 1137949.0,
+  "cash_needed_c": 1149329.0,
+  "cash_needed_c_home": 87375.0,
+  "loan": 667916.0,
+  "deposit": 286250.0,
+  "mort_costs": 8787.0,
+  "cash_needed_m": 483608.0,
+  "cash_needed_m_home": 36765.0,
+  "pmt_month": 3898.0,
+  "ins_month": 223.0,
+  "debt_service": 49447.0,
+  "interest_y": 20059.0,
+  "ds_pct": 0.0518,
+  "adr": {
+   "bear": 780.0,
+   "base": 780.0,
+   "bull": 780.0
+  },
+  "occ": {
+   "bear": 0.2987,
+   "base": 0.3866,
+   "bull": 0.4851
+  },
+  "syndic_y": 9360.0,
+  "utilities_y": 7800,
+  "internet_y": 7200,
+  "insurance_y": 1500,
+  "owner_tax_y": 0.0,
+  "fixed_y": 25860.0,
+  "var_ex_tax": 0.495,
+  "var_share": 0.575,
+  "nights": {
+   "bear": 109.0,
+   "base": 141.0,
+   "bull": 177.0
+  },
+  "gross": {
+   "bear": 85040.0,
+   "base": 110065.0,
+   "bull": 138108.0
+  },
+  "platform": {
+   "bear": 13181.0,
+   "base": 17060.0,
+   "bull": 21407.0
+  },
+  "mgmt": {
+   "bear": 18709.0,
+   "base": 24214.0,
+   "bull": 30384.0
+  },
+  "maint": {
+   "bear": 4252.0,
+   "base": 5503.0,
+   "bull": 6905.0
+  },
+  "local_tax": {
+   "bear": 5953.0,
+   "base": 7705.0,
+   "bull": 9668.0
+  },
+  "opex": {
+   "bear": 67955.0,
+   "base": 80342.0,
+   "bull": 94223.0
+  },
+  "noi": {
+   "bear": 17085.0,
+   "base": 29723.0,
+   "bull": 43885.0
+  },
+  "tax": {
+   "bear": 6803.0,
+   "base": 8805.0,
+   "bull": 11049.0
+  },
+  "home_tax": {
+   "bear": 31.0,
+   "base": 3084.0,
+   "bull": 6505.0
+  },
+  "relief": {
+   "bear": 31.0,
+   "base": 3084.0,
+   "bull": 4012.0
+  },
+  "net": {
+   "bear": 10251.0,
+   "base": 17834.0,
+   "bull": 26331.0
+  },
+  "gross_yield": {
+   "bear": 0.0891,
+   "base": 0.1154,
+   "bull": 0.1447
+  },
+  "net_yield_c": {
+   "bear": 0.009,
+   "base": 0.0157,
+   "bull": 0.0231
+  },
+  "net_month_c": {
+   "bear": 854.0,
+   "base": 1486.0,
+   "bull": 2194.0
+  },
+  "cf_m": {
+   "bear": -39165.0,
+   "base": -28530.0,
+   "bull": -19105.0
+  },
+  "cf_m_month": {
+   "bear": -3264.0,
+   "base": -2377.0,
+   "bull": -1592.0
+  },
+  "coc_m": {
+   "bear": -0.081,
+   "base": -0.059,
+   "bull": -0.0395
+  },
+  "dscr": {
+   "bear": 0.3455,
+   "base": 0.6011,
+   "bull": 0.8875
+  },
+  "be_occ_c": {
+   "bear": 0.2137,
+   "base": 0.2137,
+   "bull": 0.2137
+  },
+  "be_occ_m": {
+   "bear": 0.6224,
+   "base": 0.6224,
+   "bull": 0.6224
+  },
+  "v_adr": 780.0,
+  "v_nights": 21.0,
+  "v_rev": 16380.0,
+  "v_mort": 3724.0,
+  "v_mgmt": 1638.0,
+  "v_profit": 9768.0,
+  "v_profit_home": 743.0,
+  "v_profit_cont": 8130.0,
+  "c_adr": 780.0,
+  "c_nights": 12.0,
+  "c_rev": 9172.0,
+  "c_mort": 4121.0,
+  "c_mgmt": 2018.0,
+  "c_platform": 1422.0,
+  "c_syndic": 780.0,
+  "c_upkeep": 584.0,
+  "c_ma_tax": 1376.0,
+  "c_home_tax": 0.0,
+  "c_profit": -2377.0,
+  "c_profit_home": -181.0,
+  "rent": {
+   "bear": 7400.0,
+   "base": 8000.0,
+   "bull": 8900.0
+  },
+  "ltr_gross": {
+   "bear": 81430.0,
+   "base": 88032.0,
+   "bull": 97936.0
+  },
+  "ltr_mgmt": {
+   "bear": 6514.0,
+   "base": 7043.0,
+   "bull": 7835.0
+  },
+  "ltr_maint": {
+   "bear": 4071.0,
+   "base": 4402.0,
+   "bull": 4897.0
+  },
+  "ltr_tsc": {
+   "bear": 8550.0,
+   "base": 9243.0,
+   "bull": 10283.0
+  },
+  "ltr_opex": {
+   "bear": 29996.0,
+   "base": 31548.0,
+   "bull": 33875.0
+  },
+  "ltr_noi": {
+   "bear": 51434.0,
+   "base": 56484.0,
+   "bull": 64061.0
+  },
+  "ltr_tax": {
+   "bear": 886.0,
+   "base": 1282.0,
+   "bull": 1876.0
+  },
+  "ltr_home_tax": {
+   "bear": 19688.0,
+   "base": 21312.0,
+   "bull": 23748.0
+  },
+  "ltr_net": {
+   "bear": 30860.0,
+   "base": 33891.0,
+   "bull": 38436.0
+  },
+  "ltr_net_yield": {
+   "bear": 0.0271,
+   "base": 0.0298,
+   "bull": 0.0338
+  },
+  "ltr_relief": {
+   "bear": 4012.0,
+   "base": 4012.0,
+   "bull": 4012.0
+  },
+  "ltr_cf_m": {
+   "bear": -14575.0,
+   "base": -11545.0,
+   "bull": -6999.0
+  },
+  "ltr_syndic": 9360.0,
+  "ds_stress": 54229.0,
+  "st_base_gross": 110065.0,
+  "st_base_net": 17834.0,
+  "st_base_cf": -28530.0,
+  "st_occ_gross": 81595.0,
+  "st_occ_net": 8818.0,
+  "st_occ_cf": -40629.0,
+  "st_adr_gross": 93555.0,
+  "st_adr_net": 12831.0,
+  "st_adr_cf": -35546.0,
+  "st_both_gross": 69356.0,
+  "st_both_net": 3616.0,
+  "st_both_cf": -45831.0,
+  "st_rate_gross": 110065.0,
+  "st_rate_net": 17834.0,
+  "st_rate_cf": -33311.0,
+  "st_all_gross": 69356.0,
+  "st_all_net": 3616.0,
+  "st_all_cf": -50613.0,
+  "growth": {
+   "bear": 0.0,
+   "base": 0.015,
+   "bull": 0.035
+  },
+  "sale": {
+   "bear": 954166.0,
+   "base": 1107348.0,
+   "bull": 1345945.0
+  },
+  "sale_costs": {
+   "bear": 23854.0,
+   "base": 27684.0,
+   "bull": 33649.0
+  },
+  "tpi": {
+   "bear": 28625.0,
+   "base": 33220.0,
+   "bull": 43001.0
+  },
+  "home_cgt": {
+   "bear": 0.0,
+   "base": 0.0,
+   "bull": 21402.0
+  },
+  "proceeds_c": {
+   "bear": 901687.0,
+   "base": 1046444.0,
+   "bull": 1247893.0
+  },
+  "proceeds_m": {
+   "bear": 408217.0,
+   "base": 552975.0,
+   "bull": 754423.0
+  },
+  "profit_c": {
+   "bear": -69305.0,
+   "base": 75453.0,
+   "bull": 276902.0
+  },
+  "profit_m": {
+   "bear": -360686.0,
+   "base": -215929.0,
+   "bull": -14480.0
+  },
+  "irr_c": {
+   "bear": -0.0067,
+   "base": 0.0068,
+   "bull": 0.0232
+  },
+  "irr_m": {
+   "bear": -0.0811,
+   "base": -0.0417,
+   "bull": -0.0024
+  },
+  "cost_base": 1097291.0,
+  "loan_bal_10": 493470.0
+ },
+ "extras": {
+  "real_costs_at_video_occ": -47.2100462668169,
+  "be_adr_at_base_occ": 1425.5625424504901,
+  "be_price": 374516.5881314168,
+  "gap": [
+   [
+    "Fewer nights booked than the video assumes",
+    6487.1235
+   ],
+   [
+    "Airbnb's fee",
+    1421.673175
+   ],
+   [
+    "Moroccan taxes",
+    1375.81275
+   ],
+   [
+    "Management at 22% instead of 10%",
+    1100.6501999999998
+   ],
+   [
+    "Building service charge",
+    780.0
+   ],
+   [
+    "Upkeep, linen, insurance",
+    583.60425
+   ],
+   [
+    "VAT and insurance on the mortgage",
+    396.71996486111993
+   ],
+   [
+    "Home-country tax",
+    0.0
+   ]
+  ],
+  "budget_mad": 5261.6,
+  "stretch_mad": 6313.92,
+  "budget_flex": 0.2,
+  "topup": {
+   "bear": 3263.7673637545736,
+   "base": 2377.460676254573,
+   "bull": 1592.0563037668169
+  },
+  "occ_for_budget": 0.10056374400342877,
+  "rev_for_budget": 2385.8748264813476,
+  "nearby_n": 51,
+  "nearby_ok": 51,
+  "rev_for_stretch": 1.64625257870199e-14,
+  "nearby_ok_stretch": 51,
+  "topup_at_asking": 4734.663928270856,
+  "potential": {
+   "rev": 14762.200366833333,
+   "topup": 606.3358351163178,
+   "left": 0.0
+  },
+  "stress": {
+   "occ_down": 3385.7731762545736,
+   "price_down": 2962.181095004573,
+   "both": 3819.246720004574,
+   "occ_pts": 0.1,
+   "price_pct": 0.15
+  },
+  "empty_month": 6275.596801254574,
+  "plan_b": {
+   "rent": 8000.0,
+   "topup": 962.0585462668164,
+   "left": 0.0
+  },
+  "notary": {
+   "price": 954165.7894736842,
+   "lines": [
+    [
+     "Registration duty (4% of the price), passed to the tax office",
+     38166.63157894737
+    ],
+    [
+     "Land registry (1.5% of the price) to put the flat in your name",
+     14312.486842105262
+    ],
+    [
+     "Ownership certificate",
+     100
+    ],
+    [
+     "Notary's own fee (1% of the price, at least 2,500 MAD (£190))",
+     9541.657894736842
+    ],
+    [
+     "VAT on the notary's fee (20%)",
+     1908.3315789473684
+    ],
+    [
+     "Stamps, copies and file costs",
+     1900
+    ]
+   ],
+   "total": 65929.10789473684,
+   "mortgage_lines": [
+    [
+     "Registering the bank's mortgage at the land registry (0.5% on the first 250,000 MAD (£19,006), 1.5% above)",
+     7518.7407894736825
+    ],
+    [
+     "Bank's file fee (0.1% of the loan)",
+     667.9160526315789
+    ],
+    [
+     "Mortgage deed and certificates",
+     600
+    ]
+   ],
+   "mortgage_total": 8786.656842105262,
+   "share": 0.06909607179597499,
+   "example": {
+    "price": 1500000.0,
+    "guide_share": 0.068,
+    "share": 0.06833333333333333
+   }
+  },
+  "term_years": 25,
+  "topup_total": 713238.2028763719,
+  "cash_in_total": 1196846.0456553192,
+  "income_after_payoff_month": 1486.1417549999999,
+  "timeline": [
+   {
+    "year": 5,
+    "loan_left": 591480.6762658427,
+    "paid_in": 626255.4833542218,
+    "owned_share": 0.3801070183074765
+   },
+   {
+    "year": 10,
+    "loan_left": 493469.6720427044,
+    "paid_in": 768903.1239294962,
+    "owned_share": 0.48282606913112947
+   },
+   {
+    "year": 15,
+    "loan_left": 367792.82703230646,
+    "paid_in": 911550.7645047705,
+    "owned_share": 0.6145399142478372
+   },
+   {
+    "year": 20,
+    "loan_left": 206640.82683640602,
+    "paid_in": 1054198.4050800449,
+    "owned_share": 0.7834329954856287
+   },
+   {
+    "year": 25,
+    "loan_left": 0.0,
+    "paid_in": 1196846.0456553192,
+    "owned_share": 1.0
+   }
+  ],
+  "terms": [
+   {
+    "years": 15,
+    "topup": 3755.4271932050074,
+    "repayment": 5498.563318205008
+   },
+   {
+    "years": 20,
+    "topup": 2881.1827887251206,
+    "repayment": 4624.318913725121
+   },
+   {
+    "years": 25,
+    "topup": 2377.460676254573,
+    "repayment": 4120.596801254574
+   }
+  ]
+ },
+ "evidence": {
+  "agenz": null,
+  "sale": {
+   "count": 8,
+   "in_the_neighbourhood": 2,
+   "next_door": [
+    "L'Ocean",
+    "Les Orangers",
+    "Akkari"
+   ],
+   "stats_mad_per_m2": {
+    "n": 8,
+    "p25": 12955.128205128205,
+    "median": 13592.105263157895,
+    "p75": 16978.547153780797
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/diour-jamaa/appartements-a-vendre"
+  },
+  "rent": {
+   "count": 8,
+   "stats_mad_per_m2_month": {
+    "n": 9,
+    "p25": 100.0,
+    "median": 108.10810810810811,
+    "p75": 120.0
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/diour-jamaa/appartements-a-louer"
+  },
+  "str": {
+   "method": "nearby_listings",
+   "matches": 51,
+   "radius_km": 1.0,
+   "whole_city": false,
+   "where": "within 1 km of central Diour Jamaa",
+   "price_mad": {
+    "n": 51,
+    "p25": 612.5,
+    "median": 783.0,
+    "p75": 911.5
+   },
+   "occupancy_open_nights": {
+    "n": 51,
+    "p25": 0.425,
+    "median": 0.59,
+    "p75": 0.795
+   },
+   "open_nights": 243,
+   "revenue_month_mad": {
+    "n": 51,
+    "p25": 7086.0,
+    "median": 9173.0,
+    "p75": 11509.5
+   },
+   "potential_month_mad": 14762.200366833333,
+   "top_quarter_occupancy": 0.62,
+   "review_check": {
+    "per_year": 30.297872949018092,
+    "nights_low": 129.84802692436324,
+    "nights_high": 181.78723769410857,
+    "verdict": "agrees"
+   },
+   "nights_year": {
+    "bear": 109.01538461538462,
+    "base": 141.12307692307692,
+    "bull": 177.06923076923076
+   },
+   "calendar": {
+    "n": 36,
+    "median_taken": 0.235,
+    "from": "2026-11-20",
+    "to": "2026-12-31"
+   },
+   "collected_on": "2026-11-20",
+   "centre": {
+    "lat": 34.0171,
+    "lng": -6.8477,
+    "name": "Diour Jamaa, Rabat (centre set in scout.json)"
+   },
+   "source": "your atlas",
+   "atlas_url": "https://iwaheedo.github.io/morocco-str-atlas/"
+  },
+  "market": {
+   "occ": 0.38,
+   "adr_mad": 1052,
+   "city": "rabat",
+   "bedroom_specific": true
+  }
+ },
+ "check": {
+  "verified": true,
+  "cells_checked": 3720,
+  "mismatches": [],
+  "formula_errors": [],
+  "note": null
+ },
+ "message_fr": "Bonjour, je suis intéressé par votre annonce « Appartement en vente situé à Diour Jamae », réf. 3380, à 1 500 000 DH.\nAvant d'organiser une visite, pourriez-vous me confirmer :\n1. Le bien est-il titré (titre foncier) ? Si oui, quel est le numéro du titre ?\n2. S'agit-il d'un bien achevé avec permis d'habiter, ou d'une vente sur plan ?\n3. L'adresse ou la localisation exacte (point Google Maps) ?\n4. La superficie exacte inscrite sur le titre (hors terrasse) et l'année de construction ?\n5. Le montant mensuel des charges de syndic ?\n6. La location de courte durée (type Airbnb) est-elle autorisée par le règlement de copropriété ?\n7. Le prix comprend-il des meubles ou de l'équipement ?\n8. Votre commission d'agence côté acheteur, TVA comprise ?\nMerci d'avance.",
+ "message_en": "Hello, I'm interested in your listing “Appartement en vente situé à Diour Jamae”, ref. 3380, at 1 500 000 DH. Before arranging a viewing, could you confirm: 1. Is it titled, and what is the title number? 2. Is it finished with a certificate of occupancy, or an off-plan sale? 3. The exact address or a map pin? 4. The exact surface on the title (excluding terrace) and the year built? 5. The monthly service charge? 6. Do the building rules allow short-term letting? 7. Does the price include any furniture or equipment? 8. Your buyer-side commission including VAT? Thank you.",
+ "found_by": "scout"
+}

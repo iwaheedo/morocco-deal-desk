@@ -1,0 +1,368 @@
+{
+  "id": "mubawab-8334755",
+  "origin": "auto",
+  "short_name": "Rabat Agdal",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:45:20",
+  "title": "2-bed, 99 m² — Agdal, Rabat",
+  "advert_title": "Vend appartement à Agdal kays avn de France. 3 pièces confortables. Belle terrasse",
+  "source_url": "https://www.mubawab.ma/fr/a/8334755/vend-appartement-à-agdal-kays-avn-de-france-3-pièces-confortables-belle-terrasse",
+  "listing_date": "2026-04-18",
+  "contact": "BLOOM PROPERTIES ref SA150",
+  "city": "Rabat",
+  "neighbourhood": "Agdal",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "floor": "4ème",
+  "lift": null,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": true,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": "agent",
+  "asking_price_mad": 1480000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 99.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+    {
+      "desc": "2-bed 103 m², Agdal, Rabat",
+      "price_mad": 2250000.0,
+      "surface_m2": 103.0,
+      "url": "https://www.mubawab.ma/fr/a/8459327/appartement-bureau-de-103-m%C2%B2-%C3%A0-vendre-%E2%80%93-avenue-fal-ould-oumeir-agdal",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 103 m², Agdal, Rabat",
+      "price_mad": 2500000.0,
+      "surface_m2": 103.0,
+      "url": "https://www.mubawab.ma/fr/a/8427057/appartement-%C3%A0-vendre-%C3%A0-l-agdal",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 104 m², Agdal, Rabat",
+      "price_mad": 2700000.0,
+      "surface_m2": 104.0,
+      "url": "https://www.mubawab.ma/fr/a/7713455/appartement-%C3%A0-vendre-rabat-agdal",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 105 m², Agdal, Rabat",
+      "price_mad": 3600000.0,
+      "surface_m2": 105.0,
+      "url": "https://www.mubawab.ma/fr/a/8470784/appartement-neuf-avec-meuble-%C3%A0-vendre-%C3%A0-agdal-les-perles-de-l%E2%80%99agdal",
+      "note": "new build / off-plan advert"
+    },
+    {
+      "desc": "2-bed 89 m², Agdal, Rabat",
+      "price_mad": 2400000.0,
+      "surface_m2": 89.0,
+      "url": "https://www.mubawab.ma/fr/a/8424804/appartement-%C3%A0-vendre-%C3%A0-agdal",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 110 m², Agdal, Rabat",
+      "price_mad": 2600000.0,
+      "surface_m2": 110.0,
+      "url": "https://www.mubawab.ma/fr/a/8432690/appartement-%C3%A0-vendre-%C3%A0-agdal-4-pi%C3%A8ces-salon-europ%C3%A9en",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 115 m², Agdal, Rabat",
+      "price_mad": 2850000.0,
+      "surface_m2": 115.0,
+      "url": "https://www.mubawab.ma/fr/a/8428544/appartement-entierement-renove-haut-agdal",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 132 m², Agdal, Rabat",
+      "price_mad": 2000000.0,
+      "surface_m2": 132.0,
+      "url": "https://www.mubawab.ma/fr/a/8201202/vente-appartement-bas-agdal-rabat",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 65 m², Agdal, Rabat",
+      "price_mad": 1700000.0,
+      "surface_m2": 65.0,
+      "url": "https://www.mubawab.ma/fr/a/8472462/appartement-a-vendre-rabat-agdal",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 135 m², Agdal, Rabat",
+      "price_mad": 2600000.0,
+      "surface_m2": 135.0,
+      "url": "https://www.mubawab.ma/fr/a/8472351/a-vendre-appartement-traversant-avec-2-terrasses",
+      "note": ""
+    }
+  ],
+  "furnishing_mad": 0,
+  "comps_sale_seen": [],
+  "furnishing_note": "",
+  "renovation_mad": 0,
+  "str": {
+    "comps": [
+      {
+        "desc": "Charming apartment, in the heart of Agdal, 2 rooms (4.74★, 0.65 km away)",
+        "nightly_mad": 997,
+        "bedrooms": 2,
+        "reviews": 139,
+        "url": "https://www.airbnb.co.uk/rooms/1080496230336775530",
+        "occ": 0.73,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Agdal | Modern 2-Bedroom Apartment | 4 min to the Station |  (4.86★, 0.78 km away)",
+        "nightly_mad": 1138,
+        "bedrooms": 2,
+        "reviews": 125,
+        "url": "https://www.airbnb.co.uk/rooms/1124561656469983143",
+        "occ": 0.72,
+        "note": "one-night price on 2026-11-21"
+      },
+      {
+        "desc": "Modern 2 BD Aprtmnt wth Parking & Patio|❤️  Agdal (4.86★, 0.79 km away)",
+        "nightly_mad": 1114,
+        "bedrooms": 2,
+        "reviews": 120,
+        "url": "https://www.airbnb.co.uk/rooms/54087684",
+        "occ": 0.54,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Friendly apartment in Agdal (4.9★, 0.66 km away)",
+        "nightly_mad": 971,
+        "bedrooms": 2,
+        "reviews": 103,
+        "url": "https://www.airbnb.co.uk/rooms/1490538410694810972",
+        "occ": 0.88,
+        "note": "one-night price on 2026-11-24"
+      },
+      {
+        "desc": "Sunny terrace, 2 BR, fiber, AC - Agdal (4.75★, 0.84 km away)",
+        "nightly_mad": 1217,
+        "bedrooms": 2,
+        "reviews": 102,
+        "url": "https://www.airbnb.co.uk/rooms/1078945298379112619",
+        "occ": 0.64,
+        "note": "one-night price on 2026-11-25"
+      },
+      {
+        "desc": "Apartment in the heart of Rabat (4.75★, 0.51 km away)",
+        "nightly_mad": 570,
+        "bedrooms": 2,
+        "reviews": 101,
+        "url": "https://www.airbnb.co.uk/rooms/1581537913936278041",
+        "occ": 0.93,
+        "note": "one-night price on 2027-03-14"
+      },
+      {
+        "desc": "Top 1% Luxury 2BR Agdal | Clim, Wifi, Parking, PS5 (4.88★, 0.66 km away)",
+        "nightly_mad": 1103,
+        "bedrooms": 2,
+        "reviews": 90,
+        "url": "https://www.airbnb.co.uk/rooms/1423225007053262214",
+        "occ": 0.78,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Modern 2BR Apt w/balcony - Downtown Rabat, Agdal (4.76★, 0.55 km away)",
+        "nightly_mad": 1128,
+        "bedrooms": 2,
+        "reviews": 82,
+        "url": "https://www.airbnb.co.uk/rooms/1124762572666648278",
+        "occ": 0.59,
+        "note": "one-night price on 2026-12-22"
+      },
+      {
+        "desc": "Unique apartment in the heart of Agdal (4.74★, 0.75 km away)",
+        "nightly_mad": 1115,
+        "bedrooms": 2,
+        "reviews": 77,
+        "url": "https://www.airbnb.co.uk/rooms/1566823455980048998",
+        "occ": 0.87,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Apartment in the heart of Rabat (4.76★, 0.32 km away)",
+        "nightly_mad": 1027,
+        "bedrooms": 2,
+        "reviews": 67,
+        "url": "https://www.airbnb.co.uk/rooms/1394310569483813423",
+        "occ": 0.68,
+        "note": "one-night price on 2027-01-01"
+      },
+      {
+        "desc": "The 47 (4.84★, 0.65 km away)",
+        "nightly_mad": 807,
+        "bedrooms": 2,
+        "reviews": 62,
+        "url": "https://www.airbnb.co.uk/rooms/1350744616471356867",
+        "occ": 0.63,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Haut Agdal • 100 m² Comfort & Quiet, WiFi, Parking (4.93★, 0.73 km away)",
+        "nightly_mad": 836,
+        "bedrooms": 2,
+        "reviews": 60,
+        "url": "https://www.airbnb.co.uk/rooms/568165897081168552",
+        "occ": 0.42,
+        "note": "one-night price on 2027-09-01"
+      }
+    ],
+    "adr_mad": {
+      "bear": 1070,
+      "base": 1070,
+      "bull": 1070
+    },
+    "adr_note": "From your atlas: 52 2-bed Airbnb homes within 1 km of central Agdal, each with a review history (collected 2026-11-20). They list at 934 MAD (£71) / 1,068 MAD (£81) / 1,178 MAD (£90) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+    "occupancy": {
+      "bear": 0.2584,
+      "base": 0.3583,
+      "bull": 0.4406
+    },
+    "occupancy_note": "From your atlas: the same 52 listings are booked 41% / 54% / 69% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 8,408 MAD (£639) / 11,660 MAD (£886) / 14,341 MAD (£1,090) a month. A second check from review counts agrees: the middle listing collects about 25 reviews a year, which points to roughly 110 to 150 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 25% taken already (bookings plus nights the host has blocked; 38 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+    "nearby_revenue_month_mad": [
+      3159,
+      5057,
+      5224,
+      5882,
+      6280,
+      6296,
+      6339,
+      6948,
+      7115,
+      7225,
+      7716,
+      8231,
+      8404,
+      8410,
+      8423,
+      8561,
+      8723,
+      8747,
+      9015,
+      9381,
+      9992,
+      10233,
+      10479,
+      10711,
+      10729,
+      11653,
+      11667,
+      12272,
+      12366,
+      12565,
+      12666,
+      13079,
+      13440,
+      13466,
+      13527,
+      13676,
+      13681,
+      13913,
+      14190,
+      14795,
+      14823,
+      15469,
+      15688,
+      15846,
+      16544,
+      16622,
+      16836,
+      17096,
+      17327,
+      17416,
+      19629,
+      21773
+    ],
+    "potential_month_mad": 20157.560104333337
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+    "low": 15889,
+    "mid": 18981.752005065428,
+    "high": 22074.504010130855,
+    "basis": "Automatic: midpoint of Agenz's reference for Agdal (15,889 MAD per m² (£1,208), updated 29/01/2026) and the median of 10 comparable adverts in Agdal less 10% (22,075 MAD per m² (£1,678)). A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+    "rent_mad_month": {
+      "bear": 10700,
+      "base": 11800,
+      "bull": 12800
+    },
+    "rent_note": "Automatic: 6 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+    "comps": [
+      {
+        "desc": "2-bed 100 m², Agdal, Rabat",
+        "rent_mad_month": 11000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8474006/agdal-appartement-meubl%C3%A9-%C3%A0-louer"
+      },
+      {
+        "desc": "2-bed 100 m², Agdal, Rabat",
+        "rent_mad_month": 15000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8449594/appartement-meubl%C3%A9-%C3%A0-louer-%E2%80%93-bas-agdal-r%C3%A9sidence-les-perles-de-l%E2%80%99agdal"
+      },
+      {
+        "desc": "2-bed 90 m², Agdal, Rabat",
+        "rent_mad_month": 12500.0,
+        "surface_m2": 90.0,
+        "url": "https://www.mubawab.ma/fr/a/8439454/appartement-%C3%A0-louer-%C3%A0-agdal-superficie-90-m%C2%B2-bien-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 120 m², Agdal, Rabat",
+        "rent_mad_month": 14800.0,
+        "surface_m2": 120.0,
+        "url": "https://www.mubawab.ma/fr/a/8427140/location-d-un-appartement-%C3%A0-agdal-2-chambres-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 77 m², Agdal, Rabat",
+        "rent_mad_month": 8500.0,
+        "surface_m2": 77.0,
+        "url": "https://www.mubawab.ma/fr/a/8380182/appartement-%C3%A0-louer-%C3%A0-agdal"
+      },
+      {
+        "desc": "2-bed 140 m², Agdal, Rabat",
+        "rent_mad_month": 18000.0,
+        "surface_m2": 140.0,
+        "url": "https://www.mubawab.ma/fr/a/8376738/appartement-meubl%C3%A9-en-location-au-haut-agdal"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "red",
+      "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+    },
+    {
+      "severity": "amber",
+      "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+    },
+    {
+      "severity": "amber",
+      "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+    }
+  ],
+  "unknowns": [
+    "Is it titled (titre foncier)? Title number?",
+    "Exact address / map pin",
+    "Year the building was built",
+    "Monthly syndic charge and what it covers",
+    "Surface on the title",
+    "Do the building rules allow short-term letting?",
+    "Agent's buyer-side commission",
+    "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£1,003 a month. You would put in about £289 a month (your guide is £400); a weak year would need £394. 41 of the 52 nearby Airbnbs take enough to keep you at £400 or less, 49 of them at £480 or less. After 25 years the flat is yours and should then pay you about £161 a month."
+}

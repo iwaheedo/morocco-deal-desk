@@ -1,0 +1,1024 @@
+{
+ "run_id": "20261221-204635-8458483",
+ "at": "2026-12-21T20:46:35",
+ "url": "https://www.mubawab.ma/fr/a/8458483/appartement-à-vendre-hassan",
+ "source": "auto",
+ "sheet": "P11 Rabat Hassan - Centr",
+ "home_currency": "GBP",
+ "fx_home": 13.154,
+ "terms": {
+  "ltv": 0.7,
+  "rate": 0.0453,
+  "rate_eff": 0.049830000000000006,
+  "term_years": 25,
+  "video_occ": 0.7,
+  "video_mgmt_pct": 0.1,
+  "mgmt_pct": 0.22,
+  "platform_pct": 0.155,
+  "utilities_month": 650,
+  "internet_month": 400,
+  "subs_month": 200,
+  "home_tax_rate": 0.4,
+  "defaults_as_of": "2026-11-20"
+ },
+ "record": {
+  "id": "mubawab-8458483",
+  "origin": "auto",
+  "short_name": "Rabat Hassan - Centr",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:46:35",
+  "title": "2-bed, 90 m² — Hassan - Centre Ville, Rabat",
+  "advert_title": "Appartement à vendre Hassan",
+  "source_url": "https://www.mubawab.ma/fr/a/8458483/appartement-à-vendre-hassan",
+  "listing_date": "2026-11-24",
+  "contact": "art immo",
+  "city": "Rabat",
+  "neighbourhood": "Hassan - Centre Ville",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "floor": "3ème",
+  "lift": null,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": "agent",
+  "asking_price_mad": 1500000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 90.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+   {
+    "desc": "2-bed 95 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 1950000.0,
+    "surface_m2": 95.0,
+    "url": "https://www.mubawab.ma/fr/a/8461082/appartement-en-vente-situ%C3%A9-%C3%A0-hassan",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 85 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 2000000.0,
+    "surface_m2": 85.0,
+    "url": "https://www.mubawab.ma/fr/a/8466204/appartement-%C3%A0-vendre-en-hassan-centre-ville-2-belles-chambres-ascenseur-et-stationnement",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 97 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 2250000.0,
+    "surface_m2": 97.0,
+    "url": "https://www.mubawab.ma/fr/a/8410521/magnifique-appartement-en-vente-%C3%A0-hassan",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 76 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 1368000.0,
+    "surface_m2": 76.0,
+    "url": "https://www.mubawab.ma/fr/a/8428762/appartement-%C3%A0-vendre-de-76-0-m%C2%B2-%C3%A0-rabat-hassan",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 106 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 2226000.0,
+    "surface_m2": 106.0,
+    "url": "https://www.mubawab.ma/fr/a/8470863/appartement-%C3%A0-vendre-pr%C3%A8s-du-mausol%C3%A9e",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 107 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 2300000.0,
+    "surface_m2": 107.0,
+    "url": "https://www.mubawab.ma/fr/a/8457516/appartement-avec-terrasse-%C3%A0-vendre-%C3%A0-hassan",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 107 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 2300000.0,
+    "surface_m2": 107.0,
+    "url": "https://www.mubawab.ma/fr/a/8465807/appartement-%C3%A0-l-achat-en-hassan-centre-ville-superficie-107-m%C2%B2-ascenseur-et-terrasse",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 111 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 1998000.0,
+    "surface_m2": 111.0,
+    "url": "https://www.mubawab.ma/fr/a/8428763/appartement-%C3%A0-vendre-de-111-0-m%C2%B2-%C3%A0-rabat-hassan",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 113 m², Hassan - Centre Ville, Rabat",
+    "price_mad": 2000000.0,
+    "surface_m2": 113.0,
+    "url": "https://www.mubawab.ma/fr/a/8377035/appartement-%C3%A0-vendre-en-hassan-centre-ville-surface-totale-113-m%C2%B2-places-de-stationnement-et-terrasse",
+    "note": ""
+   }
+  ],
+  "furnishing_mad": 108000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+   "comps": [
+    {
+     "desc": "Beautiful apartment center rabat 1/411 (4.81★, 0.76 km away)",
+     "nightly_mad": 915,
+     "bedrooms": 2,
+     "reviews": 355,
+     "url": "https://www.airbnb.co.uk/rooms/18328965",
+     "occ": 0.65,
+     "note": "one-night price on 2026-11-23"
+    },
+    {
+     "desc": "Beautiful apartment center rabat 2/310 (4.82★, 0.77 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 281,
+     "url": "https://www.airbnb.co.uk/rooms/19161607",
+     "occ": 0.58,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Tradition Meets Modern: 2BR Flat in Rabat Hassan (4.76★, 0.56 km away)",
+     "nightly_mad": 1113,
+     "bedrooms": 2,
+     "reviews": 195,
+     "url": "https://www.airbnb.co.uk/rooms/966456491036108647",
+     "occ": 0.78,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Rabat view from the sky No. 2, panoramic, city center (5★, 0.91 km away)",
+     "nightly_mad": 799,
+     "bedrooms": 2,
+     "reviews": 170,
+     "url": "https://www.airbnb.co.uk/rooms/1075903231100688387",
+     "occ": 0.78,
+     "note": "one-night price on 2026-11-29"
+    },
+    {
+     "desc": "Hassan Centre Rabat – Elegance and Comfort (4.91★, 0.58 km away)",
+     "nightly_mad": 1018,
+     "bedrooms": 2,
+     "reviews": 164,
+     "url": "https://www.airbnb.co.uk/rooms/1354954806884167282",
+     "occ": 0.91,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Beautiful apartment center rabat 4/417 (4.82★, 0.89 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 156,
+     "url": "https://www.airbnb.co.uk/rooms/46938929",
+     "occ": 0.56,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Senior Suite Balima Harcourt 22 (4.87★, 0.64 km away)",
+     "nightly_mad": 1488,
+     "bedrooms": 2,
+     "reviews": 141,
+     "url": "https://www.airbnb.co.uk/rooms/38505382",
+     "occ": 0.5,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Spacious & Modern 2BR Apartment - Rabat center. (4.67★, 0.65 km away)",
+     "nightly_mad": 866,
+     "bedrooms": 2,
+     "reviews": 135,
+     "url": "https://www.airbnb.co.uk/rooms/1280582505703510445",
+     "occ": 0.81,
+     "note": "one-night price on 2026-11-23"
+    },
+    {
+     "desc": "Apartment in the heart of Rabat (4.57★, 0.62 km away)",
+     "nightly_mad": 1022,
+     "bedrooms": 2,
+     "reviews": 126,
+     "url": "https://www.airbnb.co.uk/rooms/1268944895642330371",
+     "occ": 0.78,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Spacious City-Center Stay (4.88★, 0.38 km away)",
+     "nightly_mad": 1099,
+     "bedrooms": 2,
+     "reviews": 125,
+     "url": "https://www.airbnb.co.uk/rooms/1458837800554165793",
+     "occ": 0.91,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Designer apartment with parking included in Rabat (4.94★, 0.42 km away)",
+     "nightly_mad": 936,
+     "bedrooms": 2,
+     "reviews": 125,
+     "url": "https://www.airbnb.co.uk/rooms/1239987643673569781",
+     "occ": 0.77,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Modern 2BR | Rabat Hassan Centre | Fibre | AC | Train (4.81★, 0.14 km away)",
+     "nightly_mad": 832,
+     "bedrooms": 2,
+     "reviews": 115,
+     "url": "https://www.airbnb.co.uk/rooms/1149095474145893095",
+     "occ": 0.7,
+     "note": "one-night price on 2026-11-23"
+    }
+   ],
+   "adr_mad": {
+    "bear": 970,
+    "base": 970,
+    "bull": 970
+   },
+   "adr_note": "From your atlas: 68 2-bed Airbnb homes within 1 km of central Hassan - Centre Ville, each with a review history (collected 2026-11-20). They list at 807 MAD (£61) / 969 MAD (£74) / 1,114 MAD (£85) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+   "occupancy": {
+    "bear": 0.28,
+    "base": 0.3712,
+    "bull": 0.4458
+   },
+   "occupancy_note": "From your atlas: the same 68 listings are booked 44% / 55% / 70% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 8,262 MAD (£628) / 10,953 MAD (£833) / 13,152 MAD (£1,000) a month. A second check from review counts agrees: the middle listing collects about 25 reviews a year, which points to roughly 110 to 150 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 39% taken already (bookings plus nights the host has blocked; 50 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+   "nearby_revenue_month_mad": [
+    2631,
+    4118,
+    4233,
+    4913,
+    5527,
+    5544,
+    5709,
+    6113,
+    6166,
+    6592,
+    7398,
+    7686,
+    7759,
+    7807,
+    7984,
+    8071,
+    8255,
+    8265,
+    8329,
+    8464,
+    8766,
+    8839,
+    8975,
+    9173,
+    9380,
+    9437,
+    9442,
+    9479,
+    9544,
+    9928,
+    10142,
+    10266,
+    10407,
+    10911,
+    10995,
+    11184,
+    11185,
+    11379,
+    11406,
+    11690,
+    11869,
+    11946,
+    11995,
+    12603,
+    12654,
+    12831,
+    12951,
+    13060,
+    13071,
+    13087,
+    13125,
+    13233,
+    14209,
+    14479,
+    14601,
+    14610,
+    15134,
+    15310,
+    15381,
+    16163,
+    17303,
+    17650,
+    18800,
+    19185,
+    19216,
+    20171,
+    20610,
+    23299
+   ],
+   "potential_month_mad": 18274.765602833333
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+   "low": 14764,
+   "mid": 16832.0,
+   "high": 18900.0,
+   "basis": "Automatic: midpoint of Agenz's reference for Hassan - Centre Ville (14,764 MAD per m² (£1,122), updated 29/01/2026) and the median of 9 comparable adverts in Hassan - Centre Ville less 10% (18,900 MAD per m² (£1,437)). A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+   "rent_mad_month": {
+    "bear": 7600,
+    "base": 8600,
+    "bull": 9500
+   },
+   "rent_note": "Automatic: 12 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+   "comps": [
+    {
+     "desc": "2-bed 90 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 8000.0,
+     "surface_m2": 90.0,
+     "url": "https://www.mubawab.ma/fr/a/8424422/appartement-f3-%C3%A0-louer-sur-hassan"
+    },
+    {
+     "desc": "2-bed 87 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 13000.0,
+     "surface_m2": 87.0,
+     "url": "https://www.mubawab.ma/fr/a/8296795/location-appartement-meubl%C3%A9-rabat-centre-ville"
+    },
+    {
+     "desc": "2-bed 86 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 9500.0,
+     "surface_m2": 86.0,
+     "url": "https://www.mubawab.ma/fr/a/8461353/location-d-un-appartement-%C3%A0-rabat-hassan-3-grandes-pi%C3%A8ces-meubl%C3%A9"
+    },
+    {
+     "desc": "2-bed 85 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 7500.0,
+     "surface_m2": 85.0,
+     "url": "https://www.mubawab.ma/fr/a/8465362/appartement-f3-meubl%C3%A9-%C3%A0-louer-sur-hassan"
+    },
+    {
+     "desc": "2-bed 96 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 15000.0,
+     "surface_m2": 96.0,
+     "url": "https://www.mubawab.ma/fr/a/8453324/appartement-haut-standing-hassan-2-chambres-meubl%C3%A9es"
+    },
+    {
+     "desc": "2-bed 100 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 10000.0,
+     "surface_m2": 100.0,
+     "url": "https://www.mubawab.ma/fr/a/8446508/appartement-en-location-vide-hassan"
+    },
+    {
+     "desc": "2-bed 110 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 11500.0,
+     "surface_m2": 110.0,
+     "url": "https://www.mubawab.ma/fr/a/8469662/location-d-un-appartement-en-hassan-centre-ville-2-belles-chambres"
+    },
+    {
+     "desc": "2-bed 70 m², Hassan - Centre Ville, Rabat",
+     "rent_mad_month": 7000.0,
+     "surface_m2": 70.0,
+     "url": "https://www.mubawab.ma/fr/a/8414720/superbe-appartement-%C3%A0-louer-en-hassan-centre-ville-surface-totale-70-m%C2%B2-ascenseur"
+    }
+   ]
+  },
+  "flags": [
+   {
+    "severity": "red",
+    "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+   },
+   {
+    "severity": "amber",
+    "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+   },
+   {
+    "severity": "amber",
+    "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+   },
+   {
+    "severity": "amber",
+    "text": "Furnishing budget is an assumption: 108,000 MAD (£8,210)."
+   }
+  ],
+  "unknowns": [
+   "Is it titled (titre foncier)? Title number?",
+   "Exact address / map pin",
+   "Year the building was built",
+   "Monthly syndic charge and what it covers",
+   "Surface on the title",
+   "Do the building rules allow short-term letting?",
+   "Agent's buyer-side commission",
+   "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£854 a month. You would put in about £312 a month (your guide is £400); a weak year would need £398. 52 of the 68 nearby Airbnbs take enough to keep you at £400 or less, 61 of them at £480 or less. After 25 years the flat is yours and should then pay you about £149 a month."
+ },
+ "metrics": {
+  "asking": 1500000.0,
+  "surface": 90.0,
+  "furniture_value": 0.0,
+  "syndic_month": 900.0,
+  "ask_m2": 16667.0,
+  "ask_m2_exfurn": 16667.0,
+  "comp_count": 9,
+  "comp_median_m2": 21000.0,
+  "comp_min_m2": 17699.0,
+  "comp_max_m2": 23529.0,
+  "area_low": 14764.0,
+  "area_mid": 16832.0,
+  "area_high": 18900.0,
+  "fair_low": 1328760.0,
+  "fair_mid": 1514880.0,
+  "fair_high": 1701000.0,
+  "ask_vs_mid": -0.0098,
+  "asking_over_fair": -0.0098,
+  "offer_target": 1500000.0,
+  "offer_open": 1395000.0,
+  "offer_walk": 1500000.0,
+  "price": 1500000.0,
+  "reg": 60000.0,
+  "cf": 22600.0,
+  "notary": 18000.0,
+  "misc": 1900,
+  "agent_pct": 0.025,
+  "agent": 37500.0,
+  "closing_total": 140000.0,
+  "closing_pct": 0.0933,
+  "furnishing": 108000.0,
+  "renovation": 0.0,
+  "total_cost": 1748000.0,
+  "cash_needed_c": 1765480.0,
+  "cash_needed_c_home": 134216.0,
+  "loan": 1050000.0,
+  "deposit": 450000.0,
+  "mort_costs": 14900.0,
+  "cash_needed_m": 720029.0,
+  "cash_needed_m_home": 54738.0,
+  "pmt_month": 6128.0,
+  "ins_month": 350.0,
+  "debt_service": 77734.0,
+  "interest_y": 31534.0,
+  "ds_pct": 0.0518,
+  "adr": {
+   "bear": 970.0,
+   "base": 970.0,
+   "bull": 970.0
+  },
+  "occ": {
+   "bear": 0.28,
+   "base": 0.3712,
+   "bull": 0.4458
+  },
+  "syndic_y": 10800.0,
+  "utilities_y": 7800,
+  "internet_y": 7200,
+  "insurance_y": 1500,
+  "owner_tax_y": 0.0,
+  "fixed_y": 27300.0,
+  "var_ex_tax": 0.495,
+  "var_share": 0.575,
+  "nights": {
+   "bear": 102.0,
+   "base": 135.0,
+   "bull": 163.0
+  },
+  "gross": {
+   "bear": 99134.0,
+   "base": 131423.0,
+   "bull": 157835.0
+  },
+  "platform": {
+   "bear": 15366.0,
+   "base": 20371.0,
+   "bull": 24465.0
+  },
+  "mgmt": {
+   "bear": 21809.0,
+   "base": 28913.0,
+   "bull": 34724.0
+  },
+  "maint": {
+   "bear": 4957.0,
+   "base": 6571.0,
+   "bull": 7892.0
+  },
+  "local_tax": {
+   "bear": 6939.0,
+   "base": 9200.0,
+   "bull": 11048.0
+  },
+  "opex": {
+   "bear": 76371.0,
+   "base": 92355.0,
+   "bull": 105429.0
+  },
+  "noi": {
+   "bear": 22763.0,
+   "base": 39069.0,
+   "bull": 52407.0
+  },
+  "tax": {
+   "bear": 7931.0,
+   "base": 10514.0,
+   "bull": 12627.0
+  },
+  "home_tax": {
+   "bear": 1174.0,
+   "base": 5114.0,
+   "bull": 8336.0
+  },
+  "relief": {
+   "bear": 1174.0,
+   "base": 5114.0,
+   "bull": 6307.0
+  },
+  "net": {
+   "bear": 13658.0,
+   "base": 23441.0,
+   "bull": 31444.0
+  },
+  "gross_yield": {
+   "bear": 0.0661,
+   "base": 0.0876,
+   "bull": 0.1052
+  },
+  "net_yield_c": {
+   "bear": 0.0078,
+   "base": 0.0134,
+   "bull": 0.018
+  },
+  "net_month_c": {
+   "bear": 1138.0,
+   "base": 1953.0,
+   "bull": 2620.0
+  },
+  "cf_m": {
+   "bear": -62902.0,
+   "base": -49179.0,
+   "bull": -39983.0
+  },
+  "cf_m_month": {
+   "bear": -5242.0,
+   "base": -4098.0,
+   "bull": -3332.0
+  },
+  "coc_m": {
+   "bear": -0.0874,
+   "base": -0.0683,
+   "bull": -0.0555
+  },
+  "dscr": {
+   "bear": 0.2928,
+   "base": 0.5026,
+   "bull": 0.6742
+  },
+  "be_occ_c": {
+   "bear": 0.1814,
+   "base": 0.1814,
+   "bull": 0.1814
+  },
+  "be_occ_m": {
+   "bear": 0.698,
+   "base": 0.698,
+   "bull": 0.698
+  },
+  "v_adr": 970.0,
+  "v_nights": 21.0,
+  "v_rev": 20370.0,
+  "v_mort": 5854.0,
+  "v_mgmt": 2037.0,
+  "v_profit": 11229.0,
+  "v_profit_home": 854.0,
+  "v_profit_cont": 9192.0,
+  "c_adr": 970.0,
+  "c_nights": 11.0,
+  "c_rev": 10952.0,
+  "c_mort": 6478.0,
+  "c_mgmt": 2409.0,
+  "c_platform": 1698.0,
+  "c_syndic": 900.0,
+  "c_upkeep": 673.0,
+  "c_ma_tax": 1643.0,
+  "c_home_tax": 0.0,
+  "c_profit": -4098.0,
+  "c_profit_home": -312.0,
+  "rent": {
+   "bear": 7600.0,
+   "base": 8600.0,
+   "bull": 9500.0
+  },
+  "ltr_gross": {
+   "bear": 83630.0,
+   "base": 94634.0,
+   "bull": 104538.0
+  },
+  "ltr_mgmt": {
+   "bear": 6690.0,
+   "base": 7571.0,
+   "bull": 8363.0
+  },
+  "ltr_maint": {
+   "bear": 4182.0,
+   "base": 4732.0,
+   "bull": 5227.0
+  },
+  "ltr_tsc": {
+   "bear": 8781.0,
+   "base": 9937.0,
+   "bull": 10976.0
+  },
+  "ltr_opex": {
+   "bear": 31953.0,
+   "base": 34539.0,
+   "bull": 36866.0
+  },
+  "ltr_noi": {
+   "bear": 51677.0,
+   "base": 60095.0,
+   "bull": 67672.0
+  },
+  "ltr_tax": {
+   "bear": 1018.0,
+   "base": 1678.0,
+   "bull": 2545.0
+  },
+  "ltr_home_tax": {
+   "bear": 19653.0,
+   "base": 22360.0,
+   "bull": 24524.0
+  },
+  "ltr_net": {
+   "bear": 31006.0,
+   "base": 36057.0,
+   "bull": 40603.0
+  },
+  "ltr_net_yield": {
+   "bear": 0.0177,
+   "base": 0.0206,
+   "bull": 0.0232
+  },
+  "ltr_relief": {
+   "bear": 6307.0,
+   "base": 6307.0,
+   "bull": 6307.0
+  },
+  "ltr_cf_m": {
+   "bear": -40421.0,
+   "base": -35370.0,
+   "bull": -30824.0
+  },
+  "ltr_syndic": 10800.0,
+  "ds_stress": 85251.0,
+  "st_base_gross": 131423.0,
+  "st_base_net": 23441.0,
+  "st_base_cf": -49179.0,
+  "st_occ_gross": 96018.0,
+  "st_occ_net": 12714.0,
+  "st_occ_cf": -64226.0,
+  "st_adr_gross": 111710.0,
+  "st_adr_net": 17468.0,
+  "st_adr_cf": -57557.0,
+  "st_both_gross": 81616.0,
+  "st_both_net": 7387.0,
+  "st_both_cf": -70347.0,
+  "st_rate_gross": 131423.0,
+  "st_rate_net": 23441.0,
+  "st_rate_cf": -56696.0,
+  "st_all_gross": 81616.0,
+  "st_all_net": 7387.0,
+  "st_all_cf": -77864.0,
+  "growth": {
+   "bear": 0.0,
+   "base": 0.015,
+   "bull": 0.035
+  },
+  "sale": {
+   "bear": 1500000.0,
+   "base": 1740811.0,
+   "bull": 2115898.0
+  },
+  "sale_costs": {
+   "bear": 37500.0,
+   "base": 43520.0,
+   "bull": 52897.0
+  },
+  "tpi": {
+   "bear": 45000.0,
+   "base": 52224.0,
+   "bull": 67600.0
+  },
+  "home_cgt": {
+   "bear": 0.0,
+   "base": 0.0,
+   "bull": 33920.0
+  },
+  "proceeds_c": {
+   "bear": 1417500.0,
+   "base": 1645067.0,
+   "bull": 1961481.0
+  },
+  "proceeds_m": {
+   "bear": 641739.0,
+   "base": 869306.0,
+   "bull": 1185720.0
+  },
+  "profit_c": {
+   "bear": -113567.0,
+   "base": 113999.0,
+   "bull": 430413.0
+  },
+  "profit_m": {
+   "bear": -570077.0,
+   "base": -342510.0,
+   "bull": -26096.0
+  },
+  "irr_c": {
+   "bear": -0.0071,
+   "base": 0.0067,
+   "bull": 0.0233
+  },
+  "irr_m": {
+   "bear": -0.0839,
+   "base": -0.0432,
+   "bull": -0.0028
+  },
+  "cost_base": 1725000.0,
+  "loan_bal_10": 775761.0
+ },
+ "extras": {
+  "real_costs_at_video_occ": -1059.406292616686,
+  "be_adr_at_base_occ": 2138.873441604469,
+  "be_price": 492278.49331020296,
+  "gap": [
+   [
+    "Fewer nights booked than the video assumes",
+    8476.248000000001
+   ],
+   [
+    "Airbnb's fee",
+    1697.551733333333
+   ],
+   [
+    "Moroccan taxes",
+    1642.7920000000001
+   ],
+   [
+    "Management at 22% instead of 10%",
+    1314.2335999999998
+   ],
+   [
+    "Building service charge",
+    900.0
+   ],
+   [
+    "Upkeep, linen, insurance",
+    672.5973333333333
+   ],
+   [
+    "VAT and insurance on the mortgage",
+    623.6651469341869
+   ],
+   [
+    "Home-country tax",
+    0.0
+   ]
+  ],
+  "budget_mad": 5261.6,
+  "stretch_mad": 6313.92,
+  "budget_flex": 0.2,
+  "topup": {
+   "bear": 5241.804219937523,
+   "base": 4098.222719937523,
+   "bull": 3331.893920116685
+  },
+  "occ_for_budget": 0.278421297352486,
+  "rev_for_budget": 8214.588360637305,
+  "nearby_n": 68,
+  "nearby_ok": 52,
+  "rev_for_stretch": 5738.541301813781,
+  "nearby_ok_stretch": 61,
+  "topup_at_asking": 4098.222719937523,
+  "potential": {
+   "rev": 18274.765602833333,
+   "topup": 1779.9860649581844,
+   "left": 0.0
+  },
+  "stress": {
+   "occ_down": 5352.149803270856,
+   "price_down": 4796.409319937523,
+   "both": 5862.247340770857,
+   "occ_pts": 0.1,
+   "price_pct": 0.15
+  },
+  "empty_month": 8752.800053270857,
+  "plan_b": {
+   "rent": 8600.0,
+   "topup": 2947.4742426166845,
+   "left": 0.0
+  },
+  "notary": {
+   "price": 1500000.0,
+   "lines": [
+    [
+     "Registration duty (4% of the price), passed to the tax office",
+     60000.0
+    ],
+    [
+     "Land registry (1.5% of the price) to put the flat in your name",
+     22500.0
+    ],
+    [
+     "Ownership certificate",
+     100
+    ],
+    [
+     "Notary's own fee (1% of the price, at least 2,500 MAD (£190))",
+     15000.0
+    ],
+    [
+     "VAT on the notary's fee (20%)",
+     3000.0
+    ],
+    [
+     "Stamps, copies and file costs",
+     1900
+    ]
+   ],
+   "total": 102500.0,
+   "mortgage_lines": [
+    [
+     "Registering the bank's mortgage at the land registry (0.5% on the first 250,000 MAD (£19,006), 1.5% above)",
+     13250.0
+    ],
+    [
+     "Bank's file fee (0.1% of the loan)",
+     1050.0
+    ],
+    [
+     "Mortgage deed and certificates",
+     600
+    ]
+   ],
+   "mortgage_total": 14900.0,
+   "share": 0.06833333333333333,
+   "example": {
+    "price": 1500000.0,
+    "guide_share": 0.068,
+    "share": 0.06833333333333333
+   }
+  },
+  "term_years": 25,
+  "topup_total": 1229466.8159812568,
+  "cash_in_total": 1949495.8159812568,
+  "income_after_payoff_month": 1953.4398399999998,
+  "timeline": [
+   {
+    "year": 5,
+    "loan_left": 929839.4725387853,
+    "paid_in": 965922.3631962514,
+    "owned_share": 0.3801070183074765
+   },
+   {
+    "year": 10,
+    "loan_left": 775760.8963033058,
+    "paid_in": 1211815.726392503,
+    "owned_share": 0.48282606913112947
+   },
+   {
+    "year": 15,
+    "loan_left": 578190.1286282439,
+    "paid_in": 1457709.089588754,
+    "owned_share": 0.6145399142478374
+   },
+   {
+    "year": 20,
+    "loan_left": 324850.5067715575,
+    "paid_in": 1703602.4527850056,
+    "owned_share": 0.7834329954856283
+   },
+   {
+    "year": 25,
+    "loan_left": 0.0,
+    "paid_in": 1949495.8159812568,
+    "owned_share": 1.0
+   }
+  ],
+  "terms": [
+   {
+    "years": 15,
+    "topup": 6264.460283920799,
+    "repayment": 8644.037617254131
+   },
+   {
+    "years": 20,
+    "topup": 4890.101004656365,
+    "repayment": 7269.678337989699
+   },
+   {
+    "years": 25,
+    "topup": 4098.222719937523,
+    "repayment": 6477.800053270857
+   }
+  ]
+ },
+ "evidence": {
+  "agenz": {
+   "mad_per_m2": 14764,
+   "area": "Hassan - Centre Ville",
+   "updated": "29/01/2026",
+   "url": "https://agenz.ma/fr/prix-immobilier-maroc/rabat"
+  },
+  "sale": {
+   "count": 9,
+   "in_the_neighbourhood": 9,
+   "next_door": [],
+   "stats_mad_per_m2": {
+    "n": 9,
+    "p25": 18000.0,
+    "median": 21000.0,
+    "p75": 21495.327102803738
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/hassan---centre-ville/appartements-a-vendre"
+  },
+  "rent": {
+   "count": 8,
+   "stats_mad_per_m2_month": {
+    "n": 12,
+    "p25": 88.72549019607843,
+    "median": 100.0,
+    "p75": 111.69499105545617
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/hassan---centre-ville/appartements-a-louer"
+  },
+  "str": {
+   "method": "nearby_listings",
+   "matches": 68,
+   "radius_km": 1.0,
+   "whole_city": false,
+   "where": "within 1 km of central Hassan - Centre Ville",
+   "price_mad": {
+    "n": 68,
+    "p25": 807.0,
+    "median": 969.0,
+    "p75": 1113.75
+   },
+   "occupancy_open_nights": {
+    "n": 68,
+    "p25": 0.4375,
+    "median": 0.545,
+    "p75": 0.7
+   },
+   "open_nights": 243,
+   "revenue_month_mad": {
+    "n": 68,
+    "p25": 8262.5,
+    "median": 10953.0,
+    "p75": 13152.0
+   },
+   "potential_month_mad": 18274.765602833333,
+   "top_quarter_occupancy": 0.62,
+   "review_check": {
+    "per_year": 24.985458631295153,
+    "nights_low": 107.08053699126495,
+    "nights_high": 149.9127517877709,
+    "verdict": "agrees"
+   },
+   "nights_year": {
+    "bear": 102.21649484536083,
+    "base": 135.50103092783505,
+    "bull": 162.70515463917525
+   },
+   "calendar": {
+    "n": 50,
+    "median_taken": 0.39,
+    "from": "2026-11-20",
+    "to": "2026-12-31"
+   },
+   "collected_on": "2026-11-20",
+   "centre": {
+    "lat": 34.0182,
+    "lng": -6.8308,
+    "name": "Hassan - Centre Ville, Rabat (centre set in scout.json)"
+   },
+   "source": "your atlas",
+   "atlas_url": "https://iwaheedo.github.io/morocco-str-atlas/"
+  },
+  "market": {
+   "occ": 0.38,
+   "adr_mad": 1052,
+   "city": "rabat",
+   "bedroom_specific": true
+  }
+ },
+ "check": {
+  "verified": true,
+  "cells_checked": 3720,
+  "mismatches": [],
+  "formula_errors": [],
+  "note": null
+ },
+ "message_fr": "Bonjour, je suis intéressé par votre annonce « Appartement à vendre Hassan », à 1 500 000 DH.\nAvant d'organiser une visite, pourriez-vous me confirmer :\n1. Le bien est-il titré (titre foncier) ? Si oui, quel est le numéro du titre ?\n2. S'agit-il d'un bien achevé avec permis d'habiter, ou d'une vente sur plan ?\n3. L'adresse ou la localisation exacte (point Google Maps) ?\n4. La superficie exacte inscrite sur le titre (hors terrasse) et l'année de construction ?\n5. Le montant mensuel des charges de syndic ?\n6. La location de courte durée (type Airbnb) est-elle autorisée par le règlement de copropriété ?\n7. Le prix comprend-il des meubles ou de l'équipement ?\n8. Votre commission d'agence côté acheteur, TVA comprise ?\nMerci d'avance.",
+ "message_en": "Hello, I'm interested in your listing “Appartement à vendre Hassan”, at 1 500 000 DH. Before arranging a viewing, could you confirm: 1. Is it titled, and what is the title number? 2. Is it finished with a certificate of occupancy, or an off-plan sale? 3. The exact address or a map pin? 4. The exact surface on the title (excluding terrace) and the year built? 5. The monthly service charge? 6. Do the building rules allow short-term letting? 7. Does the price include any furniture or equipment? 8. Your buyer-side commission including VAT? Thank you.",
+ "found_by": "scout"
+}

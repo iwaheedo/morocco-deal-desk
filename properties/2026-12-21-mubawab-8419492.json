@@ -1,0 +1,291 @@
+{
+  "id": "mubawab-8419492",
+  "origin": "auto",
+  "short_name": "Rabat Akkari",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:45:50",
+  "title": "2-bed, 107 m² — Akkari, Rabat",
+  "advert_title": "Charmant Appartement très bien ensoleillé",
+  "source_url": "https://www.mubawab.ma/fr/a/8419492/charmant-appartement-très-bien-ensoleillé",
+  "listing_date": "2026-09-20",
+  "contact": null,
+  "city": "Rabat",
+  "neighbourhood": "Akkari",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "floor": "2ème",
+  "lift": true,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": null,
+  "asking_price_mad": 1790000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 107.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [],
+  "furnishing_mad": 128000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+    "comps": [
+      {
+        "desc": "Casa Lucia(lux family apartment)(Fibre Optique) (4.87★, 0.86 km away)",
+        "nightly_mad": 744,
+        "bedrooms": 2,
+        "reviews": 259,
+        "url": "https://www.airbnb.co.uk/rooms/37229637",
+        "occ": 0.63,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "Agdal | Modern 2-Bedroom Apartment | 4 min to the Station |  (4.86★, 0.53 km away)",
+        "nightly_mad": 1138,
+        "bedrooms": 2,
+        "reviews": 125,
+        "url": "https://www.airbnb.co.uk/rooms/1124561656469983143",
+        "occ": 0.72,
+        "note": "one-night price on 2026-11-21"
+      },
+      {
+        "desc": "give to the sea (4.78★, 0.46 km away)",
+        "nightly_mad": 665,
+        "bedrooms": 2,
+        "reviews": 78,
+        "url": "https://www.airbnb.co.uk/rooms/1371188569789821218",
+        "occ": 0.71,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "Elegant apartment in Rabat near TGV-Agdal station (4.89★, 0.58 km away)",
+        "nightly_mad": 1312,
+        "bedrooms": 2,
+        "reviews": 70,
+        "url": "https://www.airbnb.co.uk/rooms/1418731276608485880",
+        "occ": 0.71,
+        "note": "one-night price on 2027-01-07"
+      },
+      {
+        "desc": "The 47 (4.84★, 0.65 km away)",
+        "nightly_mad": 807,
+        "bedrooms": 2,
+        "reviews": 62,
+        "url": "https://www.airbnb.co.uk/rooms/1350744616471356867",
+        "occ": 0.63,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Stylish, Modern Premium Apartment, 3 Bedrooms, Agdal, Rabat (4.98★, 0.60 km away)",
+        "nightly_mad": 1150,
+        "bedrooms": 2,
+        "reviews": 57,
+        "url": "https://www.airbnb.co.uk/rooms/1667478019656831672",
+        "occ": 0.92,
+        "note": "one-night price on 2026-11-20"
+      },
+      {
+        "desc": "Stylish Apartment Opposite Agdal Train Station (4.82★, 0.62 km away)",
+        "nightly_mad": 937,
+        "bedrooms": 2,
+        "reviews": 57,
+        "url": "https://www.airbnb.co.uk/rooms/1641219757537679739",
+        "occ": 0.89,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Luxury 2-Bed Apartment – Opposite the TGV Station – Panorami (4.96★, 0.64 km away)",
+        "nightly_mad": 1418,
+        "bedrooms": 2,
+        "reviews": 51,
+        "url": "https://www.airbnb.co.uk/rooms/1578515066405618038",
+        "occ": 0.76,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Station Apartment -Agdal | Chic & Comfort (4.84★, 0.75 km away)",
+        "nightly_mad": 913,
+        "bedrooms": 2,
+        "reviews": 38,
+        "url": "https://www.airbnb.co.uk/rooms/1408785221577383568",
+        "occ": 0.54,
+        "note": "one-night price on 2026-11-28"
+      },
+      {
+        "desc": "Apartment in the centre 2 bedrooms garage (4.35★, 0.47 km away)",
+        "nightly_mad": 575,
+        "bedrooms": 2,
+        "reviews": 37,
+        "url": "https://www.airbnb.co.uk/rooms/1114611395787755719",
+        "occ": 0.43,
+        "note": "one-night price on 2026-11-24"
+      },
+      {
+        "desc": "Well located apartment. (4.56★, 0.82 km away)",
+        "nightly_mad": 716,
+        "bedrooms": 2,
+        "reviews": 36,
+        "url": "https://www.airbnb.co.uk/rooms/1687237438320253778",
+        "occ": 0.83,
+        "note": "one-night price on 2026-11-21"
+      },
+      {
+        "desc": "-bedroom apart ocean views near Four Seasons Hotl2 (4.42★, 0.78 km away)",
+        "nightly_mad": 918,
+        "bedrooms": 2,
+        "reviews": 26,
+        "url": "https://www.airbnb.co.uk/rooms/1737711581506402966",
+        "occ": 0.87,
+        "note": "one-night price on 2026-11-21"
+      }
+    ],
+    "adr_mad": {
+      "bear": 960,
+      "base": 960,
+      "bull": 960
+    },
+    "adr_note": "From your atlas: 22 2-bed Airbnb homes within 1 km of central Akkari, each with a review history (collected 2026-11-20). They list at 738 MAD (£56) / 957 MAD (£73) / 1,163 MAD (£88) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+    "occupancy": {
+      "bear": 0.319,
+      "base": 0.3586,
+      "bull": 0.5638
+    },
+    "occupancy_note": "From your atlas: the same 22 listings are booked 43% / 59% / 72% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 9,316 MAD (£708) / 10,472 MAD (£796) / 16,464 MAD (£1,252) a month. A second check from review counts agrees: the middle listing collects about 30 reviews a year, which points to roughly 130 to 180 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 22% taken already (bookings plus nights the host has blocked; 14 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+    "nearby_revenue_month_mad": [
+      2606,
+      2785,
+      5057,
+      6339,
+      7580,
+      9252,
+      9509,
+      9566,
+      9878,
+      9992,
+      10233,
+      10711,
+      12105,
+      12366,
+      13079,
+      16225,
+      16544,
+      16836,
+      17096,
+      18794,
+      21451,
+      21773
+    ],
+    "potential_month_mad": 18046.5480875
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+    "low": 14571.0,
+    "mid": 16190,
+    "high": 17809.0,
+    "basis": "Agenz's reference for Akkari (16,190 MAD per m² (£1,231), updated 29/01/2026), ± 10%. No comparable adverts were found in Akkari, too few to add anything to it."
+  },
+  "ltr": {
+    "rent_mad_month": {
+      "bear": 8700,
+      "base": 10200,
+      "bull": 10900
+    },
+    "rent_note": "Automatic: 17 asking rents for similar flats in Akkari and next-door Diour Jamaa, L'Ocean, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+    "comps": [
+      {
+        "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 110.0,
+        "url": "https://www.mubawab.ma/fr/a/8387210/tr%C3%A8s-bel-appartement-%C3%A0-louer-diour-jamaa"
+      },
+      {
+        "desc": "2-bed 113 m², L'Ocean, Rabat",
+        "rent_mad_month": 11500.0,
+        "surface_m2": 113.0,
+        "url": "https://www.mubawab.ma/fr/a/8456657/duplex-meubl%C3%A9-%C3%A0-louer-113-m%C2%B2-%C3%A0-rabat"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8450231/tr%C3%A8s-bel-appartement-en-location-%C3%A0-diour-jamaa-3-pi%C3%A8ces-confortables"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 10000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8382562/appartement-meubl%C3%A9-neuf-%C3%A0-louer-%E2%80%93-rabat-centre"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 10000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8389662/appartement-meubl%C3%A9-%E2%80%93-diour-jama%C3%A2-rabat"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8358607/appartement-neuf-meuble-a-louer"
+      },
+      {
+        "desc": "2-bed 117 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 7800.0,
+        "surface_m2": 117.0,
+        "url": "https://www.mubawab.ma/fr/a/8342159/location-d-un-appartement-%C3%A0-diour-jamaa-2-chambres-agr%C3%A9ables-avec-ascenseur"
+      },
+      {
+        "desc": "2-bed 95 m², L'Ocean, Rabat",
+        "rent_mad_month": 9500.0,
+        "surface_m2": 95.0,
+        "url": "https://www.mubawab.ma/fr/a/8285745/un-appartement-meubl%C3%A9-sur-l%E2%80%99oc%C3%A9an"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "red",
+      "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+    },
+    {
+      "severity": "amber",
+      "text": "Needs about £416 a month in a typical year: above your £400 guide, but inside the 20% margin you allow (up to £480)."
+    },
+    {
+      "severity": "amber",
+      "text": "No comparable flats for sale found in Akkari, so the price check rests on Agenz's published reference alone."
+    },
+    {
+      "severity": "amber",
+      "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+    },
+    {
+      "severity": "amber",
+      "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+    },
+    {
+      "severity": "amber",
+      "text": "Furnishing budget is an assumption: 128,000 MAD (£9,731)."
+    }
+  ],
+  "unknowns": [
+    "Is it titled (titre foncier)? Title number?",
+    "Exact address / map pin",
+    "Year the building was built",
+    "Monthly syndic charge and what it covers",
+    "Surface on the title",
+    "Do the building rules allow short-term letting?",
+    "Agent's buyer-side commission",
+    "Is any furniture or equipment included?"
+  ],
+  "verdict": "conditional",
+  "verdict_label": "INSIDE YOUR 20% MARGIN",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£770 a month. A typical year needs about £416 a month from you: above your £400 guide, but inside the 20% margin you allow (up to £480). A weak year would need £454. 10 of the 22 nearby Airbnbs take enough to keep you at £400 or less, 17 of them at £480 or less. To bring it down to £400 it would take a deposit of about £42,150 (32% of the price) or a price of about 1,682,707 MAD (£127,924). After 25 years the flat is yours and should then pay you about £130 a month."
+}

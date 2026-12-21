@@ -1,0 +1,387 @@
+{
+  "id": "mubawab-8425408",
+  "origin": "auto",
+  "short_name": "Rabat Diour Jamaa",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T20:46:04",
+  "title": "2-bed, 110 m² — Diour Jamaa, Rabat",
+  "advert_title": "À VENDRE Appartement",
+  "source_url": "https://www.mubawab.ma/fr/a/8425408/à-vendre-appartement",
+  "listing_date": "2026-09-30",
+  "contact": null,
+  "city": "Rabat",
+  "neighbourhood": "Diour Jamaa",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "floor": "4ème",
+  "lift": null,
+  "year_built": null,
+  "condition": "À rénover",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": null,
+  "asking_price_mad": 1430000,
+  "asking_note": "From the advert (read 2026-12-21).",
+  "surface_m2": 110.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+    {
+      "desc": "3-bed 110 m², Diour Jamaa, Rabat",
+      "price_mad": 1950000.0,
+      "surface_m2": 110.0,
+      "url": "https://www.mubawab.ma/fr/a/8327448/appartement-%C3%A0-l-achat-%C3%A0-diour-jamaa-4-pi%C3%A8ces-cuisine-bien-%C3%A9quip%C3%A9e",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 118 m², Diour Jamaa, Rabat",
+      "price_mad": 2050000.0,
+      "surface_m2": 118.0,
+      "url": "https://www.mubawab.ma/fr/a/8383112/appartement-118m2-%C3%A0-vendre-%C3%A0-diour-jamaa",
+      "note": ""
+    },
+    {
+      "desc": "4-bed 146 m², Diour Jamaa, Rabat",
+      "price_mad": 2400000.0,
+      "surface_m2": 146.0,
+      "url": "https://www.mubawab.ma/fr/a/8043160/appartemente-a-vendre-4-%C3%A9me-%C3%A9tage-146-m%C2%B2",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 112 m², Les Orangers, Rabat",
+      "price_mad": 1512000.0,
+      "surface_m2": 112.0,
+      "url": "https://www.mubawab.ma/fr/a/8471380/%C3%A0-vendre-belle-opportunit%C3%A9-les-orangers-rabat",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 107 m², Akkari, Rabat",
+      "price_mad": 1790000.0,
+      "surface_m2": 107.0,
+      "url": "https://www.mubawab.ma/fr/a/8419492/charmant-appartement-tr%C3%A8s-bien-ensoleill%C3%A9",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 117 m², Les Orangers, Rabat",
+      "price_mad": 1500000.0,
+      "surface_m2": 117.0,
+      "url": "https://www.mubawab.ma/fr/a/8465778/a-vendre-appartement",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 95 m², L'Ocean, Rabat",
+      "price_mad": 1300000.0,
+      "surface_m2": 95.0,
+      "url": "https://www.mubawab.ma/fr/a/8473529/vente-un-appartement-%C3%A0-le-haut-oc%C3%A9an",
+      "note": ""
+    },
+    {
+      "desc": "1-bed 126 m², L'Ocean, Rabat",
+      "price_mad": 1000000.0,
+      "surface_m2": 126.0,
+      "url": "https://www.mubawab.ma/fr/a/8287523/appartement-avec-terrasse-et-vue-mer",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 138 m², L'Ocean, Rabat",
+      "price_mad": 2200000.0,
+      "surface_m2": 138.0,
+      "url": "https://www.mubawab.ma/fr/a/8418544/vente-appartement-%C3%A0-quartier-de-l-oc%C3%A9an",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 82 m², L'Ocean, Rabat",
+      "price_mad": 1750000.0,
+      "surface_m2": 82.0,
+      "url": "https://www.mubawab.ma/fr/a/8249518/appartement-haut-standing-%C3%A0-rabat",
+      "note": ""
+    }
+  ],
+  "furnishing_mad": 132000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+    "comps": [
+      {
+        "desc": "Beautiful apartment center rabat 2/310 (4.82★, 0.92 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 281,
+        "url": "https://www.airbnb.co.uk/rooms/19161607",
+        "occ": 0.58,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Casa Lucia(lux family apartment)(Fibre Optique) (4.87★, 0.50 km away)",
+        "nightly_mad": 744,
+        "bedrooms": 2,
+        "reviews": 259,
+        "url": "https://www.airbnb.co.uk/rooms/37229637",
+        "occ": 0.63,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "ocean view! Fiber optic and secure parking (4.75★, 0.84 km away)",
+        "nightly_mad": 1171,
+        "bedrooms": 2,
+        "reviews": 227,
+        "url": "https://www.airbnb.co.uk/rooms/671861322929391304",
+        "occ": 0.74,
+        "note": "one-night price on 2026-12-09"
+      },
+      {
+        "desc": "Apartment with sea view RABAT (4.53★, 0.76 km away)",
+        "nightly_mad": 554,
+        "bedrooms": 2,
+        "reviews": 208,
+        "url": "https://www.airbnb.co.uk/rooms/1221981825593060294",
+        "occ": 0.91,
+        "note": "one-night price on 2026-11-21"
+      },
+      {
+        "desc": "RABAT sea view apartment (4.48★, 0.73 km away)",
+        "nightly_mad": 656,
+        "bedrooms": 2,
+        "reviews": 182,
+        "url": "https://www.airbnb.co.uk/rooms/1210358220165521152",
+        "occ": 0.87,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 4/417 (4.82★, 0.95 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 156,
+        "url": "https://www.airbnb.co.uk/rooms/46938929",
+        "occ": 0.56,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Comfortable and bright apartment in Rabat (4.88★, 0.86 km away)",
+        "nightly_mad": 836,
+        "bedrooms": 2,
+        "reviews": 145,
+        "url": "https://www.airbnb.co.uk/rooms/1261095028406397451",
+        "occ": 0.82,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Stylish APPT 2 BDR Downtown of Rabat by MERAT HOME (4.64★, 0.76 km away)",
+        "nightly_mad": 585,
+        "bedrooms": 2,
+        "reviews": 144,
+        "url": "https://www.airbnb.co.uk/rooms/1303803099266689966",
+        "occ": 0.85,
+        "note": "one-night price on 2026-12-20"
+      },
+      {
+        "desc": "Senior Suite Balima Harcourt 22 (4.87★, 0.99 km away)",
+        "nightly_mad": 1488,
+        "bedrooms": 2,
+        "reviews": 141,
+        "url": "https://www.airbnb.co.uk/rooms/38505382",
+        "occ": 0.5,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "The Palm apartment (4.93★, 0.88 km away)",
+        "nightly_mad": 825,
+        "bedrooms": 2,
+        "reviews": 130,
+        "url": "https://www.airbnb.co.uk/rooms/1282681225695702623",
+        "occ": 0.8,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Suite with a view of Balima Sce33 (4.81★, 0.98 km away)",
+        "nightly_mad": 807,
+        "bedrooms": 2,
+        "reviews": 101,
+        "url": "https://www.airbnb.co.uk/rooms/50045860",
+        "occ": 0.49,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 6/419 (4.8★, 0.95 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 95,
+        "url": "https://www.airbnb.co.uk/rooms/51575990",
+        "occ": 0.48,
+        "note": "one-night price on 2026-11-22"
+      }
+    ],
+    "adr_mad": {
+      "bear": 780,
+      "base": 780,
+      "bull": 780
+    },
+    "adr_note": "From your atlas: 51 2-bed Airbnb homes within 1 km of central Diour Jamaa, each with a review history (collected 2026-11-20). They list at 612 MAD (£47) / 783 MAD (£60) / 912 MAD (£69) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+    "occupancy": {
+      "bear": 0.2987,
+      "base": 0.3866,
+      "bull": 0.4851
+    },
+    "occupancy_note": "From your atlas: the same 51 listings are booked 42% / 59% / 80% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 7,086 MAD (£539) / 9,173 MAD (£697) / 11,510 MAD (£875) a month. A second check from review counts agrees: the middle listing collects about 30 reviews a year, which points to roughly 130 to 180 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 24% taken already (bookings plus nights the host has blocked; 36 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+    "nearby_revenue_month_mad": [
+      2606,
+      2760,
+      2785,
+      3420,
+      4400,
+      5886,
+      6113,
+      6166,
+      6300,
+      6346,
+      6384,
+      7024,
+      7080,
+      7092,
+      7125,
+      7250,
+      7252,
+      7686,
+      7794,
+      7875,
+      7974,
+      7984,
+      8086,
+      8688,
+      8839,
+      9173,
+      9215,
+      9566,
+      9761,
+      9981,
+      10030,
+      10138,
+      10194,
+      10670,
+      10717,
+      10973,
+      11477,
+      11502,
+      11517,
+      11729,
+      11777,
+      13309,
+      13345,
+      13949,
+      14802,
+      15134,
+      15169,
+      16225,
+      17630,
+      18046,
+      18208
+    ],
+    "potential_month_mad": 14762.200366833333
+  },
+  "notes": "2026-12-21: automatic first pass from the web app.",
+  "area_price_per_m2": {
+    "low": 7142.857142857143,
+    "mid": 14571.173317450863,
+    "high": 19207.317073170732,
+    "basis": "Automatic: the median of 10 comparable adverts less 10% (14,571 MAD per m² (£1,108)). Only 3 of them are in Diour Jamaa itself; the rest are in next-door L'Ocean, Les Orangers, Akkari, which is weaker evidence than prices from the same neighbourhood. There is no published reference for Diour Jamaa. A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+    "rent_mad_month": {
+      "bear": 9000,
+      "base": 10400,
+      "bull": 11400
+    },
+    "rent_note": "Automatic: 9 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+    "comps": [
+      {
+        "desc": "2-bed 110 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 110.0,
+        "url": "https://www.mubawab.ma/fr/a/8387210/tr%C3%A8s-bel-appartement-%C3%A0-louer-diour-jamaa"
+      },
+      {
+        "desc": "2-bed 117 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 7800.0,
+        "surface_m2": 117.0,
+        "url": "https://www.mubawab.ma/fr/a/8342159/location-d-un-appartement-%C3%A0-diour-jamaa-2-chambres-agr%C3%A9ables-avec-ascenseur"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8450231/tr%C3%A8s-bel-appartement-en-location-%C3%A0-diour-jamaa-3-pi%C3%A8ces-confortables"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 10000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8382562/appartement-meubl%C3%A9-neuf-%C3%A0-louer-%E2%80%93-rabat-centre"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 10000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8389662/appartement-meubl%C3%A9-%E2%80%93-diour-jama%C3%A2-rabat"
+      },
+      {
+        "desc": "2-bed 100 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 12000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8358607/appartement-neuf-meuble-a-louer"
+      },
+      {
+        "desc": "2-bed 130 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 14000.0,
+        "surface_m2": 130.0,
+        "url": "https://www.mubawab.ma/fr/a/8438420/location-appartement-meubl%C3%A9-%C3%A0-diour-jama%C3%A2"
+      },
+      {
+        "desc": "2-bed 80 m², Diour Jamaa, Rabat",
+        "rent_mad_month": 6000.0,
+        "surface_m2": 80.0,
+        "url": "https://www.mubawab.ma/fr/a/8468491/location-d-un-appartement-%C3%A0-diour-jamaa-2-belles-chambres-terrasse-et-ascenseur"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "red",
+      "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+    },
+    {
+      "severity": "amber",
+      "text": "Only 3 comparable flats for sale in Diour Jamaa itself, so the price check also uses adverts in next-door L'Ocean, Les Orangers, Akkari. Weaker evidence than prices from the same neighbourhood."
+    },
+    {
+      "severity": "amber",
+      "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+    },
+    {
+      "severity": "amber",
+      "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+    },
+    {
+      "severity": "amber",
+      "text": "Furnishing budget is an assumption: 132,000 MAD (£10,035)."
+    }
+  ],
+  "unknowns": [
+    "Is it titled (titre foncier)? Title number?",
+    "Exact address / map pin",
+    "Year the building was built",
+    "Monthly syndic charge and what it covers",
+    "Surface on the title",
+    "Do the building rules allow short-term letting?",
+    "Agent's buyer-side commission",
+    "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£601 a month. You would put in about £361 a month (your guide is £400); a weak year would need £429 (inside your 20% margin). 31 of the 51 nearby Airbnbs take enough to keep you at £400 or less, 46 of them at £480 or less. After 25 years the flat is yours and should then pay you about £98 a month."
+}
