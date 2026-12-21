@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T20:44:06",
- "run": "2026-12-21_2044",
+ "updated_at": "2026-12-21T20:51:36",
+ "run": "2026-12-21_2051",
  "search": {
   "city": "Rabat",
   "bedrooms": 2,
@@ -24,17 +24,18 @@
   "ceiling_home": 480.0,
   "over_cap_pct": 0.15,
   "pages_read": 23,
-  "adverts_read": 200
+  "adverts_read": 200,
+  "new_for_days": 3
  },
  "last_run": {
-  "new": 12,
+  "new": 0,
   "price_changes": 0,
   "gone": 0,
-  "analysed": 12,
+  "analysed": 0,
   "failed": 0,
   "left_for_next_run": 0,
-  "check_verified": true,
-  "cells_checked": 3720
+  "check_verified": false,
+  "cells_checked": null
  },
  "groups": [
   {
