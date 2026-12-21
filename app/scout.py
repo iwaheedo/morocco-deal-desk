@@ -7,6 +7,7 @@ analysis, and keeps a ranked shortlist.
     python3 app/scout.py --dry-run      only show what the search pages hold and what would be analysed
     python3 app/scout.py --reanalyse    also re-run every flat still on sale (after changing profile.json)
     python3 app/scout.py areas          rank the city's neighbourhoods from the Airbnb atlas (scout/areas.md)
+    python3 app/scout.py rank           rebuild the shortlist from what is on file (reads no page)
 
 What it reads: the FIRST page only of each Mubawab search page listed under "sources" in scout.json, one advert
 page per new flat, and one advert page per tracked flat that has dropped off those pages (to see whether it is
@@ -197,15 +198,20 @@ def screen(card, s, cap, cap_over):
 
 
 # ---------------------------------------------------------------- one flat's row in the shortlist
-def row_from_run(run, A):
+NEEDS_WORK = re.compile(r"r[ée]nover|travaux|rafra[iî]chir", re.I)
+
+
+def row_from_run(run, A, at_asking=None):
     """The figures the shortlist shows, all taken from the stored analysis (the pipeline's own numbers).
     The analysis prices a flat at what the area's evidence supports when that is below the asking price; the shortlist
     also wants the same sums at the full asking price, so they are run again at that price by the pipeline's own function."""
     rec0 = run.get("record") or {}
-    try:
-        xa = pipeline._extras(dict(rec0, model_price_mad=rec0.get("asking_price_mad")), A) if rec0.get("asking_price_mad") else {}
-    except Exception:
-        xa = {}
+    if at_asking is None:                 # worked out once, when the flat is analysed, on the same assumptions as the analysis
+        try:
+            xa = pipeline._extras(dict(rec0, model_price_mad=rec0.get("asking_price_mad")), A) if rec0.get("asking_price_mad") else {}
+        except Exception:
+            xa = {}
+        at_asking = {"topup_mad": {k: (xa.get("topup") or {}).get(k) for k in ("base", "bear")}, "nearby_ok": xa.get("nearby_ok"), "nearby_ok_stretch": xa.get("nearby_ok_stretch")} if xa else {}
     m, rec, x, ev, fx = run.get("metrics") or {}, run.get("record") or {}, run.get("extras") or {}, run.get("evidence") or {}, run.get("fx_home") or 1.0
     top, S, agz, sale = x.get("topup") or {}, ev.get("str") or {}, ev.get("agenz") or {}, ev.get("sale") or {}
     h = lambda v: None if v is None else v / fx
@@ -222,7 +228,8 @@ def row_from_run(run, A):
         "verdict": rec.get("verdict"), "verdict_label": rec.get("verdict_label"), "verdict_reason": (rec.get("verdict_reason") or "").replace("Automatic first pass. ", ""),
         "off_plan": bool(rec.get("off_plan")),
         "topup_mad": {k: top.get(k) for k in ("base", "bear", "bull")}, "topup_asking_mad": x.get("topup_at_asking"),
-        "at_asking": {"topup_mad": {k: (xa.get("topup") or {}).get(k) for k in ("base", "bear")}, "nearby_ok": xa.get("nearby_ok"), "nearby_ok_stretch": xa.get("nearby_ok_stretch")} if xa else None,
+        "at_asking": at_asking or None,
+        "floor": rec.get("floor"), "lift": rec.get("lift"), "condition": rec.get("condition"), "needs_work": bool(NEEDS_WORK.search(str(rec.get("condition") or ""))),
         "discount_assumed": (1 - m["price"] / m["asking"]) if m.get("price") and m.get("asking") else 0.0,
         "guide_mad": budget, "ceiling_mad": ceiling,
         "nearby_ok": x.get("nearby_ok"), "nearby_ok_stretch": x.get("nearby_ok_stretch"), "nearby_n": x.get("nearby_n") or 0,
@@ -462,11 +469,7 @@ def run_scout(args, say=print):
     report["check"] = check
 
     # -- rows, ranks, files
-    for e in L.values():
-        if e.get("run_id") and (e["run_id"] in run_ids or not e.get("row")):
-            run = pipeline.load_run(e["run_id"])
-            if run:
-                e["row"] = row_from_run(run, A)
+    refresh_rows(L, A, run_ids)
     store["updated_at"], store["last_run"] = report["at"], stamp
     payload = shortlist_payload(store, s, report, c, cap, cap_over)
     report["counts"] = payload["counts"]
@@ -481,6 +484,42 @@ def run_scout(args, say=print):
     (folder / "digests" / (stamp + ".md")).write_text(digest, encoding="utf-8")
     report["digest"] = "scout/digests/%s.md" % stamp
     return report
+
+
+def refresh_rows(L, A, new_run_ids=()):
+    """Each flat's row, read again from its stored analysis. The asking-price figures are kept from when it was analysed."""
+    for e in L.values():
+        run = pipeline.load_run(e["run_id"]) if e.get("run_id") else None
+        if run:
+            old = e.get("row") or {}
+            keep = None if (e["run_id"] in new_run_ids or old.get("run_id") != e["run_id"]) else old.get("at_asking")
+            e["row"] = row_from_run(run, A, keep)
+
+
+def cmd_rank(say=print):
+    """Rebuild the shortlist from what is already on file: no page is read and nothing is analysed.
+    For after changing the price cap or which neighbourhoods are tracked, or after an update to how rows are shown."""
+    s, c = load_settings(), pipeline.context()
+    folder = pipeline.DATA / "scout"
+    store, last = pipeline._json_file(folder / "seen.json", None), pipeline._json_file(folder / "shortlist.json", None)
+    if not store or not last:
+        raise pipeline.Refusal("The scout has not run yet: there is nothing to rank.")
+    fx = c["A"]["fx_home"]
+    cap = float(s["max_price_home"]) * fx
+    cap_over = cap * (1 + float(s.get("show_over_cap_pct") or 0))
+    refresh_rows(store["listings"], c["A"])
+    q, lr = last["search"], last["last_run"]
+    report = {"at": last["updated_at"], "run": last["run"], "pages": [None] * int(q.get("pages_read") or 0), "adverts_read": q.get("adverts_read"),
+              "search": {"city": s["city"], "bedrooms": s["bedrooms"], "areas": [a["name"] for a in tracked(s)], "cap_home": s["max_price_home"], "cap_mad": cap, "cap_over_mad": cap_over,
+                         "fx_home": fx, "home_currency": c["home"]},
+              "new": [0] * lr["new"], "price_changes": [0] * lr["price_changes"], "gone": [0] * lr["gone"], "analysed": [0] * lr["analysed"], "failed": [0] * lr["failed"],
+              "left_for_next_run": [0] * lr["left_for_next_run"], "check": {"verified": lr["check_verified"], "cells_checked": lr["cells_checked"]}}
+    payload = shortlist_payload(store, s, report, c, cap, cap_over)
+    dump = lambda path, obj: path.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+    dump(folder / "seen.json", store)
+    dump(folder / "shortlist.json", payload)
+    say("Shortlist rebuilt from what is on file: %d tracked, %d fit your test." % (payload["counts"]["tracked"], payload["counts"]["fits"]))
+    return payload
 
 
 def shortlist_payload(store, s, report, c, cap, cap_over):
@@ -550,7 +589,8 @@ def render_digest(p, report):
          "[Open the shortlist on the deal desk](%s)" % SITE, ""]
 
     def flat(r):
-        tags = [t for t in (r["status"].upper() if r["status"] in ("new", "price changed") else None, "only if negotiated" if r.get("over_cap") else None) if t]
+        tags = [t for t in (r["status"].upper() if r["status"] in ("new", "price changed") else None, "only if negotiated" if r.get("over_cap") else None,
+                            "needs renovating, says the advert: no building work is in the sums" if r.get("needs_work") else None) if t]
         return "[%s](%s)%s" % (r.get("title") or r.get("advert_title") or ("Mubawab %s" % r["id"]), (r["url"] or "").replace(" ", "%20"), (" · **%s**" % " · ".join(tags)) if tags else "")
 
     def per_m2(r):
@@ -661,7 +701,7 @@ def cmd_areas(say=print):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", nargs="?", default="run", choices=["run", "areas"])
+    ap.add_argument("command", nargs="?", default="run", choices=["run", "areas", "rank"])
     ap.add_argument("--no-sync", action="store_true", help="do not publish to GitHub and the website")
     ap.add_argument("--dry-run", action="store_true", help="read the search pages and list what would be analysed; change nothing")
     ap.add_argument("--reanalyse", action="store_true", help="re-run every flat still on sale")
@@ -672,6 +712,11 @@ def main():
     try:
         if args.command == "areas":
             cmd_areas(out)
+            return
+        if args.command == "rank":
+            cmd_rank(out)
+            if not args.no_sync:
+                out("Website: %s" % pipeline.sync(message="Scout: shortlist rebuilt from what is on file", paths=PUBLISH))
             return
         report = run_scout(args, out)
     except pipeline.Refusal as e:

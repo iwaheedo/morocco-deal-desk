@@ -339,9 +339,14 @@ async function loadShortlist() {
     if (a) a.onclick = e => e.stopPropagation();
     const b = r.run_id ? el('a', {href: '#result'}, 'Full analysis') : null; if (b) b.onclick = e => { e.preventDefault(); e.stopPropagation(); openRun(r.run_id); };
     return el('span', {class: 'links'}, b, a); };
+  // what the advert itself says about the flat, in plain words
+  const STATE = [[/r[ée]nover|travaux|rafra[iî]chir/i, 'needs renovating'], [/jamais habit|r[ée]nov[ée]|neuf|nouveau/i, 'new or renovated'], [/bon [ée]tat|habitable/i, 'good condition']];
+  const says = r => { const st = STATE.find(([re]) => re.test(r.condition || '')), fl = parseInt(r.floor, 10);
+    return [isNaN(fl) ? (/rez/i.test(r.floor || '') ? 'ground floor' : null) : 'floor ' + fl, r.lift ? 'lift' : null, st ? st[1] : (r.condition || null), r.furnished ? 'furnished' : null].filter(Boolean).join(' · '); };
   const flat = r => el('td', {class: 'what'}, badges(r),
     el('b', {}, [r.area, r.surface_m2 ? n0(r.surface_m2) + ' m²' : null].filter(Boolean).join(' · ') || 'Flat'),
-    el('span', {class: 'ad'}, r.advert_title || r.title || ''), links(r));
+    el('span', {class: 'ad'}, r.advert_title || r.title || ''), says(r) ? el('span', {class: 'ad'}, 'Advert says: ' + says(r)) : null,
+    r.needs_work ? el('span', {class: 'note'}, el('b', {}, 'No building work is in the sums.'), ' Get a quote before comparing it with flats that are ready to let.') : null, links(r));
   const perM2 = r => { if (!r.ask_m2) return null;
     const vs = (ref, what) => { const d = r.ask_m2 / ref - 1; return `${Math.abs(d) < 0.005 ? 'level with' : pct(Math.abs(d)) + (d > 0 ? ' above' : ' below')} ${what}, ${inl(ref)}`; };
     const line = r.ref_m2 ? vs(r.ref_m2, `Agenz’s reference for ${r.ref_area || 'the area'}`)

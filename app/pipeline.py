@@ -689,6 +689,9 @@ def analyse_url(url, say=lambda msg: None, build=True, found_by=None):
         elif area and widened:
             flags.append({"severity": "amber", "text": "Only %d comparable flat%s for sale in %s itself, so the price check also uses adverts in next-door %s. Weaker evidence than prices from the same neighbourhood."
                           % (n_own, "" if n_own == 1 else "s", area, ", ".join(widened))})
+        state = str((li.get("main_features") or {}).get("Etat") or (li.get("main_features") or {}).get("État") or "")
+        if re.search(r"r[ée]nover|travaux|rafra[iî]chir", state, re.I):
+            flags.append({"severity": "amber", "code": "needs_work", "text": "The advert gives the flat's condition as “%s”. No building work is budgeted in these sums: get a builder's quote and add it before comparing this flat with ones that are ready to let." % state})
         flags.append({"severity": "amber", "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."})
         flags.append({"severity": "amber", "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."})
         if not furnished:
