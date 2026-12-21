@@ -101,6 +101,44 @@ td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top} td.n
 .qa .a{font-family:var(--mono);font-size:13px;white-space:nowrap} .qa .a.bad{color:var(--red)} .qa .a.ok{color:var(--green)} .qa .a.ask{color:var(--amber)}
 @media (max-width:560px){.step{grid-template-columns:1fr}.step>.num{width:36px;height:36px}}
 .empty{border:2px dashed var(--line);border-radius:10px;padding:26px;color:var(--soft);margin-top:26px}
+/* shortlist: what the scout found, ranked against the monthly test */
+#shortlist-wrap{margin-top:34px;padding-top:6px;border-top:2px solid var(--ink)}
+#shortlist-wrap>h2{margin-top:22px}
+.sl-meta{font-family:var(--mono);font-size:12.5px;color:var(--soft);margin:8px 0 0}
+.sl-meta b{color:var(--ink);font-weight:600}
+.sl-group{margin:28px 0 8px} .sl-group h3{display:inline;color:var(--ink);font-size:14px;margin-right:8px} .sl-group .count{font-family:var(--mono);font-size:12.5px;color:var(--soft)}
+.sl-group p{margin:4px 0 0;color:var(--soft);font-size:14px;max-width:86ch}
+.sl-scroll{overflow-x:auto}
+table.sl{background:var(--card);border:1px solid var(--line);border-radius:10px;border-collapse:separate;border-spacing:0}
+table.sl th{border-bottom:2px solid var(--ink);white-space:normal;vertical-align:bottom}
+table.sl td{padding:13px 10px} table.sl tbody tr:last-child td{border-bottom:0}
+table.sl tbody tr{cursor:pointer} table.sl tbody tr:hover,table.sl tbody tr.on{background:var(--blue-wash)}
+.sl .rank{font-family:var(--mono);font-weight:600;font-size:14px;width:32px;height:32px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center}
+.sl .what b{display:block;font-weight:600;font-size:15.5px} .sl .what .ad{display:block;color:var(--soft);font-size:13px;max-width:36ch;margin-top:2px}
+.sl .what .links{display:block;margin-top:6px;font-size:13px} .sl .what .links a{margin-right:12px}
+.badge{display:inline-block;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:2px 6px;border-radius:4px;border:1px solid currentColor;margin:0 6px 5px 0;white-space:nowrap}
+.badge.new{color:var(--blue)} .badge.changed{color:var(--amber)} .badge.gone{color:var(--red)} .badge.neg{color:var(--amber);border-style:dashed}
+.sl .num{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.sl .put{font-family:var(--mono);font-weight:600;font-size:21px;letter-spacing:-.02em;white-space:nowrap} .sl .put small{font-size:12px;font-weight:400;color:var(--soft);letter-spacing:0}
+.sl .put.ok{color:var(--green)} .sl .put.mid{color:var(--amber)} .sl .put.bad{color:var(--red)}
+.meter{position:relative;height:8px;background:var(--blue-wash);border-radius:4px;margin:7px 0 7px;width:170px;max-width:100%}
+.meter i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--green);min-width:3px} .meter.mid i{background:var(--amber)} .meter.bad i{background:var(--red)}
+.meter s{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.6} .meter s+s{opacity:.35}
+.sl .note{display:block;color:var(--soft);font-size:12.5px;line-height:1.4;max-width:34ch;margin-top:2px} .sl .note b{color:var(--ink);font-weight:600}
+.sl .near b{font-family:var(--mono);font-weight:600;font-size:15px}
+.sl-more{margin-top:14px} .sl-more>div{padding:0 0 4px} .sl-more .sl-group{margin:6px 16px 8px} .sl-more table.sl{border-width:1px 0 0;border-radius:0}
+.sl-plain .links a{margin-left:10px}
+.sl-plain{list-style:none;margin:0;padding:0 16px 10px} .sl-plain li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px} .sl-plain li:last-child{border-bottom:0}
+@media (max-width:860px){
+  table.sl thead{display:none}
+  table.sl,table.sl tbody,table.sl tr,table.sl td{display:block;width:auto}
+  table.sl tr{padding:14px 14px 10px;border-bottom:2px solid var(--ink)} table.sl tbody tr:last-child{border-bottom:0}
+  table.sl td{border:0;padding:7px 0}
+  table.sl td[data-l]::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);font-weight:600;margin-bottom:3px}
+  table.sl td.rk{float:left;padding:0 12px 0 0} table.sl td.rk:empty{display:none}
+  .sl .note,.sl .what .ad{max-width:none}
+  .sl-more table.sl tr{padding-left:16px;padding-right:16px}
+}
 </style>
 </head>
 <body>
@@ -120,10 +158,17 @@ td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top} td.n
   <div class="status" id="status" role="status"></div>
   <div class="hint">Reads Mubawab listings. Takes about half a minute: it reads the advert, finds comparable flats for sale and the Airbnbs around it in your atlas, and rebuilds the spreadsheet.</div>
 
+  <section id="shortlist-wrap" hidden aria-labelledby="sl-title">
+    <h2 id="sl-title">Shortlist: flats the scout found for you</h2>
+    <p class="hint" id="sl-search" style="margin:-6px 0 0;max-width:86ch"></p>
+    <p class="sl-meta" id="sl-meta"></p>
+    <div id="shortlist"></div>
+  </section>
+
   <main id="result"></main>
 
   <h2>Every flat you have checked</h2>
-  <p class="hint" style="margin:-6px 0 10px">Each link you paste is kept here, newest first. Click a row to reopen it.</p>
+  <p class="hint" style="margin:-6px 0 10px">Each link you paste is kept here, newest first. Click a row to reopen it. Flats the scout found are in the shortlist above.</p>
   <div style="overflow-x:auto">
     <table id="history">
       <thead><tr><th>When</th><th>Flat</th><th class="n">Asking</th><th class="n">Per m²</th><th class="n">Video's way / mo</th><th class="n">Real / mo</th><th class="n">Nearby Airbnbs that fit your guide</th><th>Against your guide</th><th>Advert</th></tr></thead>

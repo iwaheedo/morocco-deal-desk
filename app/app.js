@@ -280,11 +280,12 @@ function render(run) {
     el('h3', {style: 'margin-top:18px'}, 'If you want to look closer: send the agent this'), el('pre', {}, run.message_fr || ''), el('p', {class: 'small'}, run.message_en || ''), copy));
 
   const link = c => /^https?:\/\//.test(c.url || '') ? el('a', {href: c.url, target: '_blank', rel: 'noopener'}, c.desc || 'listing') : (c.desc || '');
-  const sale = r.comps_sale || [], stc = (r.str || {}).comps || [], lt = (r.ltr || {}).comps || [];
+  const tooFew = !(r.comps_sale || []).length && (r.comps_sale_seen || []).length > 0;
+  const sale = tooFew ? r.comps_sale_seen : (r.comps_sale || []), stc = (r.str || {}).comps || [], lt = (r.ltr || {}).comps || [];
   out.append(el('h2', {}, 'The evidence used'),
     el('details', {}, el('summary', {}, near ? `Airbnbs around the flat: the ${stc.length} with the most reviews, of ${S.matches} compared` : `Airbnbs and holiday lets compared (${stc.length})`), el('div', {}, el('p', {class: 'small'}, (r.str || {}).occupancy_note || ''),
       tbl([['Listing'], ['Per night', 'n'], ['Booked', 'n'], ['Reviews', 'n']], stc.map(c => [link(c), dual(c.nightly_mad), c.occ != null ? pct(c.occ) : '—', c.reviews ?? '—'])))),
-    el('details', {}, el('summary', {}, `Flats for sale nearby (${sale.length})`), el('div', {}, el('p', {class: 'small'}, (r.area_price_per_m2 || {}).basis || 'Asking prices from adverts, less the assumed 10% between asking and sold.'),
+    el('details', {}, el('summary', {}, `Flats for sale nearby (${sale.length})`), el('div', {}, el('p', {class: 'small'}, tooFew ? 'Too few to check the price, so they are shown here but kept out of the sum.' : (r.area_price_per_m2 || {}).basis || 'Asking prices from adverts, less the assumed 10% between asking and sold.'),
       tbl([['Flat'], ['Asking', 'n'], ['m²', 'n'], ['Per m²', 'n']], sale.map(c => [link(c), dual(c.price_mad), n0(c.surface_m2), dual(c.price_mad / c.surface_m2)])))),
     el('details', {}, el('summary', {}, `Flats to rent nearby (${lt.length})`), el('div', {}, el('p', {class: 'small'}, (r.ltr || {}).rent_note || 'No long-let comparables found.'),
       tbl([['Flat'], ['Rent a month', 'n'], ['m²', 'n']], lt.map(c => [link(c), dual(c.rent_mad_month), n0(c.surface_m2)])))),
@@ -307,10 +308,96 @@ function robustLine(x, top, budget, ceiling, near, pb) {
   bits.push('The rule on short lets in private flats is still unsettled in Morocco, and the building’s own rules can forbid them: confirm both before you rely on any of this.');
   return bits.join(' ');
 }
-const mark = run => document.querySelectorAll('#history tbody tr').forEach(tr => tr.classList.toggle('on', tr.dataset.id === run.run_id));
+const mark = run => document.querySelectorAll('#history tbody tr, table.sl tbody tr').forEach(tr => tr.classList.toggle('on', tr.dataset.id === run.run_id));
+const openRun = async id => { try { render(await api('/api/run?id=' + encodeURIComponent(id))); window.scrollTo({top: $('#result').offsetTop - 10, behavior: 'smooth'}); } catch (e) { fail(e.message); } };
+
+// ---- Shortlist: every flat the scout tracks, ranked against the monthly test. Figures come from each flat's stored analysis.
+async function loadShortlist() {
+  let p; try { p = await api('/api/shortlist'); } catch (_) { return; }
+  const wrap = $('#shortlist-wrap'); if (!p || p.never_run || !p.search) { wrap.hidden = true; return; }
+  const q = p.search, fx = q.fx_home, sym = SYM[q.home_currency] || '', cnt = p.counts || {}, lr = p.last_run || {};
+  const gbp = v => v == null || isNaN(v) ? '—' : sym + n0(v / fx);
+  const two = (v, unit = '') => v == null ? '—' : [n0(v) + ' MAD' + unit, el('small', {class: 'hc'}, gbp(v) + unit)];
+  const inl = (v, unit = '') => v == null ? '—' : `${n0(v)} MAD${unit} (${gbp(v)})`;
+  const date = d => d ? new Date(d).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'}) : '';
+  const plural = (n, one, many) => n + ' ' + (n === 1 ? one : many);
+  $('#sl-search').textContent = `${q.bedrooms}-bedroom flats for sale in ${q.areas.join(', ')}, asking up to ${inl(q.cap_mad)}` +
+    (q.over_cap_pct ? `; flats asking up to ${inl(q.cap_over_mad)} are listed too, marked “only if negotiated”.` : '.') +
+    ` Each one is put through the same analysis as a pasted link and judged against your guide of ${sym}${n0(q.guide_home)} a month (${sym}${n0(q.ceiling_home)} at most).`;
+  const meta = $('#sl-meta'); meta.textContent = '';
+  meta.append('Last looked ', el('b', {}, new Date(p.updated_at).toLocaleString('en-GB', {dateStyle: 'medium', timeStyle: 'short'})), ' · ', el('b', {}, plural(Number(lr.new) || 0, 'new flat', 'new flats')),
+    ` · ${plural(Number(lr.price_changes) || 0, 'price change', 'price changes')} · ${Number(lr.gone) || 0} gone · ${n0(q.adverts_read)} adverts read on ${n0(q.pages_read)} Mubawab pages` +
+    (lr.check_verified ? ` · sums re-checked (${n0(lr.cells_checked)} spreadsheet cells matched)` : ''));
+  const box = $('#shortlist'); box.innerHTML = '';
+
+  const badges = r => [r.status === 'new' ? el('span', {class: 'badge new'}, 'New') : null,
+    r.status === 'price changed' ? el('span', {class: 'badge changed'}, 'Price changed') : null,
+    r.status === 'gone' ? el('span', {class: 'badge gone'}, 'Gone') : null,
+    r.over_cap ? el('span', {class: 'badge neg', title: 'Asking more than your price cap'}, 'Only if negotiated') : null];
+  const links = r => { const a = /^https?:\/\//.test(r.url || '') ? el('a', {href: r.url, target: '_blank', rel: 'noopener'}, 'Advert') : null;
+    if (a) a.onclick = e => e.stopPropagation();
+    const b = r.run_id ? el('a', {href: '#result'}, 'Full analysis') : null; if (b) b.onclick = e => { e.preventDefault(); e.stopPropagation(); openRun(r.run_id); };
+    return el('span', {class: 'links'}, b, a); };
+  const flat = r => el('td', {class: 'what'}, badges(r),
+    el('b', {}, [r.area, r.surface_m2 ? n0(r.surface_m2) + ' m²' : null].filter(Boolean).join(' · ') || 'Flat'),
+    el('span', {class: 'ad'}, r.advert_title || r.title || ''), links(r));
+  const perM2 = r => { if (!r.ask_m2) return null;
+    const vs = (ref, what) => { const d = r.ask_m2 / ref - 1; return `${Math.abs(d) < 0.005 ? 'level with' : pct(Math.abs(d)) + (d > 0 ? ' above' : ' below')} ${what}, ${inl(ref)}`; };
+    const line = r.ref_m2 ? vs(r.ref_m2, `Agenz’s reference for ${r.ref_area || 'the area'}`)
+      : r.comp_m2 && r.price_checked ? vs(r.comp_m2, `the middle of ${r.comp_n} similar adverts` + ((r.comp_next_door || []).length ? ' here and next door' : ' nearby'))
+      : r.comp_m2 ? `only ${plural(r.comp_n, 'similar advert', 'similar adverts')} nearby: too few to check the price` : 'nothing to check the price against';
+    return el('span', {class: 'note'}, `${inl(r.ask_m2)} per m²: ${line}`); };
+  const asking = r => el('td', {'data-l': 'Asking'}, el('span', {class: 'num'}, two(r.asking_mad)),
+    r.price_was_mad ? el('span', {class: 'note'}, `was ${inl(r.price_was_mad)} until ${date(r.price_changed_on)}`) : null, perM2(r));
+  // the flat's figures at the full asking price; the analysis's own (at the price the area supports) beside them when that is lower
+  const asked = r => (r.at_asking && r.at_asking.topup_mad && r.at_asking.topup_mad.base != null) ? r.at_asking : {topup_mad: r.topup_mad || {}, nearby_ok: r.nearby_ok, nearby_ok_stretch: r.nearby_ok_stretch};
+  const putIn = r => { const a = asked(r), b = a.topup_mad.base, t = r.topup_mad || {};
+    if (b == null) return el('td', {'data-l': 'You put in a month'}, '—');
+    const state = b <= r.guide_mad + 0.5 ? 'ok' : b <= r.ceiling_mad + 0.5 ? 'mid' : 'bad', scale = r.ceiling_mad * 1.25;
+    const lower = r.price_mad != null && Math.abs(r.price_mad - r.asking_mad) > 1;
+    return el('td', {'data-l': 'You put in a month, typical year, at the asking price'},
+      el('span', {class: 'put ' + state}, b > 0.5 ? gbp(b) : sym + '0', el('small', {}, ' ' + n0(b) + ' MAD')),
+      el('div', {class: 'meter ' + state, 'aria-hidden': 'true'}, el('i', {style: `width:${Math.min(100, b / scale * 100).toFixed(1)}%`}),
+        el('s', {style: `left:${(r.guide_mad / scale * 100).toFixed(1)}%`}), el('s', {style: `left:${(r.ceiling_mad / scale * 100).toFixed(1)}%`})),
+      el('span', {class: 'note'}, state === 'ok' ? `inside your ${gbp(r.guide_mad)} guide` : state === 'mid' ? `over your ${gbp(r.guide_mad)} guide, inside the ${gbp(r.ceiling_mad)} you allow` : `over the ${gbp(r.ceiling_mad)} you allow by ${gbp(b - r.ceiling_mad)}`,
+        a.topup_mad.bear != null ? ` · weak year ${gbp(a.topup_mad.bear)} (${n0(a.topup_mad.bear)} MAD)` : ''),
+      lower ? el('span', {class: 'note'}, 'If you got it for ', el('b', {}, inl(r.price_mad)), `, the ${pct(r.discount_assumed || 0)} less that the area’s prices point to: ${gbp(t.base)} (${n0(t.base)} MAD) a month`) : null); };
+  const near = r => { const a = asked(r);
+    if (!r.nearby_n || a.nearby_ok == null) return el('td', {'data-l': 'Nearby Airbnbs that take enough'}, el('span', {class: 'note'}, 'No Airbnbs near it in your atlas'));
+    const ok2 = a.nearby_ok_stretch != null ? a.nearby_ok_stretch : a.nearby_ok;
+    return el('td', {class: 'near', 'data-l': 'Nearby Airbnbs that take enough'}, el('b', {}, `${a.nearby_ok} of ${r.nearby_n}`),
+      el('span', {class: 'note'}, `keep you at ${gbp(r.guide_mad)} or less · ${ok2} of ${r.nearby_n} at ${gbp(r.ceiling_mad)}`), el('span', {class: 'note'}, r.str_where || '')); };
+  const verdict = (r, tiers) => el('td', {'data-l': 'Verdict'}, el('span', {class: 'pill ' + (r.verdict || '')}, (r.verdict_label || '—').toLowerCase()),
+    r.tier != null && tiers[r.tier] ? el('span', {class: 'note'}, tiers[r.tier][0].toUpperCase() + tiers[r.tier].slice(1)) : null,
+    (r.why_check || []).length ? el('span', {class: 'note'}, el('b', {}, 'Check first: '), r.why_check.join('; ')) : null);
+  const table = rows => el('div', {class: 'sl-scroll'}, el('table', {class: 'sl'},
+    el('thead', {}, el('tr', {}, el('th', {}, '#'), el('th', {}, 'Flat'), el('th', {}, 'Asking'), el('th', {}, 'You put in a month, typical year, at the asking price'), el('th', {}, 'Nearby Airbnbs that take enough'), el('th', {}, 'Verdict'))),
+    el('tbody', {}, rows.map(r => { const tr = el('tr', {tabindex: 0, 'data-id': r.run_id || ''},
+        el('td', {class: 'rk'}, r.rank ? el('span', {class: 'rank'}, r.rank) : null), flat(r), asking(r), putIn(r), near(r), verdict(r, p.tiers || []));
+      if (r.run_id) { tr.onclick = () => openRun(r.run_id); tr.onkeydown = e => { if (e.key === 'Enter') openRun(r.run_id); }; }
+      return tr; }))));
+  const head = (title, n, text) => el('div', {class: 'sl-group'}, el('h3', {}, title), el('span', {class: 'count'}, String(n)), text ? el('p', {}, text) : null);
+  const by = g => p.rows.filter(r => r.group === g);
+  const WHY = {
+    fits: 'Airbnbs around it in your atlas, a price that could be checked, and a typical year inside the most you allow. Ranked: flats inside your guide at the full asking price first; then those inside it only if the price comes down, or that ask more than your cap; then those over the guide but inside your margin. Within each, the flats where more of the nearby Airbnbs take enough come first, then the cheaper weak year.',
+    check: 'The monthly sum works, but something it rests on is missing. Settle that before treating it as a candidate.',
+    over: 'A typical year needs more than the most you allow, even at the lower price the area supports. Nearest to fitting first; open one to see what price or deposit would bring it inside.',
+    offplan: 'A mortgage does not normally work until the title exists, and there is no rent until it is finished.'};
+  if (!by('fits').length) box.append(head('Fits your test', 0, 'No flat on the pages read passes all three yet: Airbnbs around it in your atlas, a checked price, and a typical year inside the most you allow.'));
+  for (const g of ['fits', 'check']) if (by(g).length) box.append(head(g === 'fits' ? 'Fits your test' : 'Passes the monthly test, but check first', by(g).length, WHY[g]), table(by(g)));
+  for (const g of ['over', 'offplan']) if (by(g).length) box.append(el('details', {class: 'sl-more'}, el('summary', {}, `${g === 'over' ? 'Over the most you allow each month' : 'Off-plan or still being built'} (${by(g).length})`),
+    el('div', {}, head('', '', WHY[g]), table(by(g)))));
+  if (by('gone').length) box.append(el('details', {class: 'sl-more'}, el('summary', {}, `No longer advertised (${by('gone').length})`),
+    el('ul', {class: 'sl-plain'}, by('gone').map(r => el('li', {}, el('span', {class: 'badge gone'}, 'Gone'), `${[r.area, r.surface_m2 ? n0(r.surface_m2) + ' m²' : null].filter(Boolean).join(' · ')}, last asking ${inl(r.asking_mad)}, gone by ${date(r.gone_on)}. `, r.run_id ? links(r) : '')))));
+  if (by('unread').length) box.append(el('details', {class: 'sl-more'}, el('summary', {}, `Could not be analysed (${by('unread').length})`),
+    el('ul', {class: 'sl-plain'}, by('unread').map(r => el('li', {}, `${r.advert_title || 'Mubawab ' + r.id}: ${r.not_read || 'waiting for the next run'} `, links(r))))));
+  box.append(el('details', {class: 'sl-more'}, el('summary', {}, 'What the scout cannot see'),
+    el('ul', {class: 'sl-plain'}, (p.limits || []).map(t => el('li', {}, t)), el('li', {}, 'It looks when it is run: the “last looked” time above is the last time. On the Mac: python3 app/scout.py in the deal desk folder.'))));
+  wrap.hidden = false;
+}
 
 async function loadHistory(openLatest) {
-  const rows = await api('/api/history'), tb = $('#history tbody'); tb.innerHTML = '';
+  const rows = (await api('/api/history')).filter(h => h.found_by !== 'scout'), tb = $('#history tbody'); tb.innerHTML = '';   // the scout's flats have their own table
   if (!rows.length) { tb.append(el('tr', {}, el('td', {colspan: 9, style: 'color:var(--soft);cursor:default'}, 'Nothing yet. Paste a Mubawab link above to check your first flat.'))); return; }
   for (const h of rows) { const s = SYM[h.home_currency] || '', fx = h.fx_home || FX;
     const money = v => (v < 0 ? '−' : '+') + s + Math.abs(Math.round(v)).toLocaleString('en-GB');
@@ -325,7 +412,7 @@ async function loadHistory(openLatest) {
           el('td', {class: 'n'}, two(h.asking_mad)), el('td', {class: 'n'}, h.ask_m2 ? two(h.ask_m2) : '—'), el('td', {class: 'n ' + cls(h.video_profit_home)}, money(h.video_profit_home)),
           el('td', {class: 'n ' + cls(h.checked_profit_home)}, money(h.checked_profit_home)), el('td', {class: 'n'}, fits),
           el('td', {}, el('span', {class: 'pill ' + (h.verdict_label ? (h.verdict || '') : '')}, h.verdict_label ? h.verdict_label.toLowerCase() : 'old method — paste again')), el('td', {}, advert));
-    const open = async () => { try { render(await api('/api/run?id=' + encodeURIComponent(h.run_id))); window.scrollTo({top: $('#result').offsetTop - 10, behavior: 'smooth'}); } catch (e) { fail(e.message); } };
+    const open = () => openRun(h.run_id);
     tr.onclick = open; tr.onkeydown = e => { if (e.key === 'Enter') open(); };
     tb.append(tr); }
   if (openLatest) { const first = rows.find(h => !h.failed) || rows[0]; render(await api('/api/run?id=' + encodeURIComponent(first.run_id))); }
@@ -340,10 +427,10 @@ $('#f').addEventListener('submit', async e => {
     try { const p = await api('/api/progress'); if (p.msg) s.innerHTML = '<span class="dot"></span>' + esc(p.msg) + '…'; } catch (_) {} }, 700);
   s.innerHTML = '<span class="dot"></span>Starting…';
   try { const run = await api('/api/analyse', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({url: $('#url').value})});
-    clearInterval(tick); s.textContent = 'Done.'; render(run); await loadHistory(false); mark(run); $('#url').value = ''; }
+    clearInterval(tick); s.textContent = 'Done.'; render(run); window.scrollTo({top: $('#result').offsetTop - 10, behavior: 'smooth'}); await loadHistory(false); mark(run); $('#url').value = ''; }
   catch (err) { fail(err.message); try { await loadHistory(false); } catch (_) {} }
   finally { clearInterval(tick); btn.disabled = false; }
 });
 (async () => {
-  try { await loadProfile(); await loadHistory(true); } catch (e) { fail(e.message); }
+  try { await loadProfile(); loadShortlist(); await loadHistory(true); } catch (e) { fail(e.message); }
   if (!$('#result').children.length) $('#result').append(el('div', {class: 'empty'}, 'Your first result will appear here: the video’s sum, the sum from the Airbnbs around the flat, and how it sits against your monthly limit.')); })();

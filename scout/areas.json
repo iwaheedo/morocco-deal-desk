@@ -1,0 +1,177 @@
+{
+ "city": "Rabat",
+ "atlas_collected": "2026-11-20",
+ "homes": 1341,
+ "rows": [
+  {
+   "name": "Hassan - Centre Ville",
+   "track": true,
+   "homes_1km": 332,
+   "nearest": 225,
+   "same_size": 68,
+   "rev_month_mad": 10952.897333333334,
+   "nightly_mad": 969.0551800000001,
+   "occ": 0.545
+  },
+  {
+   "name": "Agdal",
+   "track": true,
+   "homes_1km": 313,
+   "nearest": 285,
+   "same_size": 52,
+   "rev_month_mad": 11659.924833333334,
+   "nightly_mad": 1068.8940400000001,
+   "occ": 0.54
+  },
+  {
+   "name": "Médina",
+   "track": true,
+   "homes_1km": 310,
+   "nearest": 96,
+   "same_size": 68,
+   "rev_month_mad": 9652.843666666668,
+   "nightly_mad": 913.93992,
+   "occ": 0.56
+  },
+  {
+   "name": "Les Orangers",
+   "track": true,
+   "homes_1km": 244,
+   "nearest": 13,
+   "same_size": 54,
+   "rev_month_mad": 9071.32725,
+   "nightly_mad": 869.21632,
+   "occ": 0.49
+  },
+  {
+   "name": "L'Ocean",
+   "track": true,
+   "homes_1km": 230,
+   "nearest": 146,
+   "same_size": 54,
+   "rev_month_mad": 9488.418666666666,
+   "nightly_mad": 803.0517,
+   "occ": 0.605
+  },
+  {
+   "name": "Diour Jamaa",
+   "track": true,
+   "homes_1km": 211,
+   "nearest": 41,
+   "same_size": 51,
+   "rev_month_mad": 9172.722666666667,
+   "nightly_mad": 782.79454,
+   "occ": 0.59
+  },
+  {
+   "name": "Quartier Administratif",
+   "track": true,
+   "homes_1km": 192,
+   "nearest": 54,
+   "same_size": 29,
+   "rev_month_mad": 11185.284666666666,
+   "nightly_mad": 873.8202200000001,
+   "occ": 0.57
+  },
+  {
+   "name": "Akkari",
+   "track": true,
+   "homes_1km": 121,
+   "nearest": 97,
+   "same_size": 22,
+   "rev_month_mad": 10471.680166666667,
+   "nightly_mad": 956.9535,
+   "occ": 0.5900000000000001
+  },
+  {
+   "name": "Les Oudayas",
+   "track": true,
+   "homes_1km": 73,
+   "nearest": 18,
+   "same_size": 11,
+   "rev_month_mad": 7806.899,
+   "nightly_mad": 857.5092599999999,
+   "occ": 0.51
+  },
+  {
+   "name": "Haut Agdal",
+   "track": false,
+   "homes_1km": 60,
+   "nearest": 23,
+   "same_size": 10,
+   "rev_month_mad": 8461.858583333333,
+   "nightly_mad": 1009.63527,
+   "occ": 0.42
+  },
+  {
+   "name": "Riyad",
+   "track": false,
+   "homes_1km": 54,
+   "nearest": 129,
+   "same_size": 8,
+   "rev_month_mad": 14301.6865,
+   "nightly_mad": 1049.75497,
+   "occ": 0.725
+  },
+  {
+   "name": "Hay Al Kora",
+   "track": false,
+   "homes_1km": 45,
+   "nearest": 21,
+   "same_size": 14,
+   "rev_month_mad": 12224.998749999999,
+   "nightly_mad": 1028.05087,
+   "occ": 0.56
+  },
+  {
+   "name": "Yacoub El Mansour",
+   "track": false,
+   "homes_1km": 43,
+   "nearest": 64,
+   "same_size": 12,
+   "rev_month_mad": 12224.998749999999,
+   "nightly_mad": 1081.06149,
+   "occ": 0.52
+  },
+  {
+   "name": "Hay Al Fath",
+   "track": false,
+   "homes_1km": 30,
+   "nearest": 47,
+   "same_size": 6,
+   "rev_month_mad": 9105.308416666667,
+   "nightly_mad": 817.65264,
+   "occ": 0.645
+  },
+  {
+   "name": "Aviation - Mabella",
+   "track": false,
+   "homes_1km": 12,
+   "nearest": 22,
+   "same_size": 7,
+   "rev_month_mad": 9309.7435,
+   "nightly_mad": 1433.65446,
+   "occ": 0.4
+  },
+  {
+   "name": "Souissi",
+   "track": false,
+   "homes_1km": 0,
+   "nearest": 32,
+   "same_size": 0,
+   "rev_month_mad": null,
+   "nightly_mad": null,
+   "occ": null
+  },
+  {
+   "name": "Guich Oudaya",
+   "track": false,
+   "homes_1km": 0,
+   "nearest": 28,
+   "same_size": 0,
+   "rev_month_mad": null,
+   "nightly_mad": null,
+   "occ": null
+  }
+ ]
+}

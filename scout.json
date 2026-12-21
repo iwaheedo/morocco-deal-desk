@@ -1,0 +1,55 @@
+{
+  "_how_to_use": "Search settings for the scout (python3 app/scout.py). Change a value, save, and the next run uses it. Keys starting with _ are notes. After changing the areas, run: python3 app/scout.py areas",
+
+  "city": "Rabat",
+  "bedrooms": 2,
+
+  "max_price_home": 120000,
+  "_max_price_home": "The most a flat may be ASKING, in your home currency (GBP, from profile.json). This is how 'within say 120,000 GBP of budget' (21 Dec 2026) was read: the purchase price, not the cash you have. It is turned into dirhams at the profile's exchange rate on every run.",
+
+  "show_over_cap_pct": 0.15,
+  "_show_over_cap_pct": "Flats asking up to this much over the cap are still listed, marked 'only if negotiated', because the sums already assume a price below asking. 0 switches this off.",
+
+  "min_price_mad": 250000,
+  "_min_price_mad": "Anything 'for sale' under this is a rent typed into the wrong section or a typing error, and is skipped.",
+
+  "skip_new_build": true,
+  "_skip_new_build": "Skip developer project pages and adverts whose title says new-build or off-plan (neuf, sur plan, programme, livraison...). A mortgage does not work until the title exists.",
+
+  "areas": [
+    {"name": "Hassan - Centre Ville", "track": true, "lat": 34.0182, "lng": -6.8308, "next_to": ["Médina", "Quartier Administratif", "Les Orangers"], "also_called": ["Quartier Hassan", "Tour Hassan", "Hassan Centre Ville"]},
+    {"name": "Agdal", "track": true, "lat": 33.9983, "lng": -6.8543, "next_to": ["Haut Agdal", "Les Orangers"], "also_called": ["Bas Agdal"]},
+    {"name": "Médina", "track": true, "lat": 34.0259, "lng": -6.8368, "next_to": ["Hassan - Centre Ville", "L'Ocean", "Les Oudayas"], "also_called": ["Ancienne Médina"]},
+    {"name": "Les Orangers", "track": true, "lat": 34.0148, "lng": -6.8430, "next_to": ["Hassan - Centre Ville", "Diour Jamaa"], "also_called": ["Orangers", "Quartier des Orangers"]},
+    {"name": "L'Ocean", "track": true, "lat": 34.0225, "lng": -6.8478, "next_to": ["Diour Jamaa", "Médina", "Akkari"], "also_called": ["L'Océan", "Quartier Océan", "Quartier de l'Océan", "Haut Océan"]},
+    {"name": "Diour Jamaa", "track": true, "lat": 34.0171, "lng": -6.8477, "next_to": ["L'Ocean", "Les Orangers", "Akkari"], "also_called": ["Diour Jamae", "Diour Jemaa", "Diour Jamâa"]},
+    {"name": "Quartier Administratif", "track": true, "lat": 34.0134, "lng": -6.8263, "next_to": ["Hassan - Centre Ville"], "also_called": ["Quartier des Ministères"]},
+    {"name": "Akkari", "track": true, "lat": 34.0092, "lng": -6.8590, "next_to": ["Diour Jamaa", "L'Ocean"], "also_called": ["El Akkari", "Akkary"], "centre_note": "approximate: the Akkari market"},
+    {"name": "Les Oudayas", "track": true, "lat": 34.0317, "lng": -6.8358, "next_to": ["Médina"], "also_called": ["Oudayas", "Kasbah des Oudayas", "Oudaya", "Oudaias"]},
+
+    {"name": "Haut Agdal", "track": false, "lat": 33.9936, "lng": -6.8588, "next_to": ["Agdal"], "also_called": ["Haut-Agdal"], "centre_note": "approximate: Avenue Hadj Ahmed Cherkaoui"},
+    {"name": "Riyad", "track": false, "lat": 33.9585, "lng": -6.8694, "also_called": ["Hay Riad", "Hay Ryad", "Hay Riyad"]},
+    {"name": "Hay Al Kora", "track": false, "lat": 33.9962, "lng": -6.8780, "also_called": ["Hay El Kora"], "centre_note": "approximate"},
+    {"name": "Yacoub El Mansour", "track": false, "lat": 33.9895, "lng": -6.8811, "also_called": ["Yacoub Al Mansour", "Yaacoub El Mansour"]},
+    {"name": "Hay Al Fath", "track": false, "lat": 33.9694, "lng": -6.8992, "also_called": ["Hay El Fath"]},
+    {"name": "Aviation - Mabella", "track": false, "lat": 33.9918, "lng": -6.8228, "also_called": ["Aviation", "Mabella", "Hay Tayaran"]},
+    {"name": "Souissi", "track": false, "lat": 33.9688, "lng": -6.8348, "also_called": []},
+    {"name": "Guich Oudaya", "track": false, "lat": 33.9394, "lng": -6.8863, "also_called": ["Guich Oudaia", "Guich Loudaya"]}
+  ],
+  "_areas": "Neighbourhoods as Mubawab names them. track: true = the scout looks there. The cut (21 Dec 2026): every neighbourhood with at least 100 whole-home Airbnbs within 1 km of its centre in your atlas, plus the Oudayas kasbah, which sits inside the same tourist core. The ranking behind it is in scout/areas.md. lat/lng are the centre used to find the Airbnbs around a flat (OpenStreetMap's own point for the quarter); they are written down here because a plain map search puts some of them in the wrong place. also_called are other spellings; they are also how a flat is placed when Mubawab files it under the city only and its title names the neighbourhood, so keep them unmistakable (no plain \"Hassan\": that is also an avenue). next_to lists the neighbourhoods that touch it: when fewer than five comparable flats are advertised in the neighbourhood itself, the price check adds those, and says so.",
+
+  "sources": {
+    "city_page": true,
+    "neighbourhood_pages": true,
+    "price_pages_mad": [650000, 750000, 900000, 1050000, 1250000, 1400000, 1500000],
+    "size_pages_m2": [60, 70, 80, 90, 100, 110]
+  },
+  "_sources": "Which Mubawab pages are read, first page of each only (about 33 adverts): the city's flats-for-sale page, each tracked neighbourhood's page, and Mubawab's own ready-made pages for 'flats in Rabat around this price' (each covers the price give or take 10%; they exist from 600,000 to 1,500,000 MAD in steps of 50,000) and 'flats in Rabat around this size'.",
+
+  "recheck_after_days": 2,
+  "_recheck_after_days": "A tracked flat that no longer shows on the pages above has its own advert opened again after this many days, to see whether it is gone or repriced.",
+  "max_rechecks_per_run": 30,
+  "max_new_per_run": 40,
+  "new_for_days": 3,
+  "_new_for_days": "How long a flat keeps its NEW or PRICE CHANGED mark."
+}

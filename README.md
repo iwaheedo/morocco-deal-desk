@@ -13,6 +13,19 @@ This repository is public: it holds the buyer profile used for the sums (no name
 
 The other way in: **Actions → Analyse a property → Run workflow**, paste the link.
 
+## The scout: flats found for you
+
+`python3 app/scout.py` (or double-click `Run scout.command`) looks for flats that fit [`scout.json`](scout.json):
+2-bedroom flats for sale in Rabat's tourist neighbourhoods up to the price cap. It reads the first page of each
+Mubawab search page listed there, puts every new flat through the same analysis as a pasted link, and ranks
+them against the monthly test. The ranked **Shortlist** is on the website; each run also leaves a page in
+[`scout/digests/`](scout/digests/). How the neighbourhoods were chosen: [`scout/areas.md`](scout/areas.md).
+
+- Change the search: edit `scout.json` (price cap, bedrooms, which neighbourhoods have `"track": true`).
+- After changing `profile.json` (deposit, monthly limit): `python3 app/scout.py --reanalyse`.
+- Look without changing anything: `python3 app/scout.py --dry-run`.
+- It covers Mubawab only, first pages only, and never asks for page 2 or the site's filters.
+
 ## Read past results
 
 [`results/`](results/) — one page per run, named by date, area and verdict, newest at the bottom.
@@ -31,6 +44,7 @@ automatically, and runs made from GitHub appear there.
 | `engine/` | The model, spreadsheet builder, Mubawab reader and sourced assumptions (copy of the Claude skill) |
 | `data/` | Anonymous Airbnb price points for Rabat (rounded position, bedrooms, price), used for local comparables |
 | `profile.json` | Who is buying and on what loan terms. Edit `overrides` to change an assumption |
+| `scout.json`, `scout/` | What the scout searches for, and what it has found: every flat seen, price history, the ranked shortlist, one digest per run |
 | `properties/`, `runs/`, `results/` | One record per flat, one file per run, one readable page per run |
 | `reports/` | Longer write-ups done with Claude |
 | `research/` | The verification notes behind the assumptions |

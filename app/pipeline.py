@@ -45,8 +45,29 @@ import mubawab  # noqa: E402
 import str_comps  # noqa: E402
 
 UA = "property-research-script/1.0 (personal, low-volume)"
+
+# The same Mubawab page is never requested twice within two minutes: one analysis asks for a neighbourhood's page
+# more than once (a narrow look, then a wider one), and a second flat in the same neighbourhood asks again.
+_PAGES, _mubawab_fetch = {}, mubawab.fetch
+
+
+def _fetch_once(url):
+    key, now = urllib.parse.unquote(url), time.time()
+    hit = _PAGES.get(key)
+    if hit and now - hit[0] < 120:
+        return hit[1]
+    out = _mubawab_fetch(url)
+    if len(_PAGES) > 60:
+        _PAGES.clear()
+    _PAGES[key] = (now, out)
+    return out
+
+
+mubawab.fetch = _fetch_once
 ASKING_RENT_HAIRCUT = 0.95
 FURNISH_PER_M2 = 1200
+MIN_COMPS = 5                # fewer comparable adverts than this cannot check a price
+SALE_FLOOR_MAD = 150000      # a "for sale" advert priced below this is a rent typed into the wrong section
 OFF_PLAN = re.compile(r"en cours de construction|sur plan|hors[ -]plan|\bvefa\b", re.I)   # "livraison immédiate" and "à partir de" alone prove nothing
 FURNISHED = re.compile(r"\bmeubl[ée]e?s?\b", re.I)
 
@@ -142,21 +163,84 @@ def profile_summary():
 
 
 # ---------------------------------------------------------------- evidence
+def scout_settings():
+    """The search settings in scout.json (the data folder's copy, else the one shipped with the code)."""
+    for folder in (DATA, ROOT):
+        s = _json_file(folder / "scout.json", None)
+        if s:
+            return s
+    return {}
+
+
+def known_centre(area, city):
+    """Neighbourhood centres written down in scout.json. A map search for "L'Ocean, Rabat" lands on a restaurant
+    100 km away, so the neighbourhoods that matter are pinned by hand (from OpenStreetMap's own place points)."""
+    s = scout_settings()
+    if not area or _norm(s.get("city")) != _norm(city):
+        return None
+    want = _norm(area)
+    for a in s.get("areas") or []:
+        if a.get("lat") is not None and want in [_norm(n) for n in [a.get("name")] + list(a.get("also_called") or [])]:
+            return {"lat": float(a["lat"]), "lng": float(a["lng"]), "name": "%s, %s (centre set in scout.json)" % (a.get("name"), s.get("city"))}
+    return None
+
+
+def _area_entry(area, city):
+    """scout.json's entry for a neighbourhood, by its Mubawab name or any other name it goes by."""
+    s = scout_settings()
+    if not area or _norm(s.get("city")) != _norm(city):
+        return None
+    want = _norm(area)
+    for a in s.get("areas") or []:
+        if want in [_norm(n) for n in [a.get("name")] + list(a.get("also_called") or [])]:
+            return a
+    return None
+
+
+def mubawab_slug(name):
+    """Mubawab's address for a place: "Hassan - Centre Ville" -> "hassan---centre-ville"."""
+    return (name or "").strip().lower().replace(" ", "-")
+
+
+def _page_for(url, name):
+    """The same Mubawab search page for another neighbourhood of the same city (from a city page or a neighbourhood page)."""
+    m = re.match(r"(.*/fr)/(?:st/([^/]+)|sd/([^/]+)/[^/]+)(/[^/]+)$", url or "")
+    return "%s/sd/%s/%s%s" % (m.group(1), m.group(2) or m.group(3), mubawab_slug(name), m.group(4)) if m else None
+
+
+def _size_pages(url, surface):
+    """Mubawab's ready-made pages of flats of about this size for sale in the city (each covers the size give or take 10%)."""
+    m = re.match(r"(.*/fr)/s[dt]/([^/]+)/", url or "")
+    if not m or not url.endswith("appartements-a-vendre"):
+        return []
+    tens = sorted({int(surface // 10) * 10, int(-(-surface // 10)) * 10})
+    return ["%s/is/appartement-vente_%s_%d-m²" % (m.group(1), m.group(2), t) for t in tens if 40 <= t <= 150]
+
+
 def geocode(area, city):
-    """Centre of a neighbourhood, from OpenStreetMap (cached). Only the place name is sent."""
+    """Centre of a neighbourhood: scout.json's own list first, then OpenStreetMap (cached). Only the place name is sent.
+    A place OpenStreetMap finds outside the city asked for is refused: a wrong centre is worse than none."""
+    known = known_centre(area, city)
+    if known:
+        return known
     cache_path = DATA / "geocode_cache.json"
     cache = _json_file(cache_path, {})
     key = "%s|%s" % (_norm(area), _norm(city))
-    if key in cache:
+    if cache.get(key):                  # an empty answer is asked again next time: it may have been a passing failure
         return cache[key]
-    q = urllib.parse.urlencode({"q": ("%s, Morocco" % area) if _norm(city) == "morocco" else ("%s, %s, Morocco" % (area, city)), "format": "json", "limit": 1})
+    whole_country = _norm(city) == "morocco"
+    q = urllib.parse.urlencode({"q": ("%s, Morocco" % area) if whole_country else ("%s, %s, Morocco" % (area, city)), "format": "json", "limit": 5})
     try:
         hits = json.loads(_get("https://nominatim.openstreetmap.org/search?" + q, timeout=20))
-        res = {"lat": float(hits[0]["lat"]), "lng": float(hits[0]["lon"]), "name": hits[0].get("display_name")} if hits else None
     except Exception:
         return None
-    cache[key] = res
-    cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not whole_country:
+        hits = [h for h in hits if (" %s " % _norm(city)) in (" %s " % _norm(h.get("display_name")))]
+        hits.sort(key=lambda h: 0 if h.get("class") in ("place", "boundary") else 1)     # a named quarter beats a shop that carries its name
+    res = {"lat": float(hits[0]["lat"]), "lng": float(hits[0]["lon"]), "name": hits[0].get("display_name")} if hits else None
+    if res:
+        cache[key] = res
+        cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     return res
 
 
@@ -189,6 +273,13 @@ def area_from_wording(li, city):
     """Some adverts sit under the city only and name the neighbourhood in the title or text ("… 2 chambres Fadesa Nahda Rabat")."""
     if not city:
         return None
+    s = scout_settings()
+    if _norm(s.get("city")) == _norm(city):          # a neighbourhood this desk knows, named in the title (longest name first)
+        names = {_norm(n): a["name"] for a in s.get("areas") or [] for n in [a.get("name")] + list(a.get("also_called") or []) if n}
+        title = " %s " % _norm(li.get("title"))
+        for alias in sorted(names, key=len, reverse=True):
+            if (" %s " % alias) in title:
+                return names[alias]
     c = re.escape(city)
     for text, pattern in ((li.get("title") or "", r"(?:chambres?|pi[eè]ces?|m²|studio)\s+(?:à\s+|a\s+|au\s+|en\s+|sur\s+|,\s*)?([A-Za-zÀ-ÿ'’\- ]{3,40}?)[\s,]+(?:à\s+)?%s\s*$" % c),
                           (li.get("description") or "", r"quartier(?:\s+(?:r[ée]sidentiel|calme|pris[ée]|recherch[ée]|populaire|hupp[ée]))?\s+(?:de\s+la\s+|de\s+|du\s+|d['’]\s*)?([A-ZÀ-Ý][A-Za-zÀ-ÿ'’\- ]{2,40}?)\s*(?:,|\.|\s+à\s+%s|\s+%s)" % (c, c))):
@@ -214,6 +305,15 @@ def _round10(x):
     return int(round(x / 10.0)) * 10
 
 
+def _in_area(card, area):
+    """Mubawab pads a neighbourhood page that has few adverts with ones from other parts of the city.
+    Only cards the site itself places in this neighbourhood count as comparables."""
+    if not area:
+        return True
+    loc, want = _norm(card.get("location")), _norm(area)
+    return loc == want or loc.startswith(want + " ")
+
+
 def market_for(city, beds, market):
     key = _norm(city)
     for name, row in market["cities"].items():
@@ -225,7 +325,8 @@ def market_for(city, beds, market):
 
 
 # ---------------------------------------------------------------- the run
-def analyse_url(url, say=lambda msg: None):
+def analyse_url(url, say=lambda msg: None, build=True, found_by=None):
+    """build=False skips the spreadsheet build (the scout analyses many flats, then builds once: stamp_from_build)."""
     url = (url or "").strip()
     host = urllib.parse.urlsplit(url).netloc.lower()
     if not url.startswith("http"):
@@ -270,25 +371,14 @@ def analyse_url(url, say=lambda msg: None):
     furnished = bool(FURNISHED.search(text))
     searches = li.get("comparable_searches") or {}
     evidence, flags, unknowns = {}, [], []
+    titled = False
+    if area_said and _area_entry(area_said, city):
+        # the advert's own title names a neighbourhood Mubawab has pages for: compare it with flats and Airbnbs there
+        area, area_said, titled = _area_entry(area_said, city)["name"], None, True
+        searches = {k: _page_for(v, area) or v for k, v in searches.items()}
+    next_door = list((_area_entry(area, city) or {}).get("next_to") or []) if area else []
 
-    # -- for-sale comparables
-    say("Finding similar flats for sale")
-    comps_sale, sale_stats = [], None
-    if searches.get("for_sale") and surface:
-        time.sleep(1.0)
-        res = mubawab.search([searches["for_sale"]], min_m2=surface * 0.7, max_m2=surface * 1.35, beds=beds, exclude_id=lid, fx_eur=A["fx_eur"])
-        pool = [x for x in res["listings"] if x.get("in_stats") and x.get("mad_per_m2") and not x.get("suspect_outlier")]
-        if len(pool) < 4:
-            res = mubawab.search([searches["for_sale"]], min_m2=surface * 0.6, max_m2=surface * 1.5, exclude_id=lid, fx_eur=A["fx_eur"])
-            pool = [x for x in res["listings"] if x.get("in_stats") and x.get("mad_per_m2") and not x.get("suspect_outlier")]
-        pool.sort(key=lambda x: abs(x["surface_m2"] - surface))
-        for x in pool[:10]:
-            comps_sale.append({"desc": "%s-bed %d m², %s" % (x.get("bedrooms") if x.get("bedrooms") is not None else "?", x["surface_m2"], x.get("location") or ""),
-                               "price_mad": x["price_mad"], "surface_m2": x["surface_m2"], "url": x["url"],
-                               "note": "new build / off-plan advert" if x.get("mentions_new_build") else ""})
-        sale_stats = _quart([c_["price_mad"] / c_["surface_m2"] for c_ in comps_sale])
-    evidence["sale"] = {"count": len(comps_sale), "stats_mad_per_m2": sale_stats, "search": searches.get("for_sale")}
-
+    # -- the area's published reference price, if there is one
     say("Checking the area's reference price")
     ref = agenz_reference(city, area) if (city and area) else None
     said_parts = ([area_said] + sorted([w for w in area_said.split() if len(w) >= 4], key=len, reverse=True)) if area_said else []
@@ -297,18 +387,79 @@ def analyse_url(url, say=lambda msg: None):
         if ref:
             break
     evidence["agenz"] = ref
+
+    # -- for-sale comparables: the neighbourhood's own page, Mubawab's page of flats this size in the city,
+    #    and (only when there is no published reference and still too few) the next-door neighbourhoods
+    say("Finding similar flats for sale")
+    comps_sale, sale_stats, widened, n_own = [], None, [], 0
+
+    def first_pages(urls, **kw):
+        """Cards from the first page of each address; a page that fails is left out."""
+        out = []
+        for u in urls:
+            try:
+                out += mubawab.search([u], fx_eur=A["fx_eur"], **kw)["listings"]
+            except Exception:
+                pass
+        return out
+
+    if searches.get("for_sale") and surface:
+        time.sleep(1.0)
+        ok = lambda x: x.get("in_stats") and x.get("mad_per_m2") and not x.get("suspect_outlier") and x["price_mad"] >= SALE_FLOOR_MAD
+        res = mubawab.search([searches["for_sale"]], min_m2=surface * 0.7, max_m2=surface * 1.35, beds=beds, exclude_id=lid, fx_eur=A["fx_eur"])
+        pool = [x for x in res["listings"] if ok(x) and _in_area(x, area)]
+        if len(pool) < 4:
+            res = mubawab.search([searches["for_sale"]], min_m2=surface * 0.6, max_m2=surface * 1.5, exclude_id=lid, fx_eur=A["fx_eur"])
+            pool = [x for x in res["listings"] if ok(x) and _in_area(x, area)]
+        have = {x["id"] for x in pool}
+        fresh = lambda cards, places: [x for x in cards if ok(x) and any(_in_area(x, n) for n in places) and x["id"] not in have and not have.add(x["id"])]
+        by_size = first_pages(_size_pages(searches["for_sale"], surface), min_m2=surface * 0.7, max_m2=surface * 1.35, exclude_id=lid) if area else []
+        pool += fresh(by_size, [area])              # same neighbourhood, same size, wherever it sits in the neighbourhood's own list
+        n_own = len(pool)
+        if area and not ref and n_own < MIN_COMPS and next_door:
+            # no published reference and too few adverts in the neighbourhood itself: add the next-door ones named in scout.json, and say so
+            more = fresh(by_size + first_pages([_page_for(searches["for_sale"], n) for n in next_door], min_m2=surface * 0.6, max_m2=surface * 1.5, exclude_id=lid), next_door)
+            if n_own + len(more) >= MIN_COMPS:
+                widened = [n for n in next_door if any(_in_area(x, n) for x in more)]
+                pool += more
+        pool.sort(key=lambda x: (0 if _in_area(x, area) else 1, abs(x["surface_m2"] - surface)))      # the neighbourhood's own adverts first
+        for x in pool[:10]:
+            comps_sale.append({"desc": "%s-bed %d m², %s" % (x.get("bedrooms") if x.get("bedrooms") is not None else "?", x["surface_m2"], x.get("location") or ""),
+                               "price_mad": x["price_mad"], "surface_m2": x["surface_m2"], "url": x["url"],
+                               "note": "new build / off-plan advert" if x.get("mentions_new_build") else ""})
+        n_own = min(n_own, len(comps_sale))
+        widened = widened if len(comps_sale) > n_own else []
+        sale_stats = _quart([c_["price_mad"] / c_["surface_m2"] for c_ in comps_sale])
+    evidence["sale"] = {"count": len(comps_sale), "in_the_neighbourhood": n_own, "next_door": widened, "stats_mad_per_m2": sale_stats, "search": searches.get("for_sale")}
+    # how many adverts it takes to say anything about a price: three beside a published reference, five on their own
+    enough = len(comps_sale) >= (3 if ref else MIN_COMPS)
+    comps_where = ("%s and next-door %s" % (area, ", ".join(widened))) if widened else (area or city or "the area")
+
     area_override = None
     if ref and not area:
         # adverts found are from all over the city, so they say nothing about this flat: the published reference stands alone
         area_override = {"low": ref["mad_per_m2"] * 0.9, "mid": ref["mad_per_m2"], "high": ref["mad_per_m2"] * 1.1,
                          "basis": "Agenz's reference for %s (%s, updated %s), ± 10%%. Mubawab files this advert under the city only, so the flats for sale it shows are from all over %s and are not used to value this one."
                                   % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref.get("updated") or "?", city)}
-    elif ref and sale_stats:
+    elif ref and enough:
         asked = sale_stats["median"] * (1 - A["asking_discount"])
         area_override = {"low": min(ref["mad_per_m2"], asked), "mid": (ref["mad_per_m2"] + asked) / 2, "high": max(ref["mad_per_m2"], asked),
-                         "basis": "Automatic: midpoint of Agenz's reference for %s (%s, updated %s) and the median of %d comparable adverts less %d%% (%s). "
+                         "basis": "Automatic: midpoint of Agenz's reference for %s (%s, updated %s) and the median of %d comparable adverts in %s less %d%% (%s). "
                                   "A placeholder until agents tell you what flats actually sold for."
-                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref.get("updated") or "?", len(comps_sale), round(A["asking_discount"] * 100), both(asked, " per m²"))}
+                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref.get("updated") or "?", len(comps_sale), comps_where, round(A["asking_discount"] * 100), both(asked, " per m²"))}
+    elif ref:
+        area_override = {"low": ref["mad_per_m2"] * 0.9, "mid": ref["mad_per_m2"], "high": ref["mad_per_m2"] * 1.1,
+                         "basis": "Agenz's reference for %s (%s, updated %s), ± 10%%. %s found in %s, too few to add anything to it."
+                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref.get("updated") or "?",
+                                     {0: "No comparable adverts were", 1: "Only 1 comparable advert was"}.get(len(comps_sale), "Only %d comparable adverts were" % len(comps_sale)), comps_where)}
+    elif enough and widened:
+        d = 1 - A["asking_discount"]
+        per = [c_["price_mad"] / c_["surface_m2"] for c_ in comps_sale]
+        area_override = {"low": min(per) * d, "mid": statistics.median(per) * d, "high": max(per) * d,
+                         "basis": "Automatic: the median of %d comparable adverts less %d%% (%s). Only %d of them %s in %s itself; the rest are in next-door %s, which is weaker evidence than "
+                                  "prices from the same neighbourhood. There is no published reference for %s. A placeholder until agents tell you what flats actually sold for."
+                                  % (len(comps_sale), round(A["asking_discount"] * 100), both(statistics.median(per) * d, " per m²"), n_own, "is" if n_own == 1 else "are", area, ", ".join(widened), area)}
+    priced = bool(area_override) or (enough and bool(area))      # is there anything to judge the asking price against?
 
     # -- long-let comparables
     say("Finding similar flats to rent")
@@ -316,14 +467,23 @@ def analyse_url(url, say=lambda msg: None):
     if searches.get("to_rent") and surface:
         time.sleep(1.0)
         res = mubawab.search([searches["to_rent"]], min_m2=surface * 0.7, max_m2=surface * 1.5, beds=beds, fx_eur=A["fx_eur"])
-        pool = [x for x in res["listings"] if x.get("in_stats") and x.get("price_mad") and x["price_mad"] >= 2500 and x.get("surface_m2") and not x.get("price_per")]
+        rent_ok = lambda x: x.get("in_stats") and x.get("price_mad") and x["price_mad"] >= 2500 and x.get("surface_m2") and not x.get("price_per")
+        pool = [x for x in res["listings"] if rent_ok(x) and _in_area(x, area)]
+        rent_from = []
+        if area and len(pool) < 4 and next_door:
+            more = first_pages([_page_for(searches["to_rent"], n) for n in next_door], min_m2=surface * 0.7, max_m2=surface * 1.5, beds=beds)
+            have = {x["id"] for x in pool}
+            extra = [x for x in more if rent_ok(x) and any(_in_area(x, n) for n in next_door) and x["id"] not in have and not have.add(x["id"])]
+            if len(pool) + len(extra) >= 4:
+                rent_from = [n for n in next_door if any(_in_area(x, n) for x in extra)]
+                pool += extra
         per_m2 = [x["price_mad"] / x["surface_m2"] for x in pool]
         if len(per_m2) >= 4:
             rent_stats = _quart(per_m2)
             ltr = {"rent_mad_month": {k: _round10(rent_stats[q] * surface * ASKING_RENT_HAIRCUT / 10) * 10
                                       for k, q in (("bear", "p25"), ("base", "median"), ("bull", "p75"))},
-                   "rent_note": "Automatic: %d asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5%% for negotiation."
-                                % len(per_m2)}
+                   "rent_note": "Automatic: %d asking rents for similar flats in %s, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5%% for negotiation."
+                                % (len(per_m2), ("%s and next-door %s" % (area, ", ".join(rent_from))) if rent_from else "the area")}
             for x in sorted(pool, key=lambda x: abs(x["surface_m2"] - surface))[:8]:
                 comps_ltr.append({"desc": "%s-bed %d m², %s" % (x.get("bedrooms"), x["surface_m2"], x.get("location") or ""),
                                   "rent_mad_month": x["price_mad"], "surface_m2": x["surface_m2"], "url": x["url"]})
@@ -457,7 +617,8 @@ def analyse_url(url, say=lambda msg: None):
             "advert_title": li.get("title"), "source_url": li["url"], "listing_date": li.get("date_posted"),
             "contact": " ".join(x for x in (li.get("agency"), ("ref " + li["agency_ref"]) if li.get("agency_ref") else None) if x) or None,
             "city": city, "neighbourhood": area or area_said,
-            "address_note": ("Advert gives the neighbourhood only; Airbnb comparables use its centre." if area else
+            "address_note": ("Mubawab files this advert under the city only; its title names %s, so it is compared with the flats and Airbnbs there." % area if titled else
+                             "Advert gives the neighbourhood only; Airbnb comparables use its centre." if area else
                              "Mubawab files this advert under the city only; the neighbourhood is read from the advert's own wording and Airbnb comparables use its centre." if (area_said and not geo_is_city) else
                              "The advert does not say which part of the city the flat is in."),
             "property_type": (li.get("main_features") or {}).get("Type de bien", "apartment").lower(),
@@ -470,7 +631,8 @@ def analyse_url(url, say=lambda msg: None):
             "surface_m2": surface, "surface_note": "From the advert. Confirm on the title certificate.",
             "furniture_value_mad": 0, "syndic_mad_month": None, "agent_fee_pct": None,
             # adverts from all over the city say nothing about this flat's value: they stay in the evidence, not in the sum
-            "comps_sale": comps_sale if (area or ref) else [], "furnishing_mad": furnishing,
+            "comps_sale": comps_sale if priced else [], "furnishing_mad": furnishing,
+            "comps_sale_seen": [] if priced else comps_sale,       # too few to value the flat: shown as evidence, kept out of the sum
             "furnishing_note": "" if furnished else "ASSUMPTION: %s to furnish and equip for letting; the advert does not mention furniture." % both(FURNISH_PER_M2, " per m²"),
             "renovation_mad": 0,
             "str": {"comps": comps_str, "adr_mad": adr, "adr_note": adr_note, "occupancy": occ, "occupancy_note": occ_note, "nearby_revenue_month_mad": nearby_rev,
@@ -510,14 +672,23 @@ def analyse_url(url, say=lambda msg: None):
             flags.append({"severity": "amber", "text": "Mubawab files this advert under %s as a whole, so the flats for sale it shows alongside are from all over the city (middle one %s) and say nothing about this one. %s"
                           % (city or "the city", both(med_city, " per m²") if med_city else "none found",
                              ("The price check rests on the published reference for %s instead." % ref["area"]) if ref else "There is no published reference for the neighbourhood either, so the price is unchecked: ask local agents what flats there sell for.")})
-        if area and med and m0.get("ask_m2") and (m0["ask_m2"] > 2 * med or m0["ask_m2"] < 0.4 * med):
-            flags.insert(1, {"severity": "red", "text": "The asking price works out at %s against about %s for similar flats nearby. That is so far out that the advert probably has a typing error in the price or the size. Confirm both with the agent before reading anything into these numbers."
+        if titled:
+            flags.append({"severity": "amber", "text": "Mubawab files this advert under %s as a whole; the neighbourhood (%s) is read from the advert's title. Confirm the address before relying on the comparison." % (city, area)})
+        if area and enough and med and m0.get("ask_m2") and (m0["ask_m2"] > 2 * med or m0["ask_m2"] < 0.4 * med):
+            flags.insert(1, {"severity": "red", "code": "price_typo", "text": "The asking price works out at %s against about %s for similar flats nearby. That is so far out that the advert probably has a typing error in the price or the size. Confirm both with the agent before reading anything into these numbers."
                              % (both(m0["ask_m2"], " per m²"), both(med, " per m²"))})
-        if m0.get("asking_over_fair") and m0["asking_over_fair"] > 0.15 and not (area and med and m0["ask_m2"] > 2 * med):
+        if m0.get("asking_over_fair") and m0["asking_over_fair"] > 0.15 and not (area and enough and med and m0["ask_m2"] > 2 * med):
             flags.append({"severity": "amber", "text": "The sums assume you negotiate the price down to the fair value, %d%% below asking. If the seller will not move that far, every number here gets worse."
                           % round((1 - m0["price"] / m0["asking"]) * 100)})
-        if area and len(comps_sale) < 5:
-            flags.append({"severity": "amber", "text": "Only %d comparable flats for sale found: the price check is weak." % len(comps_sale)})
+        if area and not priced:
+            flags.append({"severity": "amber", "text": "The price is unchecked: %s for sale found in %s%s, too few to judge it, and there is no published reference for %s. The sums use the asking price as it stands; ask local agents what similar flats sold for."
+                          % ({0: "no comparable flats", 1: "only 1 comparable flat"}.get(len(comps_sale), "only %d comparable flats" % len(comps_sale)), area, (" and next-door %s" % ", ".join(next_door)) if next_door else "", area)})
+        elif area and ref and not enough:
+            flags.append({"severity": "amber", "text": "%s for sale found in %s, so the price check rests on Agenz's published reference alone."
+                          % ({0: "No comparable flats", 1: "Only 1 comparable flat"}.get(len(comps_sale), "Only %d comparable flats" % len(comps_sale)), area)})
+        elif area and widened:
+            flags.append({"severity": "amber", "text": "Only %d comparable flat%s for sale in %s itself, so the price check also uses adverts in next-door %s. Weaker evidence than prices from the same neighbourhood."
+                          % (n_own, "" if n_own == 1 else "s", area, ", ".join(widened))})
         flags.append({"severity": "amber", "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."})
         flags.append({"severity": "amber", "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."})
         if not furnished:
@@ -594,7 +765,7 @@ def analyse_url(url, say=lambda msg: None):
         path.write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # -- the numbers: from the spreadsheet build (which re-checks them) or, on a hosted server, straight from the model
-    if DIRECT:
+    if DIRECT or not build:
         say("Working out the sums")
         m = _rounded(deal_model.compute(rec, A))
         mine = {"sheet": None}
@@ -627,11 +798,57 @@ def analyse_url(url, say=lambda msg: None):
         "record": rec, "metrics": m, "extras": extras, "evidence": evidence,
         "check": built.get("check"), "message_fr": msg_fr, "message_en": msg_en,
     }
+    if found_by:
+        run["found_by"] = found_by
     (DATA / "runs").mkdir(exist_ok=True)
     (DATA / "runs" / (run["run_id"] + ".json")).write_text(json.dumps(run, ensure_ascii=False, indent=1), encoding="utf-8")
     import report_md
     run["result_file"] = report_md.save(run, DATA / "results")
     return run
+
+
+def stamp_from_build(run_ids, say=lambda msg: None):
+    """Build the spreadsheet once and give each of these runs the numbers and the re-check it reports, exactly as a
+    single analysis gets them. Returns the builder's check ({"verified": ...}); on a hosted server, a note saying why not."""
+    if DIRECT:
+        return {"verified": False, "note": "worked out by the reference model; the spreadsheet re-check only runs on the Mac"}
+    say("Building the spreadsheet and checking the sums")
+    proc = subprocess.run([sys.executable, str(SKILL / "scripts" / "build_tracker.py"), "--data-dir", str(DATA)], capture_output=True, text=True, timeout=900)
+    try:
+        built = json.loads(proc.stdout)
+    except ValueError:
+        raise Refusal("The spreadsheet builder failed: %s" % (proc.stderr or proc.stdout)[-400:])
+    if "error" in built:
+        raise Refusal("The spreadsheet builder refused a record: %s" % built["error"])
+    by_id = {p["id"]: p for p in built["properties"]}
+    import report_md
+    check = dict(built.get("check") or {})
+    drift = []
+    for run_id in run_ids:
+        path = DATA / "runs" / (run_id + ".json")
+        run = _json_file(path, None)
+        mine = by_id.get(((run or {}).get("record") or {}).get("id"))
+        if not run or not mine:
+            continue
+        for k in ("price", "cash_needed_m", "c_profit", "v_profit"):          # the model's figure and the sheet's must be the same number
+            a, b = run["metrics"].get(k), mine["metrics"].get(k)
+            if a is not None and b is not None and abs(a - b) > max(1.0, abs(b) * 1e-6):
+                drift.append("%s %s: model %s, sheet %s" % (run_id, k, a, b))
+        run["metrics"], run["sheet"], run["check"] = mine["metrics"], mine["sheet"], built.get("check")
+        path.write_text(json.dumps(run, ensure_ascii=False, indent=1), encoding="utf-8")
+        if run.get("result_file"):
+            (DATA / run["result_file"]).write_text(report_md.render(run), encoding="utf-8")
+    check["model_vs_sheet"] = drift or "matched"
+    return check
+
+
+def shortlist():
+    """What the scout last wrote for the Shortlist table (scout/shortlist.json), or an empty list if it has never run."""
+    for folder in (DATA, ROOT):
+        s = _json_file(folder / "scout" / "shortlist.json", None)
+        if s:
+            return s
+    return {"rows": [], "never_run": True}
 
 
 def _rounded(v):
@@ -808,7 +1025,7 @@ def row_of(r):
             "asking_mad": rec.get("asking_price_mad"), "ask_m2": m.get("ask_m2"), "verdict": rec.get("verdict"), "verdict_label": rec.get("verdict_label"), "source": r.get("source"),
             "video_profit_home": (m.get("v_profit") or 0) / fx, "checked_profit_home": (m.get("c_profit") or 0) / fx,
             "be_occ": (m.get("be_occ_m") or {}).get("base"), "home_currency": r.get("home_currency"), "url": r.get("url"),
-            "failed": bool(r.get("failed")), "error": r.get("error")}
+            "failed": bool(r.get("failed")), "error": r.get("error"), "found_by": r.get("found_by")}
 
 
 def history():
@@ -848,8 +1065,9 @@ def _git(*args, timeout=90):
     return subprocess.run(["git", "-C", str(DATA)] + list(args), capture_output=True, text=True, timeout=timeout)
 
 
-def sync(push=True, message="Update from the deal desk"):
-    """Keep this folder and the private GitHub repo in step. Never raises; returns a short status."""
+def sync(push=True, message="Update from the deal desk", paths=None):
+    """Keep this folder and the GitHub repo in step. Never raises; returns a short status.
+    paths: commit only these files and folders (the scout's own output) instead of everything that changed."""
     if not (DATA / ".git").exists():
         return "not linked to GitHub"
     if not _SYNC.acquire(blocking=False):
@@ -864,7 +1082,10 @@ def sync(push=True, message="Update from the deal desk"):
                 (DATA / "data").mkdir(exist_ok=True)
                 export_listings(_LIVE_LISTINGS, DATA / "data" / "listings.js")
         if push:
-            _git("add", "-A")
+            if paths:
+                _git("add", "-A", "--", *[x for x in paths if (DATA / x).exists()])
+            else:
+                _git("add", "-A")
             if _git("diff", "--cached", "--quiet").returncode != 0:
                 _git("commit", "-m", message)
         pull = _git("pull", "--rebase", "--autostash", "-X", "theirs")

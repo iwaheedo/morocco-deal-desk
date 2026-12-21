@@ -3,6 +3,7 @@
 GET  /api/profile            buyer and loan terms
 GET  /api/history            every entry, newest first
 GET  /api/run?id=…           one entry in full
+GET  /api/shortlist          the scout's ranked shortlist, as last published from the Mac
 POST /api/analyse {"url"}    analyse a Mubawab listing and keep the result
 
 Entries are kept in Vercel Blob storage (BLOB_READ_WRITE_TOKEN). Without it they last only until the
@@ -146,6 +147,8 @@ class handler(BaseHTTPRequestHandler):
             elif parts.path.endswith("/run"):
                 run = all_runs().get((q.get("id") or [""])[0])
                 self._send(200 if run else 404, run or {"error": "That entry is no longer on file."})
+            elif parts.path.endswith("/shortlist"):
+                self._send(200, pipeline.shortlist())
             elif parts.path.endswith("/progress"):
                 self._send(200, {"msg": "", "busy": False})
             else:

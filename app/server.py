@@ -5,6 +5,7 @@ GET  /                 the page
 GET  /api/profile      who is buying and on what loan terms
 GET  /api/history      every past run, newest first
 GET  /api/run?id=…     one past run in full
+GET  /api/shortlist    the scout's ranked shortlist (written by scout.py)
 GET  /api/progress     what the running analysis is doing
 POST /api/analyse      {"url": "<Mubawab listing>"}  ->  the run
 GET  /tracker.xlsx     the spreadsheet
@@ -56,6 +57,8 @@ class Handler(BaseHTTPRequestHandler):
             elif parts.path == "/api/run":
                 run = pipeline.load_run((q.get("id") or [""])[0])
                 self._send(200 if run else 404, run or {"error": "That run is no longer on file."})
+            elif parts.path == "/api/shortlist":
+                self._send(200, pipeline.shortlist())
             elif parts.path == "/api/progress":
                 self._send(200, PROGRESS)
             elif parts.path == "/tracker.xlsx":
