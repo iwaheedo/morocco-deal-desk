@@ -325,9 +325,10 @@ async function loadShortlist() {
     (q.over_cap_pct ? `; flats asking up to ${inl(q.cap_over_mad)} are listed too, marked “only if negotiated”.` : '.') +
     ` Each one is put through the same analysis as a pasted link and judged against your guide of ${sym}${n0(q.guide_home)} a month (${sym}${n0(q.ceiling_home)} at most).`;
   const meta = $('#sl-meta'); meta.textContent = '';
-  meta.append('Last looked ', el('b', {}, new Date(p.updated_at).toLocaleString('en-GB', {dateStyle: 'medium', timeStyle: 'short'})), ' · ', el('b', {}, plural(Number(lr.new) || 0, 'new flat', 'new flats')),
-    ` · ${plural(Number(lr.price_changes) || 0, 'price change', 'price changes')} · ${Number(lr.gone) || 0} gone · ${n0(q.adverts_read)} adverts read on ${n0(q.pages_read)} Mubawab pages` +
-    (lr.check_verified ? ` · sums re-checked (${n0(lr.cells_checked)} spreadsheet cells matched)` : ''));
+  // counted from the flats themselves, so a second look on the same day does not wipe the "new" count
+  const has = st => p.rows.filter(r => r.status === st).length, days = Number(q.new_for_days) || 3;
+  meta.append('Last looked ', el('b', {}, new Date(p.updated_at).toLocaleString('en-GB', {dateStyle: 'medium', timeStyle: 'short'})), ` · ${plural(Number(cnt.tracked) || 0, 'flat', 'flats')} tracked · `,
+    el('b', {}, `${has('new')} new`), ` and ${plural(has('price changed'), 'price change', 'price changes')} in the last ${days} days · ${has('gone')} gone · ${n0(q.adverts_read)} adverts read on ${n0(q.pages_read)} Mubawab pages`);
   const box = $('#shortlist'); box.innerHTML = '';
 
   const badges = r => [r.status === 'new' ? el('span', {class: 'badge new'}, 'New') : null,

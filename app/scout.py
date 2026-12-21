@@ -523,7 +523,7 @@ def shortlist_payload(store, s, report, c, cap, cap_over):
     return {
         "updated_at": report["at"], "run": report["run"],
         "search": dict(report["search"], guide_home=budget, ceiling_home=budget * (1 + flex), over_cap_pct=float(s.get("show_over_cap_pct") or 0),
-                       pages_read=len(report["pages"]), adverts_read=report.get("adverts_read") or 0),
+                       pages_read=len(report["pages"]), adverts_read=report.get("adverts_read") or 0, new_for_days=int(s["new_for_days"])),
         "last_run": {"new": len(report["new"]), "price_changes": len(report["price_changes"]), "gone": len(report["gone"]), "analysed": len(report["analysed"]),
                      "failed": len(report["failed"]), "left_for_next_run": len(report["left_for_next_run"]),
                      "check_verified": bool((report.get("check") or {}).get("verified")), "cells_checked": (report.get("check") or {}).get("cells_checked")},
