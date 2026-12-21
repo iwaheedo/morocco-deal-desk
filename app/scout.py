@@ -713,6 +713,10 @@ def main():
         if args.command == "areas":
             cmd_areas(out)
             return
+        if not args.no_sync and not args.dry_run:
+            # GitHub runs the scout every morning too, so start from what it last published; otherwise this
+            # run would work from an old list of flats and could overwrite the newer one.
+            out("Latest from GitHub: %s" % pipeline.sync(push=False))
         if args.command == "rank":
             cmd_rank(out)
             if not args.no_sync:
