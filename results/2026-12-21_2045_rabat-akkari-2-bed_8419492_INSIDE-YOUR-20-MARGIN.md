@@ -179,5 +179,5 @@ Merci d'avance.
 | [-bedroom apart ocean views near Four Seasons Hotl2 (4.42★, 0.78 km away)](https://www.airbnb.co.uk/rooms/1737711581506402966) | 918 MAD (£70) | 87% | 26 |
 
 ---
-Sums not independently re-checked on this run.
+Sums checked: 3720 spreadsheet cells recalculated independently and matched.
 Automatic first pass, not legal, tax or financial advice. Run `20261221-204550-8419492`.

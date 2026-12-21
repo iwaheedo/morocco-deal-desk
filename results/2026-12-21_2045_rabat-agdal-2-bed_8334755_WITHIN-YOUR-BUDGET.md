@@ -187,5 +187,5 @@ Merci d'avance.
 | [2-bed 135 m², Agdal, Rabat](https://www.mubawab.ma/fr/a/8472351/a-vendre-appartement-traversant-avec-2-terrasses) | 2,600,000 MAD (£197,659) | 135 | 19,259 MAD (£1,464) |
 
 ---
-Sums not independently re-checked on this run.
+Sums checked: 3720 spreadsheet cells recalculated independently and matched.
 Automatic first pass, not legal, tax or financial advice. Run `20261221-204520-8334755`.

@@ -201,7 +201,9 @@ def save(run, folder):
     folder.mkdir(exist_ok=True)
     r = run["record"]
     stamp = run["at"][:16].replace("T", "_").replace(":", "")
-    name = "%s_%s_%s.md" % (stamp, _slug("%s %s %s-bed" % (r.get("city") or "", r.get("neighbourhood") or "", r.get("bedrooms") if r.get("bedrooms") is not None else "x")),
-                            _slug(r.get("verdict_label") or r.get("verdict") or "conditional").upper())
+    # the listing number keeps two flats in the same area, analysed in the same minute, from sharing a file
+    lid = re.sub(r"[^0-9A-Za-z]", "", str(run.get("run_id") or "").rsplit("-", 1)[-1])
+    name = "%s_%s_%s%s.md" % (stamp, _slug("%s %s %s-bed" % (r.get("city") or "", r.get("neighbourhood") or "", r.get("bedrooms") if r.get("bedrooms") is not None else "x")),
+                              (lid + "_") if lid else "", _slug(r.get("verdict_label") or r.get("verdict") or "conditional").upper())
     (folder / name).write_text(render(run), encoding="utf-8")
     return "results/" + name

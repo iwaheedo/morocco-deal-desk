@@ -185,5 +185,5 @@ Merci d'avance.
 | [1-bed 56 m², Agdal, Rabat](https://www.mubawab.ma/fr/a/8447804/vente-appartement-%E2%80%93-agdal-rabat) | 1,300,000 MAD (£98,829) | 56 | 23,214 MAD (£1,765) |
 
 ---
-Sums not independently re-checked on this run.
+Sums checked: 3720 spreadsheet cells recalculated independently and matched.
 Automatic first pass, not legal, tax or financial advice. Run `20261221-204724-8472462`.

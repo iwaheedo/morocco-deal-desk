@@ -1,32 +1,32 @@
-# 2-bed, 82 m² — L'Ocean, Rabat — WITHIN YOUR BUDGET
+# 2-bed, 80 m² — L'Ocean, Rabat — WITHIN YOUR BUDGET
 
-Automatic first pass. The video's sum shows +£681 a month. You would put in about £273 a month (your guide is £400); a weak year would need £346. That is at a price of 1,258,358 MAD (£95,664), 28% under asking; at the full asking price it would be £435 a month (inside your 20% margin). 50 of the 54 nearby Airbnbs take enough to keep you at £400 or less, 53 of them at £480 or less. After 25 years the flat is yours and should then pay you about £118 a month.
+Automatic first pass. The video's sum shows +£758 a month. You would put in about £187 a month (your guide is £400); a weak year would need £259. 53 of the 54 nearby Airbnbs take enough to keep you at £400 or less, 54 of them at £480 or less. After 25 years the flat is yours and should then pay you about £119 a month.
 
-Asking **1,750,000 MAD (£133,039)** · 21,341 MAD per m² (£1,622) · [open the advert](https://www.mubawab.ma/fr/a/8249518/appartement-haut-standing-à-rabat) · analysed 2026-12-21 20:45
+Asking **1,000,000 MAD (£76,023)** · 12,500 MAD per m² (£950) · [open the advert](https://www.mubawab.ma/fr/a/8432965/appartement-rénové-de-80-m²-à-vendre-à-l’océan) · analysed 2026-12-21 20:46
 
-Loan: 70% of the price over 25 years, fixed 4.53% (4.98% with VAT on interest). Price used: 1,258,358 MAD (£95,664). Your guide: £400 a month out of pocket (5,262 MAD), up to £480 (6,314 MAD).
+Loan: 70% of the price over 25 years, fixed 4.53% (4.98% with VAT on interest). Price used: 1,000,000 MAD (£76,023). Your guide: £400 a month out of pocket (5,262 MAD), up to £480 (6,314 MAD).
 
 ## Buying
 
-Fair price about **1,258,358 MAD (£95,664)**: asking is 39% above it (8 comparable adverts). Open at 1,170,273 MAD (£88,967), aim for 1,258,358 MAD (£95,664), walk away above 1,750,000 MAD (£133,039).
+Fair price about **1,263,606 MAD (£96,062)**: asking is 21% below it (8 comparable adverts). Open at 930,000 MAD (£70,701), aim for 1,000,000 MAD (£76,023), walk away above 1,000,000 MAD (£76,023).
 
 | Notary simulator: the bill on completion day | |
 |---|---:|
-| Price you expect to pay | 1,258,358 MAD (£95,664) |
-| Registration duty (4% of the price), passed to the tax office | 50,334 MAD (£3,827) |
-| Land registry (1.5% of the price) to put the flat in your name | 18,875 MAD (£1,435) |
+| Price you expect to pay | 1,000,000 MAD (£76,023) |
+| Registration duty (4% of the price), passed to the tax office | 40,000 MAD (£3,041) |
+| Land registry (1.5% of the price) to put the flat in your name | 15,000 MAD (£1,140) |
 | Ownership certificate | 100 MAD (£8) |
-| Notary's own fee (1% of the price, at least 2,500 MAD (£190)) | 12,584 MAD (£957) |
-| VAT on the notary's fee (20%) | 2,517 MAD (£191) |
+| Notary's own fee (1% of the price, at least 2,500 MAD (£190)) | 10,000 MAD (£760) |
+| VAT on the notary's fee (20%) | 2,000 MAD (£152) |
 | Stamps, copies and file costs | 1,900 MAD (£144) |
-| **= paid through the notary (6.86% of the price)** | **86,310 MAD (£6,562)** |
-| Estate agent | 31,459 MAD (£2,392) |
-| Registering the bank's mortgage at the land registry (0.5% on the first 250,000 MAD (£19,006), 1.5% above) | 10,713 MAD (£814) |
-| Bank's file fee (0.1% of the loan) | 881 MAD (£67) |
+| **= paid through the notary (6.90% of the price)** | **69,000 MAD (£5,246)** |
+| Estate agent | 25,000 MAD (£1,901) |
+| Registering the bank's mortgage at the land registry (0.5% on the first 250,000 MAD (£19,006), 1.5% above) | 8,000 MAD (£608) |
+| Bank's file fee (0.1% of the loan) | 700 MAD (£53) |
 | Mortgage deed and certificates | 600 MAD (£46) |
-| Furniture (estimate) | 98,000 MAD (£7,450) |
-| Your deposit (30%) | 377,508 MAD (£28,699) |
-| **= cash you need on day one (with the cost of changing money)** | **611,525 MAD (£46,490)** |
+| Furniture (estimate) | 96,000 MAD (£7,298) |
+| Your deposit (30%) | 300,000 MAD (£22,807) |
+| **= cash you need on day one (with the cost of changing money)** | **504,293 MAD (£38,338)** |
 
 Cross-check: a Moroccan fee guide's worked example (Wafir, 2026) for a 1,500,000 MAD (£114,034) flat comes to about 6.8%; these lines give 6.83%. The exact figure is the notary's own written quote (“décompte des frais”); ask for it before signing anything.
 
@@ -37,17 +37,17 @@ Cross-check: a Moroccan fee guide's worked example (Wafir, 2026) for a 1,500,000
 | Nightly price | 800 MAD (£61) | 800 MAD (£61) |
 | Nights booked | 21 (70% of the year) | 11.9 (39% of the year) |
 | **Money coming in** | **16,800 MAD (£1,277)** | **9,488 MAD (£721)** |
-| Mortgage | −4,911 MAD (−£373) | −5,434 MAD (−£413) with VAT + insurance |
+| Mortgage | −3,903 MAD (−£297) | −4,319 MAD (−£328) with VAT + insurance |
 | Manager | −1,680 MAD (−£128) (10%) | −2,087 MAD (−£159) (22%) |
 | Electricity and water | −650 MAD (−£49) | −650 MAD (−£49) |
 | Internet | −400 MAD (−£30) | −400 MAD (−£30) |
 | TV subscription | −200 MAD (−£15) | −200 MAD (−£15) |
 | Airbnb fee | not counted | −1,471 MAD (−£112) |
-| Building service charge | not counted | −820 MAD (−£62) |
+| Building service charge | not counted | −800 MAD (−£61) |
 | Upkeep, linen, insurance | not counted | −599 MAD (−£46) |
 | Moroccan taxes | not counted | −1,423 MAD (−£108) |
 | Tax at home (after relief on mortgage interest) | not counted | 0 MAD (£0) |
-| **Left over (+) or put in (−)** | **+8,959 MAD (+£681)** | **−3,597 MAD (−£273)** |
+| **Left over (+) or put in (−)** | **+9,967 MAD (+£758)** | **−2,461 MAD (−£187)** |
 
 **Where the revenue comes from.** 54 Airbnbs within 1 km of central L'Ocean in your atlas (collected 2026-11-20): booked 44% / 60% / 79% of the nights their calendar is open, listed at 657 MAD (£50) / 803 MAD (£61) / 916 MAD (£70) a night, taking 7,250 MAD (£551) / 9,488 MAD (£721) / 11,765 MAD (£894) a month (weakest quarter / middle / best quarter). The middle one is the typical year.
 The atlas's revenue potential (the middle price, booked 62% of the whole year) is 15,144 MAD (£1,151) a month: a ceiling, not a plan.
@@ -56,46 +56,45 @@ The atlas's revenue potential (the middle price, booked 62% of the whole year) i
 
 | | |
 |---|---|
-| Typical year | you put in £273 (3,597 MAD) |
-| Weak year | you put in £346 (4,547 MAD) |
-| Strong year | you put in £209 (2,746 MAD) |
-| Typical year at the full asking price | you put in £435 (5,720 MAD) |
+| Typical year | you put in £187 (2,461 MAD) |
+| Weak year | you put in £259 (3,412 MAD) |
+| Strong year | you put in £130 (1,708 MAD) |
 
 ## Is the Airbnb play robust?
 
 | | |
 |---|---|
-| Money the flat must take each month to keep you at £400 | 5,571 MAD (£424) |
-| Nearby Airbnbs that take at least that | **50 of 54** |
-| Money it must take to keep you at £480, the most you allow | 3,095 MAD (£235) |
+| Money the flat must take each month to keep you at £400 | 2,899 MAD (£220) |
 | Nearby Airbnbs that take at least that | **53 of 54** |
-| Bookings fall a further 10 points of the year | you put in £352 (4,631 MAD) |
-| Nightly price falls 15% | you put in £319 (4,202 MAD) |
-| Both at once | you put in £386 (5,081 MAD) |
-| A month with no guests at all | you put in £580 (7,629 MAD) |
-| Plan B: an ordinary long let at 7,800 MAD (£593) a month | you put in £173 (2,277 MAD) |
-| Best case: the atlas's revenue potential | you put in £131 (1,722 MAD) |
+| Money it must take to keep you at £480, the most you allow | 423 MAD (£32) |
+| Nearby Airbnbs that take at least that | **54 of 54** |
+| Bookings fall a further 10 points of the year | you put in £266 (3,495 MAD) |
+| Nightly price falls 15% | you put in £233 (3,066 MAD) |
+| Both at once | you put in £300 (3,945 MAD) |
+| A month with no guests at all | you put in £494 (6,494 MAD) |
+| Plan B: an ordinary long let at 7,600 MAD (£578) a month | you put in £101 (1,324 MAD) |
+| Best case: the atlas's revenue potential | you put in £52 (684 MAD) |
 | Mortgage rate | fixed: the repayment cannot rise |
 
 ## When the flat is yours
 
 | After | Loan left | You own | Put in so far |
 |---|---:|---:|---:|
-| 5 years | 780,048 MAD (£59,301) | 38% | 827,348 MAD (£62,897) |
-| 10 years | 650,790 MAD (£49,475) | 48% | 1,043,170 MAD (£79,304) |
-| 15 years | 485,047 MAD (£36,874) | 61% | 1,258,993 MAD (£95,712) |
-| 20 years | 272,519 MAD (£20,718) | 78% | 1,474,816 MAD (£112,119) |
-| 25 years | 0 MAD (£0) | 100% | 1,690,639 MAD (£128,527) |
+| 5 years | 619,893 MAD (£47,126) | 38% | 651,972 MAD (£49,565) |
+| 10 years | 517,174 MAD (£39,317) | 48% | 799,651 MAD (£60,791) |
+| 15 years | 385,460 MAD (£29,304) | 61% | 947,330 MAD (£72,018) |
+| 20 years | 216,567 MAD (£16,464) | 78% | 1,095,009 MAD (£83,245) |
+| 25 years | 0 MAD (£0) | 100% | 1,242,688 MAD (£94,472) |
 
-Cash in on day one 611,525 MAD (£46,490) + top-ups over 25 years 1,079,114 MAD (£82,037) = **1,690,639 MAD (£128,527)** put in. You then own the flat outright (1,258,358 MAD (£95,664) at today's price) and it pays you about 1,558 MAD (£118) a month after costs and tax. No rise in prices or rents is counted.
+Cash in on day one 504,293 MAD (£38,338) + top-ups over 25 years 738,395 MAD (£56,135) = **1,242,688 MAD (£94,472)** put in. You then own the flat outright (1,000,000 MAD (£76,023) at today's price) and it pays you about 1,570 MAD (£119) a month after costs and tax. No rise in prices or rents is counted.
 
 | Loan over | Repayment a month | You put in a month |
 |---|---:|---:|
-| 15 years | 7,252 MAD (£551) | 5,414 MAD (£412) |
-| 20 years | 6,099 MAD (£464) | 4,261 MAD (£324) |
-| 25 years | 5,434 MAD (£413) | 3,597 MAD (£273) |
+| 15 years | 5,763 MAD (£438) | 3,905 MAD (£297) |
+| 20 years | 4,846 MAD (£368) | 2,989 MAD (£227) |
+| 25 years | 4,319 MAD (£328) | 2,461 MAD (£187) |
 
-## Why the video's answer is 12,556 MAD (£955) a month higher
+## Why the video's answer is 12,429 MAD (£945) a month higher
 
 | | A month |
 |---|---:|
@@ -103,28 +102,27 @@ Cash in on day one 611,525 MAD (£46,490) + top-ups over 25 years 1,079,114 MAD 
 | Airbnb's fee | 1,471 MAD (£112) |
 | Moroccan taxes | 1,423 MAD (£108) |
 | Management at 22% instead of 10% | 1,139 MAD (£87) |
-| Building service charge | 820 MAD (£62) |
+| Building service charge | 800 MAD (£61) |
 | Upkeep, linen, insurance | 599 MAD (£46) |
-| VAT and insurance on the mortgage | 523 MAD (£40) |
+| VAT and insurance on the mortgage | 416 MAD (£32) |
 
 ## Other numbers
 
 | | |
 |---|---|
-| To cover itself with no top-up | 74% of the year booked (the middle nearby Airbnb manages 39%) |
-| Or a nightly price of | 1,756 MAD (£134) |
-| Or a purchase price of | 392,558 MAD (£29,843) |
-| Ten years, then sell | −504,812 MAD (−£38,377) / −313,905 MAD (−£23,864) / −48,386 MAD (−£3,678) in total, for prices growing 0.0% / 1.5% / 3.5% a year |
-| If bought for cash | +1,558 MAD (+£118) a month, 1.3% net yield |
+| To cover itself with no top-up | 63% of the year booked (the middle nearby Airbnb manages 39%) |
+| Or a nightly price of | 1,467 MAD (£112) |
+| Or a purchase price of | 395,582 MAD (£30,073) |
+| Ten years, then sell | −371,825 MAD (−£28,267) / −220,114 MAD (−£16,734) / −9,011 MAD (−£685) in total, for prices growing 0.0% / 1.5% / 3.5% a year |
+| If bought for cash | +1,570 MAD (+£119) a month, 1.6% net yield |
 
 ## Flags
 
 - **RED** — Title status is not in the advert. Ask for the title number (titre foncier) before anything else.
-- **AMBER** — The sums assume you negotiate the price down to the fair value, 28% below asking. If the seller will not move that far, every number here gets worse.
 - **AMBER** — Only 3 comparable flats for sale in L'Ocean itself, so the price check also uses adverts in next-door Diour Jamaa, Médina, Akkari. Weaker evidence than prices from the same neighbourhood.
 - **AMBER** — Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown.
 - **AMBER** — Service charge (syndic) and building age are not in the advert; the service charge is estimated.
-- **AMBER** — Furnishing budget is an assumption: 98,000 MAD (£7,450).
+- **AMBER** — Furnishing budget is an assumption: 96,000 MAD (£7,298).
 
 ## What the advert doesn't say
 
@@ -140,7 +138,7 @@ Cash in on day one 611,525 MAD (£46,490) + top-ups over 25 years 1,079,114 MAD 
 ## First message to the agent
 
 ```text
-Bonjour, je suis intéressé par votre annonce « Appartement haut standing à Rabat », à 1 750 000 DH.
+Bonjour, je suis intéressé par votre annonce « Appartement rénové de 80 m² à vendre à l’Océan », réf. AVO O 1026, à 1 000 000 DH.
 Avant d'organiser une visite, pourriez-vous me confirmer :
 1. Le bien est-il titré (titre foncier) ? Si oui, quel est le numéro du titre ?
 2. S'agit-il d'un bien achevé avec permis d'habiter, ou d'une vente sur plan ?
@@ -153,7 +151,7 @@ Avant d'organiser une visite, pourriez-vous me confirmer :
 Merci d'avance.
 ```
 
-*Hello, I'm interested in your listing “Appartement haut standing à Rabat”, at 1 750 000 DH. Before arranging a viewing, could you confirm: 1. Is it titled, and what is the title number? 2. Is it finished with a certificate of occupancy, or an off-plan sale? 3. The exact address or a map pin? 4. The exact surface on the title (excluding terrace) and the year built? 5. The monthly service charge? 6. Do the building rules allow short-term letting? 7. Does the price include any furniture or equipment? 8. Your buyer-side commission including VAT? Thank you.*
+*Hello, I'm interested in your listing “Appartement rénové de 80 m² à vendre à l’Océan”, ref. AVO O 1026, at 1 000 000 DH. Before arranging a viewing, could you confirm: 1. Is it titled, and what is the title number? 2. Is it finished with a certificate of occupancy, or an off-plan sale? 3. The exact address or a map pin? 4. The exact surface on the title (excluding terrace) and the year built? 5. The monthly service charge? 6. Do the building rules allow short-term letting? 7. Does the price include any furniture or equipment? 8. Your buyer-side commission including VAT? Thank you.*
 
 ## Evidence
 
@@ -176,11 +174,11 @@ Merci d'avance.
 | [The Palm apartment (4.93★, 0.36 km away)](https://www.airbnb.co.uk/rooms/1282681225695702623) | 825 MAD (£63) | 80% | 130 |
 | [Beautiful apartment center rabat 6/419 (4.8★, 0.80 km away)](https://www.airbnb.co.uk/rooms/51575990) | 783 MAD (£60) | 48% | 95 |
 
-**Price.** Automatic: the median of 8 comparable adverts less 10% (15,346 MAD per m² (£1,167)). Only 3 of them are in L'Ocean itself; the rest are in next-door Diour Jamaa, Médina, Akkari, which is weaker evidence than prices from the same neighbourhood. There is no published reference for L'Ocean. A placeholder until agents tell you what flats actually sold for.
+**Price.** Automatic: the median of 8 comparable adverts less 10% (15,795 MAD per m² (£1,201)). Only 3 of them are in L'Ocean itself; the rest are in next-door Diour Jamaa, Médina, Akkari, which is weaker evidence than prices from the same neighbourhood. There is no published reference for L'Ocean. A placeholder until agents tell you what flats actually sold for.
 
 | Flat for sale nearby | Asking | m² | Per m² |
 |---|---:|---:|---:|
-| [2-bed 80 m², L'Ocean, Rabat](https://www.mubawab.ma/fr/a/8432965/appartement-r%C3%A9nov%C3%A9-de-80-m%C2%B2-%C3%A0-vendre-%C3%A0-l%E2%80%99oc%C3%A9an) | 1,000,000 MAD (£76,023) | 80 | 12,500 MAD (£950) |
+| [2-bed 82 m², L'Ocean, Rabat](https://www.mubawab.ma/fr/a/8249518/appartement-haut-standing-%C3%A0-rabat) | 1,750,000 MAD (£133,039) | 82 | 21,341 MAD (£1,622) |
 | [2-bed 84 m², L'Ocean, Rabat](https://www.mubawab.ma/fr/a/8356016/vente-d-un-appartement-dans-le-quartier-de-l-oc%C3%A9an-2-belles-chambres-meubl%C3%A9) | 145,000,000 MAD (£11,023,263) | 84 | 1,726,190 MAD (£131,229) |
 | [2-bed 95 m², L'Ocean, Rabat](https://www.mubawab.ma/fr/a/8473529/vente-un-appartement-%C3%A0-le-haut-oc%C3%A9an) | 1,300,000 MAD (£98,829) | 95 | 13,684 MAD (£1,040) |
 | [3-bed 100 m², Médina, Rabat](https://www.mubawab.ma/fr/a/8467952/bel-appartement-%C3%A0-vendre-%C3%A0-m%C3%A9dina-surface-totale-100-m%C2%B2-terrasse) | 2,000,000 MAD (£152,045) | 100 | 20,000 MAD (£1,520) |
@@ -190,5 +188,5 @@ Merci d'avance.
 | [3-bed 118 m², Diour Jamaa, Rabat](https://www.mubawab.ma/fr/a/8383112/appartement-118m2-%C3%A0-vendre-%C3%A0-diour-jamaa) | 2,050,000 MAD (£155,846) | 118 | 17,373 MAD (£1,321) |
 
 ---
-Sums not independently re-checked on this run.
-Automatic first pass, not legal, tax or financial advice. Run `20261221-204509-8249518`.
+Sums checked: 3720 spreadsheet cells recalculated independently and matched.
+Automatic first pass, not legal, tax or financial advice. Run `20261221-204627-8432965`.

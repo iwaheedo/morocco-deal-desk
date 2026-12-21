@@ -190,5 +190,5 @@ Merci d'avance.
 | [2-bed 82 m², L'Ocean, Rabat](https://www.mubawab.ma/fr/a/8249518/appartement-haut-standing-%C3%A0-rabat) | 1,750,000 MAD (£133,039) | 82 | 21,341 MAD (£1,622) |
 
 ---
-Sums not independently re-checked on this run.
+Sums checked: 3720 spreadsheet cells recalculated independently and matched.
 Automatic first pass, not legal, tax or financial advice. Run `20261221-204604-8425408`.

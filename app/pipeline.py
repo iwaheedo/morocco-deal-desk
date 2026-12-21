@@ -836,8 +836,7 @@ def stamp_from_build(run_ids, say=lambda msg: None):
                 drift.append("%s %s: model %s, sheet %s" % (run_id, k, a, b))
         run["metrics"], run["sheet"], run["check"] = mine["metrics"], mine["sheet"], built.get("check")
         path.write_text(json.dumps(run, ensure_ascii=False, indent=1), encoding="utf-8")
-        if run.get("result_file"):
-            (DATA / run["result_file"]).write_text(report_md.render(run), encoding="utf-8")
+        report_md.save(run, DATA / "results")        # the flat's result page again, now saying the sums were re-checked
     check["model_vs_sheet"] = drift or "matched"
     return check
 

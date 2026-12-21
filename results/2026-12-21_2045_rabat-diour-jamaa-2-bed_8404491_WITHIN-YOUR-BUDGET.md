@@ -191,5 +191,5 @@ Merci d'avance.
 | [2-bed 117 m², Les Orangers, Rabat](https://www.mubawab.ma/fr/a/8465778/a-vendre-appartement) | 1,500,000 MAD (£114,034) | 117 | 12,821 MAD (£975) |
 
 ---
-Sums not independently re-checked on this run.
+Sums checked: 3720 spreadsheet cells recalculated independently and matched.
 Automatic first pass, not legal, tax or financial advice. Run `20261221-204536-8404491`.
