@@ -18,8 +18,8 @@
     }
    ],
    "price_mad": 1368000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Hassan - Centre Ville",
     "Médina",
@@ -118,8 +118,8 @@
     }
    ],
    "price_mad": 1500000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Hassan - Centre Ville",
     "Médina",
@@ -217,8 +217,8 @@
     }
    ],
    "price_mad": 1700000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Agdal",
     "flats around 60 m²",
@@ -309,8 +309,8 @@
     }
    ],
    "price_mad": 1480000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Agdal",
     "flats around 1,400,000 MAD",
@@ -402,8 +402,8 @@
     }
    ],
    "price_mad": 1300000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Médina",
     "L'Ocean",
@@ -505,10 +505,9 @@
     }
    ],
    "price_mad": 1790000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
-    "Médina",
     "Quartier Administratif",
     "Akkari",
     "Les Oudayas",
@@ -600,8 +599,8 @@
     }
    ],
    "price_mad": 1512000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Les Orangers",
     "flats around 1,400,000 MAD",
@@ -696,8 +695,8 @@
     }
    ],
    "price_mad": 1500000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Les Orangers",
     "flats around 1,400,000 MAD",
@@ -792,8 +791,8 @@
     }
    ],
    "price_mad": 1000000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "L'Ocean",
     "flats around 1,050,000 MAD",
@@ -888,8 +887,8 @@
     }
    ],
    "price_mad": 1750000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "L'Ocean",
     "flats around 80 m²"
@@ -983,8 +982,8 @@
     }
    ],
    "price_mad": 1430000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "Diour Jamaa",
     "flats around 650,000 MAD",
@@ -1084,8 +1083,8 @@
     }
    ],
    "price_mad": 1500000.0,
-   "last_seen": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "last_checked": "2026-12-22",
    "found_on": [
     "flats around 1,400,000 MAD",
     "flats around 1,500,000 MAD",
@@ -1164,6 +1163,6 @@
    }
   }
  },
- "updated_at": "2026-12-21T20:51:36",
- "last_run": "2026-12-21_2051"
+ "updated_at": "2026-12-22T11:30:16",
+ "last_run": "2026-12-22_1130"
 }
