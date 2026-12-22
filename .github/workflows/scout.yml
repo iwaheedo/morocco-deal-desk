@@ -8,7 +8,6 @@ run-name: "Scout: look for new flats"
 on:
   schedule:
     - cron: '15 7 * * *'
-    - cron: '5 23 * * *'   # one-off test on 21 Dec 2026 to prove GitHub fires the schedule; removed straight after
   workflow_dispatch:
 
 permissions:
