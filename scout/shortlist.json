@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T14:55:31",
- "run": "2026-12-23_1455",
+ "updated_at": "2026-12-23T15:52:39",
+ "run": "2026-12-23_1552",
  "search": {
   "city": "Rabat",
   "bedrooms": 2,
@@ -24,7 +24,7 @@
   "ceiling_home": 480.0,
   "over_cap_pct": 0.15,
   "pages_read": 23,
-  "adverts_read": 201,
+  "adverts_read": 198,
   "new_for_days": 3
  },
  "last_run": {
