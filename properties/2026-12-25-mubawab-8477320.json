@@ -1,0 +1,373 @@
+{
+  "id": "mubawab-8477320",
+  "origin": "auto",
+  "short_name": "Rabat Hassan - Centr",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T09:41:44",
+  "title": "2-bed, 70 m² — Hassan - Centre Ville, Rabat",
+  "advert_title": "Bel appartement à vendre à Hassan",
+  "source_url": "https://www.mubawab.ma/fr/a/8477320/bel-appartement-à-vendre-à-hassan",
+  "listing_date": "2026-12-25",
+  "contact": null,
+  "city": "Rabat",
+  "neighbourhood": "Hassan - Centre Ville",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "floor": "2ème",
+  "lift": true,
+  "year_built": null,
+  "condition": "Bon état / habitable",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": null,
+  "asking_price_mad": 1600000,
+  "asking_note": "From the advert (read 2026-12-25).",
+  "surface_m2": 70.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [
+    {
+      "desc": "2-bed 70 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 1600000.0,
+      "surface_m2": 70.0,
+      "url": "https://www.mubawab.ma/fr/a/8477074/appartement-%C3%A0-vendre-de-70-0-m%C2%B2-%C3%A0-rabat-hassan",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 76 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 1368000.0,
+      "surface_m2": 76.0,
+      "url": "https://www.mubawab.ma/fr/a/8428762/appartement-%C3%A0-vendre-de-76-0-m%C2%B2-%C3%A0-rabat-hassan",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 85 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 2000000.0,
+      "surface_m2": 85.0,
+      "url": "https://www.mubawab.ma/fr/a/8466204/appartement-%C3%A0-vendre-en-hassan-centre-ville-2-belles-chambres-ascenseur-et-stationnement",
+      "note": ""
+    },
+    {
+      "desc": "2-bed 90 m², Hassan - Centre Ville, Rabat",
+      "price_mad": 1500000.0,
+      "surface_m2": 90.0,
+      "url": "https://www.mubawab.ma/fr/a/8458483/appartement-%C3%A0-vendre-hassan",
+      "note": ""
+    },
+    {
+      "desc": "3-bed 100 m², Médina, Rabat",
+      "price_mad": 2000000.0,
+      "surface_m2": 100.0,
+      "url": "https://www.mubawab.ma/fr/a/8467952/bel-appartement-%C3%A0-vendre-%C3%A0-m%C3%A9dina-surface-totale-100-m%C2%B2-terrasse",
+      "note": ""
+    }
+  ],
+  "furnishing_mad": 84000,
+  "comps_sale_seen": [],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+    "comps": [
+      {
+        "desc": "Beautiful apartment center rabat 1/411 (4.81★, 0.76 km away)",
+        "nightly_mad": 915,
+        "bedrooms": 2,
+        "reviews": 355,
+        "url": "https://www.airbnb.co.uk/rooms/18328965",
+        "occ": 0.65,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 2/310 (4.82★, 0.77 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 281,
+        "url": "https://www.airbnb.co.uk/rooms/19161607",
+        "occ": 0.58,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Tradition Meets Modern: 2BR Flat in Rabat Hassan (4.76★, 0.56 km away)",
+        "nightly_mad": 1113,
+        "bedrooms": 2,
+        "reviews": 195,
+        "url": "https://www.airbnb.co.uk/rooms/966456491036108647",
+        "occ": 0.78,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Rabat view from the sky No. 2, panoramic, city center (5★, 0.91 km away)",
+        "nightly_mad": 799,
+        "bedrooms": 2,
+        "reviews": 170,
+        "url": "https://www.airbnb.co.uk/rooms/1075903231100688387",
+        "occ": 0.78,
+        "note": "one-night price on 2026-11-29"
+      },
+      {
+        "desc": "Hassan Centre Rabat – Elegance and Comfort (4.91★, 0.58 km away)",
+        "nightly_mad": 1018,
+        "bedrooms": 2,
+        "reviews": 164,
+        "url": "https://www.airbnb.co.uk/rooms/1354954806884167282",
+        "occ": 0.91,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Beautiful apartment center rabat 4/417 (4.82★, 0.89 km away)",
+        "nightly_mad": 783,
+        "bedrooms": 2,
+        "reviews": 156,
+        "url": "https://www.airbnb.co.uk/rooms/46938929",
+        "occ": 0.56,
+        "note": "one-night price on 2026-11-22"
+      },
+      {
+        "desc": "Senior Suite Balima Harcourt 22 (4.87★, 0.64 km away)",
+        "nightly_mad": 1488,
+        "bedrooms": 2,
+        "reviews": 141,
+        "url": "https://www.airbnb.co.uk/rooms/38505382",
+        "occ": 0.5,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Spacious & Modern 2BR Apartment - Rabat center. (4.67★, 0.65 km away)",
+        "nightly_mad": 866,
+        "bedrooms": 2,
+        "reviews": 135,
+        "url": "https://www.airbnb.co.uk/rooms/1280582505703510445",
+        "occ": 0.81,
+        "note": "one-night price on 2026-11-23"
+      },
+      {
+        "desc": "Apartment in the heart of Rabat (4.57★, 0.62 km away)",
+        "nightly_mad": 1022,
+        "bedrooms": 2,
+        "reviews": 126,
+        "url": "https://www.airbnb.co.uk/rooms/1268944895642330371",
+        "occ": 0.78,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Spacious City-Center Stay (4.88★, 0.38 km away)",
+        "nightly_mad": 1099,
+        "bedrooms": 2,
+        "reviews": 125,
+        "url": "https://www.airbnb.co.uk/rooms/1458837800554165793",
+        "occ": 0.91,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Designer apartment with parking included in Rabat (4.94★, 0.42 km away)",
+        "nightly_mad": 936,
+        "bedrooms": 2,
+        "reviews": 125,
+        "url": "https://www.airbnb.co.uk/rooms/1239987643673569781",
+        "occ": 0.77,
+        "note": "one-night price on 2026-12-01"
+      },
+      {
+        "desc": "Modern 2BR | Rabat Hassan Centre | Fibre | AC | Train (4.81★, 0.14 km away)",
+        "nightly_mad": 832,
+        "bedrooms": 2,
+        "reviews": 115,
+        "url": "https://www.airbnb.co.uk/rooms/1149095474145893095",
+        "occ": 0.7,
+        "note": "one-night price on 2026-11-23"
+      }
+    ],
+    "adr_mad": {
+      "bear": 970,
+      "base": 970,
+      "bull": 970
+    },
+    "adr_note": "From your atlas: 68 2-bed Airbnb homes within 1 km of central Hassan - Centre Ville, each with a review history (collected 2026-11-20). They list at 807 MAD (£61) / 969 MAD (£74) / 1,114 MAD (£85) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+    "occupancy": {
+      "bear": 0.28,
+      "base": 0.3712,
+      "bull": 0.4458
+    },
+    "occupancy_note": "From your atlas: the same 68 listings are booked 44% / 55% / 70% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 8,262 MAD (£628) / 10,953 MAD (£833) / 13,152 MAD (£1,000) a month. A second check from review counts agrees: the middle listing collects about 25 reviews a year, which points to roughly 110 to 150 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 39% taken already (bookings plus nights the host has blocked; 50 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+    "nearby_revenue_month_mad": [
+      2631,
+      4118,
+      4233,
+      4913,
+      5527,
+      5544,
+      5709,
+      6113,
+      6166,
+      6592,
+      7398,
+      7686,
+      7759,
+      7807,
+      7984,
+      8071,
+      8255,
+      8265,
+      8329,
+      8464,
+      8766,
+      8839,
+      8975,
+      9173,
+      9380,
+      9437,
+      9442,
+      9479,
+      9544,
+      9928,
+      10142,
+      10266,
+      10407,
+      10911,
+      10995,
+      11184,
+      11185,
+      11379,
+      11406,
+      11690,
+      11869,
+      11946,
+      11995,
+      12603,
+      12654,
+      12831,
+      12951,
+      13060,
+      13071,
+      13087,
+      13125,
+      13233,
+      14209,
+      14479,
+      14601,
+      14610,
+      15134,
+      15310,
+      15381,
+      16163,
+      17303,
+      17650,
+      18800,
+      19185,
+      19216,
+      20171,
+      20610,
+      23299
+    ],
+    "potential_month_mad": 18274.765602833333
+  },
+  "notes": "2026-12-25: automatic first pass from the web app.",
+  "area_price_per_m2": {
+    "low": 15000.000000000002,
+    "mid": 18000.0,
+    "high": 21176.470588235294,
+    "basis": "Automatic: the median of 5 comparable adverts less 10% (18,000 MAD per m² (£1,368)). Only 4 of them are in Hassan - Centre Ville itself; the rest are in next-door Médina, which is weaker evidence than prices from the same neighbourhood. There is no published reference for Hassan - Centre Ville. A placeholder until agents tell you what flats actually sold for."
+  },
+  "ltr": {
+    "rent_mad_month": {
+      "bear": 6500,
+      "base": 7000,
+      "bull": 10100
+    },
+    "rent_note": "Automatic: 8 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+    "comps": [
+      {
+        "desc": "2-bed 70 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 7000.0,
+        "surface_m2": 70.0,
+        "url": "https://www.mubawab.ma/fr/a/8414720/superbe-appartement-%C3%A0-louer-en-hassan-centre-ville-surface-totale-70-m%C2%B2-ascenseur"
+      },
+      {
+        "desc": "2-bed 85 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 15000.0,
+        "surface_m2": 85.0,
+        "url": "https://www.mubawab.ma/fr/a/8445421/location-d-un-appartement-en-hassan-centre-ville-2-belles-chambres-bien-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 86 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 9500.0,
+        "surface_m2": 86.0,
+        "url": "https://www.mubawab.ma/fr/a/8461353/location-d-un-appartement-%C3%A0-rabat-hassan-3-grandes-pi%C3%A8ces-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 86 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 8000.0,
+        "surface_m2": 86.0,
+        "url": "https://www.mubawab.ma/fr/a/8446772/appartement-vide-avec-terrasse-%E2%80%93-centre-ville"
+      },
+      {
+        "desc": "2-bed 87 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 13000.0,
+        "surface_m2": 87.0,
+        "url": "https://www.mubawab.ma/fr/a/8296795/location-appartement-meubl%C3%A9-rabat-centre-ville"
+      },
+      {
+        "desc": "2-bed 96 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 15000.0,
+        "surface_m2": 96.0,
+        "url": "https://www.mubawab.ma/fr/a/8453324/appartement-haut-standing-hassan-2-chambres-meubl%C3%A9es"
+      },
+      {
+        "desc": "2-bed 100 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 10000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8476165/appartement-%C3%A0-louer-en-hassan-centre-ville-1-pi%C3%A8ce-bien-meubl%C3%A9"
+      },
+      {
+        "desc": "2-bed 100 m², Hassan - Centre Ville, Rabat",
+        "rent_mad_month": 9000.0,
+        "surface_m2": 100.0,
+        "url": "https://www.mubawab.ma/fr/a/8475534/appartement-%C3%A0-louer-en-hassan-centre-ville-surface-de-100-m%C2%B2-bien-meubl%C3%A9"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "severity": "red",
+      "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+    },
+    {
+      "severity": "amber",
+      "text": "The sums assume you negotiate the price down to the fair value, 21% below asking. If the seller will not move that far, every number here gets worse."
+    },
+    {
+      "severity": "amber",
+      "text": "Only 4 comparable flats for sale in Hassan - Centre Ville itself, so the price check also uses adverts in next-door Médina. Weaker evidence than prices from the same neighbourhood."
+    },
+    {
+      "severity": "amber",
+      "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+    },
+    {
+      "severity": "amber",
+      "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+    },
+    {
+      "severity": "amber",
+      "text": "Furnishing budget is an assumption: 84,000 MAD (£6,386)."
+    }
+  ],
+  "unknowns": [
+    "Is it titled (titre foncier)? Title number?",
+    "Exact address / map pin",
+    "Year the building was built",
+    "Monthly syndic charge and what it covers",
+    "Surface on the title",
+    "Do the building rules allow short-term letting?",
+    "Agent's buyer-side commission",
+    "Is any furniture or equipment included?"
+  ],
+  "verdict": "pursue",
+  "verdict_label": "WITHIN YOUR BUDGET",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£925 a month. You would put in about £222 a month (your guide is £400); a weak year would need £304. That is at a price of 1,260,000 MAD (£95,788), 21% under asking; at the full asking price it would be £329 a month. 64 of the 68 nearby Airbnbs take enough to keep you at £400 or less, 67 of them at £480 or less. After 25 years the flat is yours and should then pay you about £158 a month."
+}
