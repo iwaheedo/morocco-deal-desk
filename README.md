@@ -21,9 +21,10 @@ Mubawab search page listed there, puts every new flat through the same analysis 
 them against the monthly test. The ranked **Shortlist** is on the website; each run also leaves a page in
 [`scout/digests/`](scout/digests/). How the neighbourhoods were chosen: [`scout/areas.md`](scout/areas.md).
 
-- It is set to run by itself once a day on GitHub at 07:15 UTC (07:15 UK time in winter, 08:15 in summer). GitHub starts
-  scheduled runs when it has spare capacity, and for this repository that has meant hours late (the first one came at
-  14:54 UTC on 23 Dec 2026), so expect it at some point in the day, not at 07:15. It runs from
+- It runs by itself once a day on GitHub, at about 07:15 UTC (07:15 UK time in winter, 08:15 in summer). GitHub starts
+  this repository's scheduled runs about 7 hours 38 minutes late (measured on 23 and 24 Dec 2026), so the schedule asks
+  for 23:37 UTC the evening before, which lands at about 07:15. If GitHub's delay changes, the run comes earlier or
+  later, but still once a day. It runs from
   [`.github/workflows/scout.yml`](.github/workflows/scout.yml), and can be started by hand under **Actions → Scout for flats → Run workflow**.
   To switch the daily run off: **Actions → Scout for flats → "…" → Disable workflow**, or delete the two `schedule` lines in that file.
   A run that cannot read Mubawab changes nothing: the shortlist stays as it was and the next day's run tries again.

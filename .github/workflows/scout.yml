@@ -1,13 +1,17 @@
 name: Scout for flats
 run-name: "Scout: look for new flats"
 
-# Runs once a day at 07:15 UTC (07:15 UK time in winter, 08:15 in summer; GitHub may start a few minutes late).
+# Meant to run once a day at about 07:15 UTC (07:15 UK time in winter, 08:15 in summer).
+# GitHub starts this repository's scheduled runs about 7 hours 38 minutes late (measured on 23 and 24 Dec 2026:
+# asked for 07:15, started 14:54 and 14:52). So the line below asks for 23:37 UTC the evening before, which
+# lands at about 07:15. If GitHub's delay shrinks, the run just happens earlier (still once a day); if it
+# changes for good, move the time below by the same amount.
 # Switched on at the owner's request on 21 Dec 2026. To switch it off, delete the two "schedule" lines below,
 # or on GitHub: Actions -> Scout for flats -> "..." -> Disable workflow.
 # It can still be started by hand (Actions -> Run workflow), which GitHub allows only for people with write access.
 on:
   schedule:
-    - cron: '15 7 * * *'
+    - cron: '37 23 * * *'
   workflow_dispatch:
 
 permissions:
