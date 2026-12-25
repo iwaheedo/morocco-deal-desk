@@ -1,0 +1,324 @@
+{
+ "run": "2026-12-25_0948",
+ "at": "2026-12-25T09:48:31",
+ "search": {
+  "city": "Rabat",
+  "bedrooms": 2,
+  "areas": [
+   "Hassan - Centre Ville",
+   "Agdal",
+   "Médina",
+   "Les Orangers",
+   "L'Ocean",
+   "Diour Jamaa",
+   "Quartier Administratif",
+   "Akkari",
+   "Les Oudayas"
+  ],
+  "cap_home": 120000,
+  "cap_mad": 1578480.0,
+  "cap_over_mad": 1815251.9999999998,
+  "fx_home": 13.154,
+  "home_currency": "GBP"
+ },
+ "pages": [
+  {
+   "kind": "city",
+   "label": "Rabat, all flats for sale",
+   "url": "https://www.mubawab.ma/fr/st/rabat/appartements-a-vendre",
+   "cards": 33,
+   "on_site": 398,
+   "error": null,
+   "cut": true
+  },
+  {
+   "kind": "area",
+   "label": "Hassan - Centre Ville",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/hassan---centre-ville/appartements-a-vendre",
+   "cards": 30,
+   "on_site": 29,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "area",
+   "label": "Agdal",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/agdal/appartements-a-vendre",
+   "cards": 33,
+   "on_site": 83,
+   "error": null,
+   "cut": true
+  },
+  {
+   "kind": "area",
+   "label": "Médina",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/médina/appartements-a-vendre",
+   "cards": 32,
+   "on_site": 3,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "area",
+   "label": "Les Orangers",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/les-orangers/appartements-a-vendre",
+   "cards": 32,
+   "on_site": 3,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "area",
+   "label": "L'Ocean",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/l'ocean/appartements-a-vendre",
+   "cards": 15,
+   "on_site": 14,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "area",
+   "label": "Diour Jamaa",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/diour-jamaa/appartements-a-vendre",
+   "cards": 32,
+   "on_site": 5,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "area",
+   "label": "Quartier Administratif",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/quartier-administratif/appartements-a-vendre",
+   "cards": 32,
+   "on_site": 1,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "area",
+   "label": "Akkari",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/akkari/appartements-a-vendre",
+   "cards": 32,
+   "on_site": 1,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "area",
+   "label": "Les Oudayas",
+   "url": "https://www.mubawab.ma/fr/sd/rabat/les-oudayas/appartements-a-vendre",
+   "cards": 32,
+   "on_site": 3,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "price",
+   "label": "flats around 650,000 MAD",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_59090",
+   "cards": 33,
+   "on_site": 2,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "price",
+   "label": "flats around 750,000 MAD",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_68181",
+   "cards": 33,
+   "on_site": 7,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "price",
+   "label": "flats around 900,000 MAD",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_81818",
+   "cards": 33,
+   "on_site": 6,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "price",
+   "label": "flats around 1,050,000 MAD",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_95454",
+   "cards": 33,
+   "on_site": 9,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "price",
+   "label": "flats around 1,250,000 MAD",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_113636",
+   "cards": 12,
+   "on_site": 12,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "price",
+   "label": "flats around 1,400,000 MAD",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_127272",
+   "cards": 19,
+   "on_site": 19,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "price",
+   "label": "flats around 1,500,000 MAD",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_136363",
+   "cards": 22,
+   "on_site": 22,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "size",
+   "label": "flats around 60 m²",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_60-m²",
+   "cards": 15,
+   "on_site": 15,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "size",
+   "label": "flats around 70 m²",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_70-m²",
+   "cards": 20,
+   "on_site": 20,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "size",
+   "label": "flats around 80 m²",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_80-m²",
+   "cards": 30,
+   "on_site": 30,
+   "error": null,
+   "cut": false
+  },
+  {
+   "kind": "size",
+   "label": "flats around 90 m²",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_90-m²",
+   "cards": 33,
+   "on_site": 38,
+   "error": null,
+   "cut": true
+  },
+  {
+   "kind": "size",
+   "label": "flats around 100 m²",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_100-m²",
+   "cards": 33,
+   "on_site": 52,
+   "error": null,
+   "cut": true
+  },
+  {
+   "kind": "size",
+   "label": "flats around 110 m²",
+   "url": "https://www.mubawab.ma/fr/is/appartement-vente_rabat_110-m²",
+   "cards": 33,
+   "on_site": 59,
+   "error": null,
+   "cut": true
+  }
+ ],
+ "skipped": {
+  "not 2 bedrooms": 117,
+  "outside your areas": 38,
+  "developer project page": 1,
+  "over your price cap": 26,
+  "new-build or off-plan advert": 1,
+  "a rent, or a price too low to be real": 3,
+  "no price": 2
+ },
+ "new": [],
+ "price_changes": [],
+ "gone": [],
+ "back": [],
+ "analysed": [
+  {
+   "id": "8477074",
+   "run_id": "20261225-094926-8477074"
+  },
+  {
+   "id": "8477320",
+   "run_id": "20261225-094934-8477320"
+  }
+ ],
+ "failed": [],
+ "left_for_next_run": [],
+ "adverts_read": 202,
+ "requests_to_mubawab": 26,
+ "check": {
+  "verified": true,
+  "cells_checked": 4216,
+  "mismatches": [],
+  "formula_errors": [],
+  "note": null,
+  "model_vs_sheet": "matched"
+ },
+ "counts": {
+  "fits": 14,
+  "check": 0,
+  "over": 0,
+  "offplan": 0,
+  "gone": 0,
+  "unread": 0,
+  "tracked": 14
+ },
+ "skipped_examples": {
+  "not 2 bedrooms": [
+   "8461964",
+   "8475667",
+   "8360772",
+   "8468319",
+   "8438377",
+   "8467174",
+   "8348434",
+   "8449862"
+  ],
+  "outside your areas": [
+   "8414895",
+   "8420912",
+   "8477040",
+   "8442957",
+   "8473241",
+   "8411559",
+   "8385638",
+   "8389800"
+  ],
+  "developer project page": [
+   "4612"
+  ],
+  "over your price cap": [
+   "8476332",
+   "8475780",
+   "8470863",
+   "8470665",
+   "8461082",
+   "8466204",
+   "8457516",
+   "8465807"
+  ],
+  "new-build or off-plan advert": [
+   "8470784"
+  ],
+  "a rent, or a price too low to be real": [
+   "8288137",
+   "8456991",
+   "8445878"
+  ],
+  "no price": [
+   "8459317",
+   "8341799"
+  ]
+ }
+}

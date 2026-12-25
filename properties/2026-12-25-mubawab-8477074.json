@@ -58,13 +58,6 @@
       "surface_m2": 90.0,
       "url": "https://www.mubawab.ma/fr/a/8458483/appartement-%C3%A0-vendre-hassan",
       "note": ""
-    },
-    {
-      "desc": "3-bed 100 m², Médina, Rabat",
-      "price_mad": 2000000.0,
-      "surface_m2": 100.0,
-      "url": "https://www.mubawab.ma/fr/a/8467952/bel-appartement-%C3%A0-vendre-%C3%A0-m%C3%A9dina-surface-totale-100-m%C2%B2-terrasse",
-      "note": ""
     }
   ],
   "furnishing_mad": 84000,
@@ -268,10 +261,10 @@
   },
   "notes": "2026-12-25: automatic first pass from the web app.",
   "area_price_per_m2": {
-    "low": 15000.000000000002,
-    "mid": 18000.0,
-    "high": 21176.470588235294,
-    "basis": "Automatic: the median of 5 comparable adverts less 10% (18,000 MAD per m² (£1,368)). Only 4 of them are in Hassan - Centre Ville itself; the rest are in next-door Médina, which is weaker evidence than prices from the same neighbourhood. There is no published reference for Hassan - Centre Ville. A placeholder until agents tell you what flats actually sold for."
+    "low": 15022,
+    "mid": 16703.857142857145,
+    "high": 18385.714285714286,
+    "basis": "Automatic: midpoint of Agenz's reference for Hassan - Centre Ville (15,022 MAD per m² (£1,142), read on 25 Dec 2026) and the median of 4 comparable adverts in Hassan - Centre Ville less 10% (18,386 MAD per m² (£1,398)). A placeholder until agents tell you what flats actually sold for."
   },
   "ltr": {
     "rent_mad_month": {
@@ -338,11 +331,11 @@
     },
     {
       "severity": "amber",
-      "text": "The sums assume you negotiate the price down to the fair value, 21% below asking. If the seller will not move that far, every number here gets worse."
+      "text": "Asking 22,857 MAD per m² (£1,738) is 52% above Agenz's reference for Hassan - Centre Ville, 15,022 MAD per m² (£1,142)."
     },
     {
       "severity": "amber",
-      "text": "Only 4 comparable flats for sale in Hassan - Centre Ville itself, so the price check also uses adverts in next-door Médina. Weaker evidence than prices from the same neighbourhood."
+      "text": "The sums assume you negotiate the price down to the fair value, 27% below asking. If the seller will not move that far, every number here gets worse."
     },
     {
       "severity": "amber",
@@ -369,5 +362,5 @@
   ],
   "verdict": "pursue",
   "verdict_label": "WITHIN YOUR BUDGET",
-  "verdict_reason": "Automatic first pass. The video's sum shows +£925 a month. You would put in about £222 a month (your guide is £400); a weak year would need £304. That is at a price of 1,260,000 MAD (£95,788), 21% under asking; at the full asking price it would be £329 a month. 64 of the 68 nearby Airbnbs take enough to keep you at £400 or less, 67 of them at £480 or less. After 25 years the flat is yours and should then pay you about £158 a month."
+  "verdict_reason": "Automatic first pass. The video's sum shows +£952 a month. You would put in about £195 a month (your guide is £400); a weak year would need £275. That is at a price of 1,169,270 MAD (£88,891), 27% under asking; at the full asking price it would be £329 a month. 65 of the 68 nearby Airbnbs take enough to keep you at £400 or less, 68 of them at £480 or less. After 25 years the flat is yours and should then pay you about £158 a month."
 }
