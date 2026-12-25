@@ -244,9 +244,23 @@ def geocode(area, city):
     return res
 
 
-def agenz_reference(city, area):
-    """Agenz's published price per m² for apartments in a neighbourhood, if its city page lists it."""
-    slug = _norm(city).replace(" ", "-")
+AGENZ_KEEP_DAYS = 180        # a saved copy of the reference older than this is not used
+_agenz = {}                  # city slug -> (when, table, saved_on): one read of the page per city every ten minutes
+
+
+def _agenz_key(name):
+    """A neighbourhood's name as the table is keyed: plain letters, without the table's own words in front
+    (the text before a name runs on from the previous cell, and "Quartier Administratif" loses its first word with them)."""
+    toks = _norm(name).split()
+    while toks and toks[0] in {"dh", "mad", "moyen", "villa", "appartement", "prix", "m", "m2", "quartier"}:
+        toks.pop(0)
+    return " ".join(toks)
+
+
+def _agenz_live(slug):
+    """Agenz's city page as it is now: {"updated": "dd/mm/yyyy" or None, "areas": {name: MAD per m²}}. None if it cannot be read.
+    The page changes shape now and then (in Dec 2026 its prices went from "DH" to "MAD" and its date went away), and a
+    change this reader does not know yields no areas, which counts as "cannot be read": the saved copy is then used."""
     try:
         page = _get("https://agenz.ma/fr/prix-immobilier-maroc/" + urllib.parse.quote(slug))
     except Exception:
@@ -257,16 +271,72 @@ def agenz_reference(city, area):
     if start < 0:
         return None
     updated = re.search(r"mise à jour le (\d\d/\d\d/\d{4})", text)
-    want = _norm(area)
-    for m in re.finditer(r"([A-Za-zÀ-ÿ'’ \-]{3,40}?)\s+(\d{1,3}(?:[   ]\d{3})+)\s*DH", text[start:start + 6000]):
-        toks = _norm(m.group(1)).split()
-        while toks and toks[0] in {"dh", "moyen", "villa", "appartement", "prix", "m", "m2", "quartier"}:
-            toks.pop(0)
-        if " ".join(toks) == want:
-            return {"mad_per_m2": int(re.sub(r"\D", "", m.group(2))), "area": area,
-                    "updated": updated.group(1) if updated else None,
-                    "url": "https://agenz.ma/fr/prix-immobilier-maroc/" + slug}
-    return None
+    areas = {}
+    for m in re.finditer(r"([A-Za-zÀ-ÿ'’ \-]{3,40}?)\s+(\d{1,3}(?:[   ]\d{3})+)\s*(?:DH|MAD)\b", text[start:start + 6000]):
+        name, value = _agenz_key(m.group(1)), int(re.sub(r"\D", "", m.group(2)))
+        if name and 3000 <= value <= 80000:      # the first price after a name is the apartment column; anything outside this range is not a price per m²
+            areas.setdefault(name, value)
+    return {"updated": updated.group(1) if updated else None, "areas": areas} if areas else None
+
+
+def _days_since(iso):
+    try:
+        return (dt.date.today() - dt.date.fromisoformat(iso)).days
+    except Exception:
+        return 10 ** 6
+
+
+def _agenz_table(city):
+    """(table, saved_on). Today's page when it can be read (saved_on is None). Some servers cannot read it
+    (GitHub's got nothing on 25 Dec 2026), so every good read is kept in data/agenz.json with its date, and that
+    copy is used, and named as a copy, when today's page cannot be read. Nothing is done to get round a refusal."""
+    slug = _norm(city).replace(" ", "-")
+    hit = _agenz.get(slug)
+    if hit and time.time() - hit[0] < 600:
+        return hit[1], hit[2]
+    table, saved_on = _agenz_live(slug), None
+    if table:
+        try:
+            path = DATA / "data" / "agenz.json"
+            store = _json_file(path, {}) or {}
+            kept = store.get(slug) or {}
+            if kept.get("areas") != table["areas"] or kept.get("updated") != table["updated"] or _days_since(kept.get("read_on")) > 30:
+                store[slug] = dict(table, read_on=dt.date.today().isoformat())
+                path.parent.mkdir(exist_ok=True)
+                path.write_text(json.dumps(store, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+        except Exception:
+            pass
+    else:
+        for path in (DATA / "data" / "agenz.json", ROOT / "data" / "agenz.json"):
+            kept = (_json_file(path, {}) or {}).get(slug)
+            if kept and kept.get("areas") and _days_since(kept.get("read_on")) <= AGENZ_KEEP_DAYS:
+                table, saved_on = kept, kept["read_on"]
+                break
+    _agenz[slug] = (time.time(), table, saved_on)
+    return table, saved_on
+
+
+def agenz_unreadable(city):
+    """True when neither today's page nor a saved copy could be used: "no reference" then means "could not look"."""
+    return not _agenz_table(city)[0]
+
+
+def agenz_reference(city, area):
+    """Agenz's published price per m² for apartments in a neighbourhood, if its city page lists it."""
+    table, saved_on = _agenz_table(city)
+    value = (table or {}).get("areas", {}).get(_agenz_key(area))
+    if not value:
+        return None
+    updated = table.get("updated")
+    nice = lambda d: d.strftime("%d %b %Y").lstrip("0")
+    ref = {"mad_per_m2": int(value), "area": area, "updated": updated,
+           "url": "https://agenz.ma/fr/prix-immobilier-maroc/" + _norm(city).replace(" ", "-")}
+    if saved_on:
+        ref["saved_on"] = saved_on
+        ref["when"] = "from the copy saved on %s, because the page could not be read this time" % nice(dt.date.fromisoformat(saved_on))
+    else:
+        ref["when"] = ("updated %s" % updated) if updated else ("read on %s" % nice(dt.date.today()))
+    return ref
 
 
 def area_from_wording(li, city):
@@ -387,6 +457,9 @@ def analyse_url(url, say=lambda msg: None, build=True, found_by=None):
         if ref:
             break
     evidence["agenz"] = ref
+    ref_unread = bool(city) and not ref and agenz_unreadable(city)
+    if ref_unread:
+        evidence["agenz_unread"] = True
 
     # -- for-sale comparables: the neighbourhood's own page, Mubawab's page of flats this size in the city,
     #    and (only when there is no published reference and still too few) the next-door neighbourhoods
@@ -439,26 +512,27 @@ def analyse_url(url, say=lambda msg: None, build=True, found_by=None):
     if ref and not area:
         # adverts found are from all over the city, so they say nothing about this flat: the published reference stands alone
         area_override = {"low": ref["mad_per_m2"] * 0.9, "mid": ref["mad_per_m2"], "high": ref["mad_per_m2"] * 1.1,
-                         "basis": "Agenz's reference for %s (%s, updated %s), ± 10%%. Mubawab files this advert under the city only, so the flats for sale it shows are from all over %s and are not used to value this one."
-                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref.get("updated") or "?", city)}
+                         "basis": "Agenz's reference for %s (%s, %s), ± 10%%. Mubawab files this advert under the city only, so the flats for sale it shows are from all over %s and are not used to value this one."
+                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref["when"], city)}
     elif ref and enough:
         asked = sale_stats["median"] * (1 - A["asking_discount"])
         area_override = {"low": min(ref["mad_per_m2"], asked), "mid": (ref["mad_per_m2"] + asked) / 2, "high": max(ref["mad_per_m2"], asked),
-                         "basis": "Automatic: midpoint of Agenz's reference for %s (%s, updated %s) and the median of %d comparable adverts in %s less %d%% (%s). "
+                         "basis": "Automatic: midpoint of Agenz's reference for %s (%s, %s) and the median of %d comparable adverts in %s less %d%% (%s). "
                                   "A placeholder until agents tell you what flats actually sold for."
-                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref.get("updated") or "?", len(comps_sale), comps_where, round(A["asking_discount"] * 100), both(asked, " per m²"))}
+                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref["when"], len(comps_sale), comps_where, round(A["asking_discount"] * 100), both(asked, " per m²"))}
     elif ref:
         area_override = {"low": ref["mad_per_m2"] * 0.9, "mid": ref["mad_per_m2"], "high": ref["mad_per_m2"] * 1.1,
-                         "basis": "Agenz's reference for %s (%s, updated %s), ± 10%%. %s found in %s, too few to add anything to it."
-                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref.get("updated") or "?",
+                         "basis": "Agenz's reference for %s (%s, %s), ± 10%%. %s found in %s, too few to add anything to it."
+                                  % (ref["area"], both(ref["mad_per_m2"], " per m²"), ref["when"],
                                      {0: "No comparable adverts were", 1: "Only 1 comparable advert was"}.get(len(comps_sale), "Only %d comparable adverts were" % len(comps_sale)), comps_where)}
     elif enough and widened:
         d = 1 - A["asking_discount"]
         per = [c_["price_mad"] / c_["surface_m2"] for c_ in comps_sale]
         area_override = {"low": min(per) * d, "mid": statistics.median(per) * d, "high": max(per) * d,
                          "basis": "Automatic: the median of %d comparable adverts less %d%% (%s). Only %d of them %s in %s itself; the rest are in next-door %s, which is weaker evidence than "
-                                  "prices from the same neighbourhood. There is no published reference for %s. A placeholder until agents tell you what flats actually sold for."
-                                  % (len(comps_sale), round(A["asking_discount"] * 100), both(statistics.median(per) * d, " per m²"), n_own, "is" if n_own == 1 else "are", area, ", ".join(widened), area)}
+                                  "prices from the same neighbourhood. %s A placeholder until agents tell you what flats actually sold for."
+                                  % (len(comps_sale), round(A["asking_discount"] * 100), both(statistics.median(per) * d, " per m²"), n_own, "is" if n_own == 1 else "are", area, ", ".join(widened),
+                                     "The area's published reference could not be read this time, so nothing checks these adverts." if ref_unread else "There is no published reference for %s." % area)}
     priced = bool(area_override) or (enough and bool(area))      # is there anything to judge the asking price against?
 
     # -- long-let comparables
