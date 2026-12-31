@@ -1,0 +1,937 @@
+{
+ "run_id": "20261231-035232-8480577",
+ "at": "2026-12-31T03:52:32",
+ "url": "https://www.mubawab.ma/fr/a/8480577/à-vendre-–-appartement-–-rabat-océan",
+ "source": "auto",
+ "sheet": "P18 Rabat L Ocean",
+ "home_currency": "GBP",
+ "fx_home": 13.154,
+ "terms": {
+  "ltv": 0.7,
+  "rate": 0.0453,
+  "rate_eff": 0.049830000000000006,
+  "term_years": 25,
+  "video_occ": 0.7,
+  "video_mgmt_pct": 0.1,
+  "mgmt_pct": 0.22,
+  "platform_pct": 0.155,
+  "utilities_month": 650,
+  "internet_month": 400,
+  "subs_month": 200,
+  "home_tax_rate": 0.4,
+  "defaults_as_of": "2026-11-20"
+ },
+ "record": {
+  "id": "mubawab-8480577",
+  "origin": "auto",
+  "short_name": "Rabat L'Ocean",
+  "added": "2026-12-31",
+  "added_at": "2026-12-31T03:52:32",
+  "title": "2-bed, 66 m² — L'Ocean, Rabat",
+  "advert_title": "À vendre – appartement – rabat océan",
+  "source_url": "https://www.mubawab.ma/fr/a/8480577/à-vendre-–-appartement-–-rabat-océan",
+  "listing_date": "2026-12-31",
+  "contact": "Maple Home",
+  "city": "Rabat",
+  "neighbourhood": "L'Ocean",
+  "address_note": "Advert gives the neighbourhood only; Airbnb comparables use its centre.",
+  "property_type": "appartement",
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "floor": "4ème",
+  "lift": true,
+  "year_built": null,
+  "condition": "Jamais habité / rénové",
+  "furnished": false,
+  "title_status": "unknown",
+  "off_plan": false,
+  "seller_type": "agent",
+  "asking_price_mad": 1600000,
+  "asking_note": "From the advert (read 2026-12-31).",
+  "surface_m2": 66.0,
+  "surface_note": "From the advert. Confirm on the title certificate.",
+  "furniture_value_mad": 0,
+  "syndic_mad_month": null,
+  "agent_fee_pct": null,
+  "comps_sale": [],
+  "furnishing_mad": 79000,
+  "comps_sale_seen": [
+   {
+    "desc": "2-bed 80 m², L'Ocean, Rabat",
+    "price_mad": 1000000.0,
+    "surface_m2": 80.0,
+    "url": "https://www.mubawab.ma/fr/a/8432965/appartement-r%C3%A9nov%C3%A9-de-80-m%C2%B2-%C3%A0-vendre-%C3%A0-l%E2%80%99oc%C3%A9an",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 82 m², L'Ocean, Rabat",
+    "price_mad": 1750000.0,
+    "surface_m2": 82.0,
+    "url": "https://www.mubawab.ma/fr/a/8249518/appartement-haut-standing-%C3%A0-rabat",
+    "note": ""
+   },
+   {
+    "desc": "2-bed 95 m², L'Ocean, Rabat",
+    "price_mad": 1300000.0,
+    "surface_m2": 95.0,
+    "url": "https://www.mubawab.ma/fr/a/8473529/vente-un-appartement-%C3%A0-le-haut-oc%C3%A9an",
+    "note": ""
+   }
+  ],
+  "furnishing_note": "ASSUMPTION: 1,200 MAD per m² (£91) to furnish and equip for letting; the advert does not mention furniture.",
+  "renovation_mad": 0,
+  "str": {
+   "comps": [
+    {
+     "desc": "Beautiful apartment center rabat 1/411 (4.81★, 0.92 km away)",
+     "nightly_mad": 915,
+     "bedrooms": 2,
+     "reviews": 355,
+     "url": "https://www.airbnb.co.uk/rooms/18328965",
+     "occ": 0.65,
+     "note": "one-night price on 2026-11-23"
+    },
+    {
+     "desc": "Beautiful apartment center rabat 2/310 (4.82★, 0.87 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 281,
+     "url": "https://www.airbnb.co.uk/rooms/19161607",
+     "occ": 0.58,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "ocean view! Fiber optic and secure parking (4.75★, 0.75 km away)",
+     "nightly_mad": 1171,
+     "bedrooms": 2,
+     "reviews": 227,
+     "url": "https://www.airbnb.co.uk/rooms/671861322929391304",
+     "occ": 0.74,
+     "note": "one-night price on 2026-12-09"
+    },
+    {
+     "desc": "Apartment with sea view RABAT (4.53★, 0.50 km away)",
+     "nightly_mad": 554,
+     "bedrooms": 2,
+     "reviews": 208,
+     "url": "https://www.airbnb.co.uk/rooms/1221981825593060294",
+     "occ": 0.91,
+     "note": "one-night price on 2026-11-21"
+    },
+    {
+     "desc": "RABAT sea view apartment (4.48★, 0.42 km away)",
+     "nightly_mad": 656,
+     "bedrooms": 2,
+     "reviews": 182,
+     "url": "https://www.airbnb.co.uk/rooms/1210358220165521152",
+     "occ": 0.87,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Rabat view from the sky No. 2, panoramic, city center (5★, 0.82 km away)",
+     "nightly_mad": 799,
+     "bedrooms": 2,
+     "reviews": 170,
+     "url": "https://www.airbnb.co.uk/rooms/1075903231100688387",
+     "occ": 0.78,
+     "note": "one-night price on 2026-11-29"
+    },
+    {
+     "desc": "Beautiful apartment center rabat 4/417 (4.82★, 0.79 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 156,
+     "url": "https://www.airbnb.co.uk/rooms/46938929",
+     "occ": 0.56,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Comfortable and bright apartment in Rabat (4.88★, 0.27 km away)",
+     "nightly_mad": 836,
+     "bedrooms": 2,
+     "reviews": 145,
+     "url": "https://www.airbnb.co.uk/rooms/1261095028406397451",
+     "occ": 0.82,
+     "note": "one-night price on 2026-11-22"
+    },
+    {
+     "desc": "Stylish APPT 2 BDR Downtown of Rabat by MERAT HOME (4.64★, 0.51 km away)",
+     "nightly_mad": 585,
+     "bedrooms": 2,
+     "reviews": 144,
+     "url": "https://www.airbnb.co.uk/rooms/1303803099266689966",
+     "occ": 0.85,
+     "note": "one-night price on 2026-12-20"
+    },
+    {
+     "desc": "Senior Suite Balima Harcourt 22 (4.87★, 1.00 km away)",
+     "nightly_mad": 1488,
+     "bedrooms": 2,
+     "reviews": 141,
+     "url": "https://www.airbnb.co.uk/rooms/38505382",
+     "occ": 0.5,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "The Palm apartment (4.93★, 0.36 km away)",
+     "nightly_mad": 825,
+     "bedrooms": 2,
+     "reviews": 130,
+     "url": "https://www.airbnb.co.uk/rooms/1282681225695702623",
+     "occ": 0.8,
+     "note": "one-night price on 2026-12-01"
+    },
+    {
+     "desc": "Beautiful apartment center rabat 6/419 (4.8★, 0.80 km away)",
+     "nightly_mad": 783,
+     "bedrooms": 2,
+     "reviews": 95,
+     "url": "https://www.airbnb.co.uk/rooms/51575990",
+     "occ": 0.48,
+     "note": "one-night price on 2026-11-22"
+    }
+   ],
+   "adr_mad": {
+    "bear": 800,
+    "base": 800,
+    "bull": 800
+   },
+   "adr_note": "From your atlas: 54 2-bed Airbnb homes within 1 km of central L'Ocean, each with a review history (collected 2026-11-20). They list at 657 MAD (£50) / 803 MAD (£61) / 916 MAD (£70) a night (cheaper quarter / middle / dearer quarter). The sum uses the middle price. These are prices shown for one night, so a real average over the year may be a little lower.",
+   "occupancy": {
+    "bear": 0.298,
+    "base": 0.3899,
+    "bull": 0.4835
+   },
+   "occupancy_note": "From your atlas: the same 54 listings are booked 44% / 60% / 79% of the nights their calendar is open (weakest quarter / middle / best quarter). The atlas estimates each listing's figure from how fast it collects reviews, ranked against the city's measured spread, so it is an estimate, not a meter reading. Hosts in Rabat keep the calendar open about 243 nights a year, which is how the atlas gets each listing's revenue: 7,250 MAD (£551) / 9,488 MAD (£721) / 11,765 MAD (£894) a month. A second check from review counts agrees: the middle listing collects about 32 reviews a year, which points to roughly 140 to 190 nights sold. Their calendars for 2026-11-20 to 2026-12-31 are 26% taken already (bookings plus nights the host has blocked; 41 listings read). Across Rabat, 2-bed Airbnbs average 38% (AirROI).",
+   "nearby_revenue_month_mad": [
+    2760,
+    3420,
+    4181,
+    4400,
+    5886,
+    6113,
+    6300,
+    6346,
+    6384,
+    7024,
+    7080,
+    7092,
+    7125,
+    7250,
+    7252,
+    7686,
+    7794,
+    7875,
+    7974,
+    8086,
+    8164,
+    8227,
+    8265,
+    8688,
+    8839,
+    9173,
+    9215,
+    9761,
+    9981,
+    10030,
+    10138,
+    10167,
+    10194,
+    10670,
+    10717,
+    10973,
+    11477,
+    11502,
+    11517,
+    11729,
+    11777,
+    11863,
+    11995,
+    12102,
+    12654,
+    13309,
+    13345,
+    13949,
+    14802,
+    15134,
+    15169,
+    17630,
+    18046,
+    18208
+   ],
+   "potential_month_mad": 15144.2166425
+  },
+  "notes": "2026-12-31: automatic first pass from the web app.",
+  "ltr": {
+   "rent_mad_month": {
+    "bear": 6300,
+    "base": 6500,
+    "bull": 7600
+   },
+   "rent_note": "Automatic: 4 asking rents for similar flats in the area, as MAD per m² (lower quartile / median / upper quartile), × this flat's surface, less 5% for negotiation.",
+   "comps": [
+    {
+     "desc": "2-bed 70 m², L'Ocean, Rabat",
+     "rent_mad_month": 7500.0,
+     "surface_m2": 70.0,
+     "url": "https://www.mubawab.ma/fr/a/8464894/appartement-meubl%C3%A9-%C3%A0-louer-oc%C3%A9an"
+    },
+    {
+     "desc": "2-bed 75 m², L'Ocean, Rabat",
+     "rent_mad_month": 7500.0,
+     "surface_m2": 75.0,
+     "url": "https://www.mubawab.ma/fr/a/8459428/bel-appartement-en-location-%C3%A0-l-ocean-superficie-75-m%C2%B2-meubl%C3%A9"
+    },
+    {
+     "desc": "2-bed 80 m², L'Ocean, Rabat",
+     "rent_mad_month": 13000.0,
+     "surface_m2": 80.0,
+     "url": "https://www.mubawab.ma/fr/a/8296505/tr%C3%A8s-bel-appartement-en-location-%C3%A0-l-oc%C3%A9an-2-belles-chambres-grand-balcon"
+    },
+    {
+     "desc": "2-bed 95 m², L'Ocean, Rabat",
+     "rent_mad_month": 9500.0,
+     "surface_m2": 95.0,
+     "url": "https://www.mubawab.ma/fr/a/8285745/un-appartement-meubl%C3%A9-sur-l%E2%80%99oc%C3%A9an"
+    }
+   ]
+  },
+  "flags": [
+   {
+    "severity": "red",
+    "text": "Title status is not in the advert. Ask for the title number (titre foncier) before anything else."
+   },
+   {
+    "severity": "amber",
+    "text": "The price is unchecked: only 3 comparable flats for sale found in L'Ocean and next-door Diour Jamaa, Médina, Akkari, too few to judge it, and there is no published reference for L'Ocean. The sums use the asking price as it stands; ask local agents what similar flats sold for."
+   },
+   {
+    "severity": "amber",
+    "text": "Short-let licensing for private flats is unsettled nationally and likely to tighten; this building's own rules are unknown."
+   },
+   {
+    "severity": "amber",
+    "text": "Service charge (syndic) and building age are not in the advert; the service charge is estimated."
+   },
+   {
+    "severity": "amber",
+    "text": "Furnishing budget is an assumption: 79,000 MAD (£6,006)."
+   }
+  ],
+  "unknowns": [
+   "Is it titled (titre foncier)? Title number?",
+   "Exact address / map pin",
+   "Year the building was built",
+   "Monthly syndic charge and what it covers",
+   "Surface on the title",
+   "Do the building rules allow short-term letting?",
+   "Agent's buyer-side commission",
+   "Is any furniture or equipment included?"
+  ],
+  "verdict": "conditional",
+  "verdict_label": "WITHIN BUDGET, PRICE UNCHECKED",
+  "verdict_reason": "Automatic first pass. The video's sum shows +£580 a month. You would put in about £373 a month (your guide is £400); a weak year would need £446 (inside your 20% margin). 31 of the 54 nearby Airbnbs take enough to keep you at £400 or less, 48 of them at £480 or less. After 25 years the flat is yours and should then pay you about £126 a month. The price itself could not be checked: there is no reliable evidence of what flats sell for in this neighbourhood, so find that out from local agents before offering."
+ },
+ "metrics": {
+  "asking": 1600000.0,
+  "surface": 66.0,
+  "furniture_value": 0.0,
+  "syndic_month": 660.0,
+  "ask_m2": 24242.0,
+  "ask_m2_exfurn": 24242.0,
+  "comp_count": 0,
+  "comp_median_m2": null,
+  "comp_min_m2": null,
+  "comp_max_m2": null,
+  "area_low": null,
+  "area_mid": null,
+  "area_high": null,
+  "fair_low": null,
+  "fair_mid": null,
+  "fair_high": null,
+  "ask_vs_mid": null,
+  "asking_over_fair": null,
+  "offer_target": 1600000.0,
+  "offer_open": 1488000.0,
+  "offer_walk": 1600000.0,
+  "price": 1600000.0,
+  "reg": 64000.0,
+  "cf": 24100.0,
+  "notary": 19200.0,
+  "misc": 1900,
+  "agent_pct": 0.025,
+  "agent": 40000.0,
+  "closing_total": 149200.0,
+  "closing_pct": 0.0932,
+  "furnishing": 79000.0,
+  "renovation": 0.0,
+  "total_cost": 1828200.0,
+  "cash_needed_c": 1846482.0,
+  "cash_needed_c_home": 140374.0,
+  "loan": 1120000.0,
+  "deposit": 480000.0,
+  "mort_costs": 16020.0,
+  "cash_needed_m": 731462.0,
+  "cash_needed_m_home": 55608.0,
+  "pmt_month": 6536.0,
+  "ins_month": 373.0,
+  "debt_service": 82916.0,
+  "interest_y": 33636.0,
+  "ds_pct": 0.0518,
+  "adr": {
+   "bear": 800.0,
+   "base": 800.0,
+   "bull": 800.0
+  },
+  "occ": {
+   "bear": 0.298,
+   "base": 0.3899,
+   "bull": 0.4835
+  },
+  "syndic_y": 7920.0,
+  "utilities_y": 7800,
+  "internet_y": 7200,
+  "insurance_y": 1500,
+  "owner_tax_y": 0.0,
+  "fixed_y": 24420.0,
+  "var_ex_tax": 0.495,
+  "var_share": 0.575,
+  "nights": {
+   "bear": 109.0,
+   "base": 142.0,
+   "bull": 176.0
+  },
+  "gross": {
+   "bear": 87016.0,
+   "base": 113851.0,
+   "bull": 141182.0
+  },
+  "platform": {
+   "bear": 13487.0,
+   "base": 17647.0,
+   "bull": 21883.0
+  },
+  "mgmt": {
+   "bear": 19144.0,
+   "base": 25047.0,
+   "bull": 31060.0
+  },
+  "maint": {
+   "bear": 4351.0,
+   "base": 5693.0,
+   "bull": 7059.0
+  },
+  "local_tax": {
+   "bear": 6091.0,
+   "base": 7970.0,
+   "bull": 9883.0
+  },
+  "opex": {
+   "bear": 67493.0,
+   "base": 80776.0,
+   "bull": 94305.0
+  },
+  "noi": {
+   "bear": 19523.0,
+   "base": 33075.0,
+   "bull": 46877.0
+  },
+  "tax": {
+   "bear": 6961.0,
+   "base": 9108.0,
+   "bull": 11295.0
+  },
+  "home_tax": {
+   "bear": 848.0,
+   "base": 4122.0,
+   "bull": 7456.0
+  },
+  "relief": {
+   "bear": 848.0,
+   "base": 4122.0,
+   "bull": 6727.0
+  },
+  "net": {
+   "bear": 11714.0,
+   "base": 19845.0,
+   "bull": 28126.0
+  },
+  "gross_yield": {
+   "bear": 0.0544,
+   "base": 0.0712,
+   "bull": 0.0882
+  },
+  "net_yield_c": {
+   "bear": 0.0064,
+   "base": 0.0109,
+   "bull": 0.0154
+  },
+  "net_month_c": {
+   "bear": 976.0,
+   "base": 1654.0,
+   "bull": 2344.0
+  },
+  "cf_m": {
+   "bear": -70354.0,
+   "base": -58949.0,
+   "bull": -48063.0
+  },
+  "cf_m_month": {
+   "bear": -5863.0,
+   "base": -4912.0,
+   "bull": -4005.0
+  },
+  "coc_m": {
+   "bear": -0.0962,
+   "base": -0.0806,
+   "bull": -0.0657
+  },
+  "dscr": {
+   "bear": 0.2355,
+   "base": 0.3989,
+   "bull": 0.5654
+  },
+  "be_occ_c": {
+   "bear": 0.1968,
+   "base": 0.1968,
+   "bull": 0.1968
+  },
+  "be_occ_m": {
+   "bear": 0.8649,
+   "base": 0.8649,
+   "bull": 0.8649
+  },
+  "v_adr": 800.0,
+  "v_nights": 21.0,
+  "v_rev": 16800.0,
+  "v_mort": 6244.0,
+  "v_mgmt": 1680.0,
+  "v_profit": 7626.0,
+  "v_profit_home": 580.0,
+  "v_profit_cont": 5946.0,
+  "c_adr": 800.0,
+  "c_nights": 12.0,
+  "c_rev": 9488.0,
+  "c_mort": 6910.0,
+  "c_mgmt": 2087.0,
+  "c_platform": 1471.0,
+  "c_syndic": 660.0,
+  "c_upkeep": 599.0,
+  "c_ma_tax": 1423.0,
+  "c_home_tax": 0.0,
+  "c_profit": -4912.0,
+  "c_profit_home": -373.0,
+  "rent": {
+   "bear": 6300.0,
+   "base": 6500.0,
+   "bull": 7600.0
+  },
+  "ltr_gross": {
+   "bear": 69325.0,
+   "base": 71526.0,
+   "bull": 83630.0
+  },
+  "ltr_mgmt": {
+   "bear": 5546.0,
+   "base": 5722.0,
+   "bull": 6690.0
+  },
+  "ltr_maint": {
+   "bear": 3466.0,
+   "base": 3576.0,
+   "bull": 4182.0
+  },
+  "ltr_tsc": {
+   "bear": 7279.0,
+   "base": 7510.0,
+   "bull": 8781.0
+  },
+  "ltr_opex": {
+   "bear": 25711.0,
+   "base": 26229.0,
+   "bull": 29073.0
+  },
+  "ltr_noi": {
+   "bear": 43614.0,
+   "base": 45297.0,
+   "bull": 54557.0
+  },
+  "ltr_tax": {
+   "bear": 160.0,
+   "base": 292.0,
+   "bull": 1018.0
+  },
+  "ltr_home_tax": {
+   "bear": 17286.0,
+   "base": 17827.0,
+   "bull": 20805.0
+  },
+  "ltr_net": {
+   "bear": 26168.0,
+   "base": 27178.0,
+   "bull": 32734.0
+  },
+  "ltr_net_yield": {
+   "bear": 0.0143,
+   "base": 0.0149,
+   "bull": 0.0179
+  },
+  "ltr_relief": {
+   "bear": 6727.0,
+   "base": 6727.0,
+   "bull": 6727.0
+  },
+  "ltr_cf_m": {
+   "bear": -50020.0,
+   "base": -49010.0,
+   "bull": -43454.0
+  },
+  "ltr_syndic": 7920.0,
+  "ds_stress": 90934.0,
+  "st_base_gross": 113851.0,
+  "st_base_net": 19845.0,
+  "st_base_cf": -58949.0,
+  "st_occ_gross": 84651.0,
+  "st_occ_net": 10997.0,
+  "st_occ_cf": -71359.0,
+  "st_adr_gross": 96773.0,
+  "st_adr_net": 14670.0,
+  "st_adr_cf": -66207.0,
+  "st_both_gross": 71953.0,
+  "st_both_net": 6160.0,
+  "st_both_cf": -76756.0,
+  "st_rate_gross": 113851.0,
+  "st_rate_net": 19845.0,
+  "st_rate_cf": -66968.0,
+  "st_all_gross": 71953.0,
+  "st_all_net": 6160.0,
+  "st_all_cf": -84774.0,
+  "growth": {
+   "bear": 0.0,
+   "base": 0.015,
+   "bull": 0.035
+  },
+  "sale": {
+   "bear": 1600000.0,
+   "base": 1856865.0,
+   "bull": 2256958.0
+  },
+  "sale_costs": {
+   "bear": 40000.0,
+   "base": 46422.0,
+   "bull": 56424.0
+  },
+  "tpi": {
+   "bear": 48000.0,
+   "base": 55706.0,
+   "bull": 72107.0
+  },
+  "home_cgt": {
+   "bear": 0.0,
+   "base": 0.0,
+   "bull": 36213.0
+  },
+  "proceeds_c": {
+   "bear": 1512000.0,
+   "base": 1754738.0,
+   "bull": 2092214.0
+  },
+  "proceeds_m": {
+   "bear": 684522.0,
+   "base": 927259.0,
+   "bull": 1264736.0
+  },
+  "profit_c": {
+   "bear": -136034.0,
+   "base": 106704.0,
+   "bull": 444180.0
+  },
+  "profit_m": {
+   "bear": -636433.0,
+   "base": -393695.0,
+   "bull": -56219.0
+  },
+  "irr_c": {
+   "bear": -0.008,
+   "base": 0.0059,
+   "bull": 0.0227
+  },
+  "irr_m": {
+   "bear": -0.0901,
+   "base": -0.0476,
+   "bull": -0.0058
+  },
+  "cost_base": 1840000.0,
+  "loan_bal_10": 827478.0
+ },
+ "extras": {
+  "real_costs_at_video_occ": -2408.9560454577972,
+  "be_adr_at_base_occ": 2106.6462410109425,
+  "be_price": 416750.5060682156,
+  "gap": [
+   [
+    "Fewer nights booked than the video assumes",
+    6581.19
+   ],
+   [
+    "Airbnb's fee",
+    1470.5728333333334
+   ],
+   [
+    "Moroccan taxes",
+    1423.1350000000002
+   ],
+   [
+    "Management at 22% instead of 10%",
+    1138.5079999999998
+   ],
+   [
+    "VAT and insurance on the mortgage",
+    665.2428233964665
+   ],
+   [
+    "Building service charge",
+    660.0
+   ],
+   [
+    "Upkeep, linen, insurance",
+    599.3783333333334
+   ],
+   [
+    "Home-country tax",
+    0.0
+   ]
+  ],
+  "budget_mad": 5261.6,
+  "stretch_mad": 6313.92,
+  "budget_flex": 0.2,
+  "topup": {
+   "bear": 5862.836723488913,
+   "base": 4912.437556822246,
+   "bull": 4005.2105454577973
+  },
+  "occ_for_budget": 0.356137314116575,
+  "rev_for_budget": 8666.007976836658,
+  "nearby_n": 54,
+  "nearby_ok": 31,
+  "rev_for_stretch": 6189.96091801313,
+  "nearby_ok_stretch": 48,
+  "topup_at_asking": 4912.437556822246,
+  "potential": {
+   "rev": 15144.2166425,
+   "topup": 2981.3584027802985,
+   "left": 0.0
+  },
+  "stress": {
+   "occ_down": 5946.604223488914,
+   "price_down": 5517.269931822247,
+   "both": 6396.311598488913,
+   "occ_pts": 0.1,
+   "price_pct": 0.15
+  },
+  "empty_month": 8944.653390155581,
+  "plan_b": {
+   "rent": 6500.0,
+   "topup": 4084.186545457797,
+   "left": 0.0
+  },
+  "notary": {
+   "price": 1600000.0,
+   "lines": [
+    [
+     "Registration duty (4% of the price), passed to the tax office",
+     64000.0
+    ],
+    [
+     "Land registry (1.5% of the price) to put the flat in your name",
+     24000.0
+    ],
+    [
+     "Ownership certificate",
+     100
+    ],
+    [
+     "Notary's own fee (1% of the price, at least 2,500 MAD (£190))",
+     16000.0
+    ],
+    [
+     "VAT on the notary's fee (20%)",
+     3200.0
+    ],
+    [
+     "Stamps, copies and file costs",
+     1900
+    ]
+   ],
+   "total": 109200.0,
+   "mortgage_lines": [
+    [
+     "Registering the bank's mortgage at the land registry (0.5% on the first 250,000 MAD (£19,006), 1.5% above)",
+     14300.0
+    ],
+    [
+     "Bank's file fee (0.1% of the loan)",
+     1120.0
+    ],
+    [
+     "Mortgage deed and certificates",
+     600
+    ]
+   ],
+   "mortgage_total": 16020.0,
+   "share": 0.06825,
+   "example": {
+    "price": 1500000.0,
+    "guide_share": 0.068,
+    "share": 0.06833333333333333
+   }
+  },
+  "term_years": 25,
+  "topup_total": 1473731.2670466737,
+  "cash_in_total": 2205193.4670466734,
+  "income_after_payoff_month": 1653.7327000000002,
+  "timeline": [
+   {
+    "year": 5,
+    "loan_left": 991828.7707080378,
+    "paid_in": 1026208.4534093346,
+    "owned_share": 0.3801070183074764
+   },
+   {
+    "year": 10,
+    "loan_left": 827478.2893901928,
+    "paid_in": 1320954.7068186696,
+    "owned_share": 0.48282606913112947
+   },
+   {
+    "year": 15,
+    "loan_left": 616736.1372034606,
+    "paid_in": 1615700.9602280043,
+    "owned_share": 0.6145399142478372
+   },
+   {
+    "year": 20,
+    "loan_left": 346507.2072229944,
+    "paid_in": 1910447.213637339,
+    "owned_share": 0.7834329954856285
+   },
+   {
+    "year": 25,
+    "loan_left": 0.0,
+    "paid_in": 2205193.4670466734,
+    "owned_share": 1.0
+   }
+  ],
+  "terms": [
+   {
+    "years": 15,
+    "topup": 7223.090958404407,
+    "repayment": 9220.306791737741
+   },
+   {
+    "years": 20,
+    "topup": 5757.107727189011,
+    "repayment": 7754.323560522345
+   },
+   {
+    "years": 25,
+    "topup": 4912.437556822246,
+    "repayment": 6909.65339015558
+   }
+  ]
+ },
+ "evidence": {
+  "agenz": null,
+  "sale": {
+   "count": 3,
+   "in_the_neighbourhood": 3,
+   "next_door": [],
+   "stats_mad_per_m2": {
+    "n": 3,
+    "p25": 12500.0,
+    "median": 13684.21052631579,
+    "p75": 21341.463414634145
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/l'ocean/appartements-a-vendre"
+  },
+  "rent": {
+   "count": 4,
+   "stats_mad_per_m2_month": {
+    "n": 4,
+    "p25": 100.0,
+    "median": 103.57142857142857,
+    "p75": 120.98214285714286
+   },
+   "search": "https://www.mubawab.ma/fr/sd/rabat/l'ocean/appartements-a-louer"
+  },
+  "str": {
+   "method": "nearby_listings",
+   "matches": 54,
+   "radius_km": 1.0,
+   "whole_city": false,
+   "where": "within 1 km of central L'Ocean",
+   "price_mad": {
+    "n": 54,
+    "p25": 657.25,
+    "median": 803.0,
+    "p75": 916.5
+   },
+   "occupancy_open_nights": {
+    "n": 54,
+    "p25": 0.44,
+    "median": 0.605,
+    "p75": 0.7875000000000001
+   },
+   "open_nights": 243,
+   "revenue_month_mad": {
+    "n": 54,
+    "p25": 7250.5,
+    "median": 9488.0,
+    "p75": 11765.0
+   },
+   "potential_month_mad": 15144.2166425,
+   "top_quarter_occupancy": 0.62,
+   "review_check": {
+    "per_year": 32.28877692500258,
+    "nights_low": 138.38047253572535,
+    "nights_high": 193.73266155001548,
+    "verdict": "agrees"
+   },
+   "nights_year": {
+    "bear": 108.7575,
+    "base": 142.32,
+    "bull": 176.475
+   },
+   "calendar": {
+    "n": 41,
+    "median_taken": 0.26,
+    "from": "2026-11-20",
+    "to": "2026-12-31"
+   },
+   "collected_on": "2026-11-20",
+   "centre": {
+    "lat": 34.0225,
+    "lng": -6.8478,
+    "name": "L'Ocean, Rabat (centre set in scout.json)"
+   },
+   "source": "your atlas",
+   "atlas_url": "https://iwaheedo.github.io/morocco-str-atlas/"
+  },
+  "market": {
+   "occ": 0.38,
+   "adr_mad": 1052,
+   "city": "rabat",
+   "bedroom_specific": true
+  }
+ },
+ "check": {
+  "verified": true,
+  "cells_checked": 4464,
+  "mismatches": [],
+  "formula_errors": [],
+  "note": null
+ },
+ "message_fr": "Bonjour, je suis intéressé par votre annonce « À vendre – appartement – rabat océan », à 1 600 000 DH.\nAvant d'organiser une visite, pourriez-vous me confirmer :\n1. Le bien est-il titré (titre foncier) ? Si oui, quel est le numéro du titre ?\n2. S'agit-il d'un bien achevé avec permis d'habiter, ou d'une vente sur plan ?\n3. L'adresse ou la localisation exacte (point Google Maps) ?\n4. La superficie exacte inscrite sur le titre (hors terrasse) et l'année de construction ?\n5. Le montant mensuel des charges de syndic ?\n6. La location de courte durée (type Airbnb) est-elle autorisée par le règlement de copropriété ?\n7. Le prix comprend-il des meubles ou de l'équipement ?\n8. Votre commission d'agence côté acheteur, TVA comprise ?\nMerci d'avance.",
+ "message_en": "Hello, I'm interested in your listing “À vendre – appartement – rabat océan”, at 1 600 000 DH. Before arranging a viewing, could you confirm: 1. Is it titled, and what is the title number? 2. Is it finished with a certificate of occupancy, or an off-plan sale? 3. The exact address or a map pin? 4. The exact surface on the title (excluding terrace) and the year built? 5. The monthly service charge? 6. Do the building rules allow short-term letting? 7. Does the price include any furniture or equipment? 8. Your buyer-side commission including VAT? Thank you.",
+ "found_by": "scout"
+}
